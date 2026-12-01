@@ -1974,7 +1974,7 @@ Cada sesión dura entre 20 y 30 minutos, se graba y sigue este orden:
 | W2. Encontrar la sección de su segmento y entrar a la Web Application desde su botón | Si el llamado a la acción por segmento es claro |
 | W3. Revisar los planes y las preguntas frecuentes | Si la información de planes responde sus dudas |
 
-**Web Application:** https://doofplus-webapp.web.app.. Los user flows son los de la sección 4.4.4.
+**Web Application:** https://doofplus-webapp.web.app. Los user flows son los de la sección 4.4.4.
 
 | Segmento | User flow (4.4.4) | Tarea que se le da al usuario |
 |---|---|---|
@@ -2078,7 +2078,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 
 ### 5.3.3. Evaluaciones según heurísticas
 
-Para el AV2 el equipo hizo una primera evaluación heurística interna sobre los productos publicados, con el formato del curso (Anexo D). Las sesiones de validación con usuarios de los segmentos objetivo (5.3.1 y 5.3.2) En la TB2 la evaluación se actualizó con todas las sesiones de validación.
+Para el AV2 el equipo hizo una primera evaluación heurística interna sobre los productos publicados, con el formato del curso (Anexo D). En la TB2 la evaluación se actualizó con los hallazgos de las seis sesiones de validación con usuarios de los segmentos objetivo (5.3.1 y 5.3.2). Cada problema indica la sesión de estudio de la que proviene, con el minuto del video de validación en que empieza esa sesión.
 
 **UX Heuristics & Principles Evaluation**
 **Usability – Inclusive Design – Information Architecture**
@@ -2127,7 +2127,7 @@ No están incluidas en esta versión de la evaluación las siguientes tareas, po
 |---|---|:---:|---|
 | 1 | La primera petición al API, después de un rato sin uso, puede tardar hasta un minuto | 3 | Usability: Visibilidad del estado del sistema |
 | 2 | El Website y la Web Application se abren en inglés aunque el navegador esté en español | 2 | Inclusive Design: Considera la situación |
-| 3 | La documentación en Swagger UI indica el servidor con `http://` y la versión 1.0.0 | 2 | Usability: Consistencia y estándares |
+| 3 | La documentación en Swagger UI indica el servidor `http://localhost:8080` y la versión 1.3.0 | 2 | Usability: Consistencia y estándares |
 | 4 | Las pantallas del entorno de Producción se perciben saturadas de información | 2 | Usability: Estética y diseño minimalista |
 | 5 | El detalle del lote no muestra la información clave de su avance en producción | 2 | Information Architecture: Is it findable? |
 | 6 | Los datos que resultan de cada acción no están bien agrupados | 2 | Information Architecture: Is it usable? |
@@ -2147,6 +2147,8 @@ No están incluidas en esta versión de la evaluación las siguientes tareas, po
 Severidad: 3
 Heurística violada: Usability - Visibilidad del estado del sistema
 
+Sesión de estudio: evaluación heurística interna del equipo (AV2), sobre los productos publicados; no proviene de una entrevista.
+
 Problema: los RESTful Web Services están en el plan gratuito de Render, que suspende el servicio cuando no recibe peticiones. La primera acción contra el API después de ese tiempo (por ejemplo, iniciar sesión) puede tardar cerca de un minuto. El botón muestra que está cargando, pero no dice por qué tarda, y el usuario no sabe si el sistema sigue procesando o si falló.
 
 Recomendación: mostrar un mensaje de espera («Conectando con DoofPlus…») cuando una petición tarda más de unos segundos y, para producción, usar un plan que no suspenda el servicio.
@@ -2156,25 +2158,31 @@ Recomendación: mostrar un mensaje de espera («Conectando con DoofPlus…») cu
 Severidad: 2
 Heurística violada: Inclusive Design - Considera la situación
 
+Sesión de estudio: evaluación heurística interna del equipo (AV2), con el navegador configurado en español; no proviene de una entrevista.
+
 Problema: con el navegador en español (`es-US`, `es-419`) y sin una preferencia guardada, el Website y la Web Application se muestran en inglés. Los segmentos objetivo trabajan en laboratorios de Lima, por lo que la mayoría tendrá que buscar el selector EN/ES antes de empezar.
 
 Recomendación: elegir el idioma inicial según el idioma del navegador y guardar la elección del usuario.
 
-**PROBLEMA #3: La documentación en Swagger UI indica el servidor con `http://` y la versión 1.3.0**
+**PROBLEMA #3: La documentación en Swagger UI indica el servidor `http://localhost:8080` y la versión 1.3.0**
 
 Severidad: 2
 Heurística violada: Usability - Consistencia y estándares
 
-Problema: la especificación OpenAPI publicada (https://doofplus-platform.onrender.com/swagger-ui/index.html) declara el servidor como `https://doofplus-platform.onrender.com/swagger-ui/index.html` y la versión `1.0.0`, aunque el API se publica con HTTPS y la versión desplegada es `v1.1.0`. Scalar se abre en HTTPS, así que el navegador bloquea por contenido mixto las peticiones de «Test Request» hacia la dirección `http://`, y quien integra el API no puede saber por la documentación qué versión está usando.
+Sesión de estudio: evaluación heurística interna del equipo (AV2), sobre la documentación publicada del API; no proviene de una entrevista.
 
-Recomendación: declarar el servidor con `https://` (o tomar el esquema de la petición detrás del proxy de Render) y leer la versión del documento OpenAPI desde la versión del proyecto.
+Problema: la especificación OpenAPI publicada (https://doofplus-platform.onrender.com/swagger-ui/index.html) declara como servidor `http://localhost:8080` y la versión `1.3.0`, aunque el API se publica en Render con HTTPS y el proyecto ya va en una versión posterior. Desde la documentación publicada, «Try it out» envía las peticiones a `localhost` y fallan, y quien integra el API no puede saber por la documentación qué versión está usando.
 
-Estado en la TB2: corregido en los RESTful Web Services. El documento OpenAPI toma la versión del proyecto y respeta las cabeceras del proxy de Render, así que declara el servidor con `https://`; se publica con el release del Sprint 4.
+Recomendación: no fijar el servidor en la configuración, tomar el esquema y el host de la petición detrás del proxy de Render y leer la versión del documento OpenAPI desde la versión del proyecto.
+
+Estado en la TB2: corregido en `develop` de los RESTful Web Services. El documento OpenAPI toma la versión del proyecto (`pom.xml`) y respeta las cabeceras `X-Forwarded-*` del proxy de Render, así que el servidor es la dirección HTTPS publicada; se publica con el release del Sprint 4.
 
 **PROBLEMA #4: Las pantallas del entorno de Producción se perciben saturadas de información**
 
 Severidad: 2
 Heurística violada: Usability - Estética y diseño minimalista
+
+Sesión de estudio: entrevista 3 del segmento Producción (Jorge Cruz, desde el minuto 24:58 del video de validación) y entrevista 1 del segmento QA/QC (Julia Collasos, desde el minuto 00:00).
 
 Problema: en la entrevista de validación (5.3.2), el supervisor de producción consideró útil la Web Application, pero sintió la interfaz saturada, con mucha información a la vez en cada pantalla. En la TB2, la especialista de Aseguramiento de la Calidad también pidió mejorar la forma en que se muestra la información.
 
@@ -2185,6 +2193,8 @@ Recomendación: dejar en cada pantalla solo lo que el rol necesita para su tarea
 Severidad: 2
 Heurística violada: Information Architecture - Is it findable?
 
+Sesión de estudio: entrevista 1 del segmento Producción (Alberto Valle, desde el minuto 14:58 del video de validación).
+
 Problema: en su sesión (5.3.2), el químico farmacéutico de producción recorrió las órdenes, los productos y las fórmulas, y al ver los lotes señaló que falta información clave del desarrollo de cada lote.
 
 Recomendación: mostrar en el detalle del lote, en un solo lugar, la orden y la fórmula de origen, la operación en curso, el avance, los materiales consumidos y las incidencias, con la línea de tiempo de sus eventos.
@@ -2193,6 +2203,8 @@ Recomendación: mostrar en el detalle del lote, en un solo lugar, la orden y la 
 
 Severidad: 2
 Heurística violada: Information Architecture - Is it usable?
+
+Sesión de estudio: entrevista 2 del segmento Producción (Mariela Alanya, desde el minuto 19:58 del video de validación).
 
 Problema: la responsable del laboratorio de Control de Calidad revisó las materias primas, el resumen IoT y los equipos y sensores (5.3.2). Valoró el formato de la información, pero indicó que, al ejecutar las acciones de la plataforma, los datos que resultan deberían estar mejor agrupados.
 
@@ -2203,6 +2215,8 @@ Recomendación: mostrar los resultados de cada acción dentro del registro al qu
 Severidad: 2
 Heurística violada: Usability - Prevención de errores
 
+Sesión de estudio: entrevista 1 del segmento QA/QC (Julia Collasos, desde el minuto 00:00 del video de validación).
+
 Problema: la especialista de Aseguramiento de la Calidad recorrió los documentos, las desviaciones y los planes CAPA (5.3.2) y señaló que, al reportar o generar documentos, la aplicación no especifica sus límites.
 
 Recomendación: indicar en cada formulario de Quality, antes de enviarlo, qué campos son obligatorios, sus rangos o formatos permitidos y su largo máximo, y validar cada campo al completarlo.
@@ -2211,6 +2225,8 @@ Recomendación: indicar en cada formulario de Quality, antes de enviarlo, qué c
 
 Severidad: 2
 Heurística violada: Usability - Visibilidad del estado del sistema
+
+Sesión de estudio: entrevista 1 del segmento QA/QC (Julia Collasos, desde el minuto 00:00 del video de validación).
 
 Problema: en la misma sesión, la especialista de Aseguramiento de la Calidad indicó que los proveedores deberían quedar mejor marcados después de registrarse.
 
@@ -2221,6 +2237,8 @@ Recomendación: confirmar el registro con un mensaje y resaltar el proveedor nue
 Severidad: 2
 Heurística violada: Usability - Reconocimiento antes que recuerdo
 
+Sesión de estudio: entrevista 2 del segmento QA/QC (Mariana Morocho, desde el minuto 05:00 del video de validación).
+
 Problema: durante la validación del entorno QA/QC, la especialista identificó dificultades para distinguir visualmente la cola de prioridades de las decisiones pendientes dentro del resumen de calidad. Ambos elementos presentan una apariencia similar, lo que obliga al usuario a revisar el contenido detalladamente para entender su propósito.
 
 Recomendación: diferenciar ambos elementos mediante etiquetas, iconografía, colores o encabezados específicos que permitan reconocer rápidamente si se trata de una prioridad operativa o de una decisión pendiente.
@@ -2229,6 +2247,8 @@ Recomendación: diferenciar ambos elementos mediante etiquetas, iconografía, co
 
 Severidad: 2
 Heurística violada: Usability - Correspondencia entre el sistema y el mundo real
+
+Sesión de estudio: entrevista 2 del segmento QA/QC (Mariana Morocho, desde el minuto 05:00 del video de validación), en el flujo QA-3.
 
 Problema: al intentar registrar una acción preventiva dentro del flujo CAPA, la entrevistada esperaba encontrar un formulario estructurado. Sin embargo, el sistema presenta inicialmente un campo de entrada directa, generando incertidumbre sobre el procedimiento correcto para registrar la acción.
 
@@ -2239,6 +2259,8 @@ Recomendación: mostrar un formulario guiado para la creación de acciones preve
 Severidad: 2
 Heurística violada: Usability - Ayuda y documentación
 
+Sesión de estudio: entrevistas 2 y 3 del segmento QA/QC (Mariana Morocho, desde el minuto 05:00, y Domingo Guillermo Aguirre, desde el minuto 10:00 del video de validación), en el flujo QA-6.
+
 Problema: durante la ejecución de la tarea de liberación de lotes (QA-6), los usuarios comprendieron el flujo, pero indicaron que el proceso incorpora múltiples validaciones, revisiones y pasos previos que pueden resultar complejos para personas que utilizan el sistema por primera vez.
 
 Recomendación: incorporar ayudas contextuales, mensajes explicativos y guías paso a paso durante el proceso de revisión y liberación de lotes para facilitar su ejecución y reducir la curva de aprendizaje.
@@ -2247,6 +2269,8 @@ Recomendación: incorporar ayudas contextuales, mensajes explicativos y guías p
 
 Severidad: 2
 Heurística violada: Usability - Ayuda y documentación
+
+Sesión de estudio: entrevistas 1, 2 y 3 del segmento QA/QC (Julia Collasos, Mariana Morocho y Domingo Guillermo Aguirre, desde los minutos 00:00, 05:00 y 10:00 del video de validación).
 
 Problema: los entrevistados del segmento QA/QC valoraron las funcionalidades del sistema, pero señalaron que algunos procesos, especialmente los relacionados con desviaciones, CAPA y liberación de lotes, requieren un nivel de conocimiento previo que podría dificultar la adopción inicial de la plataforma.
 
@@ -2257,6 +2281,8 @@ Recomendación: incorporar tutoriales interactivos, recorridos guiados o documen
 Severidad: 2
 Heurística violada: Usability - Visibilidad del estado del sistema
 
+Sesión de estudio: entrevista 3 del segmento QA/QC (Domingo Guillermo Aguirre, desde el minuto 10:00 del video de validación).
+
 Problema: durante la validación se identificó la necesidad de alertar oportunamente a los responsables cuando existen aprobaciones, firmas electrónicas o revisiones pendientes. Actualmente el sistema no comunica de forma proactiva estas actividades críticas.
 
 Recomendación: implementar notificaciones automáticas por correo electrónico y dentro de la aplicación para recordar tareas pendientes relacionadas con aprobaciones, firmas y procesos de calidad.
@@ -2265,6 +2291,8 @@ Recomendación: implementar notificaciones automáticas por correo electrónico 
 
 Severidad: 2
 Heurística violada: Usability - Flexibilidad y eficiencia de uso
+
+Sesión de estudio: entrevista 3 del segmento QA/QC (Domingo Guillermo Aguirre, desde el minuto 10:00 del video de validación), en el flujo QA-6.
 
 Problema: durante la revisión de la trazabilidad y liberación de lotes, el entrevistado indicó que sería útil disponer de un único documento consolidado con toda la información histórica del lote para auditorías, revisiones regulatorias y consultas posteriores.
 
