@@ -1883,65 +1883,200 @@ En este Sprint se incorporó Alisee Torres al equipo, por lo que participaron se
 
 ### 5.3.1. Diseño de Entrevistas
 
+El diseño de las entrevistas de validación se centró en evaluar la usabilidad, funcionalidad y aceptación de **DoofPlus**, mediante la interacción de representantes de los dos segmentos objetivo con la versión implementada de la plataforma. El propósito fue identificar si las funcionalidades desarrolladas responden a las necesidades de los especialistas de Aseguramiento y Control de Calidad (QA/QC) y de los Jefes o Supervisores de Producción Farmacéutica, así como reconocer posibles dificultades durante la navegación y ejecución de sus actividades.
+
+Para obtener información relevante sobre la experiencia de los usuarios, las entrevistas se estructuraron en cuatro bloques principales: perfil y contexto, expectativas del producto, evaluación del prototipo y cierre. Asimismo, se combinaron preguntas abiertas con actividades de exploración guiada y libre, permitiendo observar el comportamiento de los participantes, conocer sus percepciones y recopilar oportunidades de mejora para la solución.
+
+Las preguntas se organizaron de acuerdo con las responsabilidades y necesidades de cada segmento objetivo, considerando los perfiles de usuario definidos previamente en la sección 2.3.1.
+
+### Preguntas para el Segmento: Especialista de Aseguramiento y Control de Calidad (QA/QC)
+
+**Perfil y contexto**
+
+1. ¿Cuál es su cargo actual, qué edad tiene y cuántos años de experiencia posee en el área de aseguramiento o control de calidad farmacéutica?
+2. ¿En qué distrito reside y cuáles son las principales responsabilidades que desempeña dentro de su organización?
+3. ¿Qué dispositivo usa principalmente en el trabajo (laptop, PC, celular, tablet) y con qué sistema operativo? ¿Qué navegador usa? ¿Qué software usa para su trabajo (por ejemplo LIMS, SAP, Excel, un QMS) y por qué canales se comunica con su equipo (correo, Teams, WhatsApp)?
+4. ¿Qué tan familiarizado se encuentra con el uso de plataformas digitales para la gestión de calidad farmacéutica?
+
+**Expectativas del producto**
+
+5. ¿Qué funcionalidades considera más importantes en una plataforma destinada a centralizar la gestión de calidad farmacéutica?
+6. ¿De qué manera espera que una plataforma como DoofPlus facilite la gestión documental y la trazabilidad de los lotes farmacéuticos?
+7. ¿Qué aspectos considera indispensables para confiar en la integridad, disponibilidad y seguimiento de los registros digitales?
+
+**Evaluación del prototipo**
+
+8. Después de explorar DoofPlus, ¿qué tan fácil le resultó localizar la información relacionada con un lote farmacéutico?
+9. ¿Cómo describiría su experiencia al consultar protocolos, procedimientos operativos estándar (SOP) y registros de calidad?
+10. ¿Considera que las funcionalidades de registro y seguimiento de desviaciones y acciones correctivas y preventivas (CAPA) permiten comprender adecuadamente el proceso de gestión?
+11. ¿Qué dificultades encontró al navegar por las funcionalidades de la plataforma o realizar las actividades presentadas?
+12. ¿De qué manera considera que DoofPlus podría mejorar la recopilación de evidencias y la preparación de auditorías e inspecciones regulatorias?
+
+**Cierre**
+
+13. En una escala del 1 al 10, ¿qué tan probable sería que recomendara DoofPlus a otros profesionales del área de aseguramiento y control de calidad? ¿Por qué?
+14. ¿Qué funcionalidades o mejoras considera necesarias antes de utilizar la plataforma en su organización?
+15. De acuerdo con lo que vio hoy, ¿con los valores de qué compañía o marca le gustaría identificarse? ¿Por qué?
+
+### Preguntas para el Segmento: Jefe o Supervisor de Producción Farmacéutica
+
+**Perfil y contexto**
+
+1. ¿Cuál es su cargo actual, qué edad tiene y cuántos años de experiencia posee supervisando procesos de producción farmacéutica?
+2. ¿En qué distrito reside y cuáles son las principales responsabilidades que desempeña dentro de los procesos de fabricación?
+3. ¿Qué dispositivo usa principalmente en el trabajo (laptop, PC, celular, tablet) y con qué sistema operativo? ¿Qué navegador usa? ¿Qué software usa para su trabajo (por ejemplo LIMS, SAP, Excel, un QMS) y por qué canales se comunica con su equipo (correo, Teams, WhatsApp)?
+4. ¿Qué tan familiarizado se encuentra con el uso de plataformas digitales para el seguimiento y control de procesos productivos?
+
+**Expectativas del producto**
+
+5. ¿Qué información considera indispensable para supervisar el estado de los lotes y tomar decisiones durante la fabricación?
+6. ¿De qué manera espera que una plataforma como DoofPlus facilite la coordinación entre las áreas de Producción y Calidad?
+7. ¿Qué beneficios esperaría obtener al contar con información centralizada sobre órdenes de producción, materias primas e incidencias operativas?
+
+**Evaluación del prototipo**
+
+8. Después de explorar DoofPlus, ¿qué tan fácil le resultó consultar el estado y el historial de los lotes de producción?
+9. ¿Cómo describiría su experiencia al consultar la información relacionada con las órdenes de producción, las fórmulas maestras y las materias primas?
+10. ¿Considera que las funcionalidades de registro y seguimiento de incidencias facilitan la comunicación y coordinación con el área de Calidad?
+11. ¿Qué tan útil considera la visualización de información procedente de dispositivos IoT para supervisar los procesos de fabricación y detectar posibles incidencias?
+12. ¿Qué dificultades encontró al navegar por la plataforma o realizar las actividades relacionadas con la supervisión de producción?
+
+**Cierre**
+
+13. En una escala del 1 al 10, ¿qué tan probable sería que recomendara DoofPlus a otros responsables de producción farmacéutica? ¿Por qué?
+14. ¿Qué funcionalidades o mejoras considera necesarias antes de utilizar la plataforma en su organización?
+15. De acuerdo con lo que vio hoy, ¿con los valores de qué compañía o marca le gustaría identificarse? ¿Por qué?
+
+### Perfil de los entrevistados
+
+Para que la validación represente a las User Personas de la sección 2.3.1, se entrevista de 3 a 5 personas por segmento que cumplan este perfil:
+
+| Segmento | User Persona | Perfil que debe cumplir el entrevistado |
+|---|---|---|
+| Especialista de Aseguramiento y Control de Calidad (QA/QC) | María México | Químico farmacéutico o profesional afín que trabaja (o trabajó) en aseguramiento o control de calidad de un laboratorio farmacéutico, y revisa documentación, desviaciones, CAPA o liberación de lotes. |
+| Jefe o Supervisor de Producción Farmacéutica | Alberto Valle Vega | Jefe, supervisor o coordinador de producción de un laboratorio farmacéutico (o de una planta con procesos regulados), con experiencia supervisando lotes, equipos y personal de planta. |
+
+### Estructura de la sesión
+
+Cada sesión dura entre 20 y 30 minutos, se graba y sigue este orden:
+
+1. **Propósito (2 min):** el entrevistador explica que se está validando DoofPlus, que se evalúa el producto y no a la persona, y pide permiso para grabar y para usar un fragmento como testimonio.
+2. **Perfil y contexto (3 a 5 min):** preguntas 1 a 4.
+3. **Expectativas (3 min):** preguntas 5 a 7.
+4. **Tareas en el Website y en la Web Application (10 a 15 min):** el entrevistador lee cada tarea y el usuario la realiza solo, pensando en voz alta. No se le indica dónde hacer clic; solo se le ayuda si queda bloqueado más de un minuto, y eso se anota como hallazgo.
+5. **Evaluación y cierre (5 min):** preguntas 8 a 15.
+
+### Elementos que se validan
+
+**Website (los dos segmentos):** https://ingescompany.github.io/doofplus-website/
+
+| Tarea | Qué se observa |
+|---|---|
+| W1. Entender qué es DoofPlus y para quién es, desde la página de inicio | Si la propuesta de valor se entiende en menos de un minuto |
+| W2. Encontrar la sección de su segmento y entrar a la Web Application desde su botón | Si el llamado a la acción por segmento es claro |
+| W3. Revisar los planes y las preguntas frecuentes | Si la información de planes responde sus dudas |
+
+**Web Application:** https://ingescompany-frontend.web.app. Los user flows son los de la sección 4.4.4.
+
+| Segmento | User flow (4.4.4) | Tarea que se le da al usuario |
+|---|---|---|
+| QA/QC | QA-1 · Ingresar a DoofPlus y acceder al entorno QA/QC | «Ingrese a DoofPlus con la cuenta de prueba y entre al entorno de Calidad.» |
+| QA/QC | QA-2 · Gestionar la documentación de calidad | «Busque el procedimiento (SOP) de un producto y revise su versión vigente.» |
+| QA/QC | QA-3 · Registrar una desviación y gestionar su CAPA | «Registre una desviación de un lote y revise las acciones CAPA de otra.» |
+| QA/QC | QA-6 · Revisar la trazabilidad de un lote y liberarlo | «Revise la trazabilidad completa de un lote y decida si lo libera.» |
+| Producción | PR-1 · Ingresar a DoofPlus y acceder al entorno de Producción | «Ingrese a DoofPlus con la cuenta de prueba y entre al entorno de Producción.» |
+| Producción | PR-2 · Gestionar la ejecución de un lote y consultar su historial | «Revise el estado y el historial de un lote en fabricación.» |
+| Producción | PR-3 · Monitorear equipos y condiciones ambientales | «Revise los equipos y las lecturas de los sensores de un lote, y si algún equipo tiene la calibración vencida.» |
+| Producción | PR-4 · Reportar una incidencia de producción | «Reporte una incidencia en un lote en curso.» |
+| Visitante | VI-1 · Enviar una consulta al equipo de DoofPlus | «Envíe una consulta desde el formulario Contact us.» (al final, con cualquier segmento) |
+
+Durante las tareas se anota, para cada una: si la completó, cuánto tardó, dónde dudó y qué comentó. Esos datos alimentan el registro (5.3.2) y la evaluación según heurísticas (5.3.3).
+
 ### 5.3.2. Registro de Entrevistas
 
-Primera sesión de validación del Sprint 3, con un usuario del segmento de producción. Las demás entrevistas de los dos segmentos se registran en la TB2.
+En el marco de la TB2 se realizaron seis sesiones de validación de las funcionalidades implementadas hasta el Sprint 4, con representantes de los dos segmentos objetivo, con la Web Application publicada en pantalla compartida.
 
 **Segmento: Especialista de Aseguramiento y Control de Calidad (QA/QC)**
 
-| Numero | 1 |
+| Número | 1 |
 |---------|--------|
 | **Campo** | **Información** |
 | Nombre | Julia    |
 | Apellido | Collasos Zotelo |
 | Edad | 64  |
 | Distrito | San Miguel  |
-| Evidencia | ![Entrevista 1 - Segmento 1](report/assets/img/chapter5/validation/entrevista-julia-zotelo.jpg) |
-| Link | https://shorturl.at/HvIxm|
+| Evidencia | ![Entrevista 1 - Segmento 1](assets/img/chapter5/validation/entrevista-julia-zotelo.jpg) |
+| Link | https://shorturl.at/vkckb|
 | Inicio | 00:00 min |
-| Duración | 05:00 min |
-| Resumen | Julia Collasos es química farmacéutica en el área de Aseguramiento de la Calidad. La entrevista la realizó Angulo Ramírez el 12/11/2026 por videollamada, con la Web Application publicada en pantalla compartida. Se recorrió el entorno de Documentos, las Desviaciones y leyes CAPA. Julia consideró que puede ser una buena opción, pero debe mejorar en el aspecto de mostrar información y especificar limites al tener que reportar / generar documentos, a la vez que los proveedores deben ser mejor marcados después de ser registrados. |
+| Duración | 04:59 min |
+| Resumen | Julia Collasos es química farmacéutica en el área de Aseguramiento de la Calidad. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 26/11/2026 por videollamada, con la Web Application en pantalla compartida. Julia completó las tareas asignadas: en el flujo QA-2 navegó por el repositorio de documentos de calidad, revisó versiones y el flujo de aprobación con firma electrónica; en el flujo QA-3 revisó una desviación, realizó su evaluación de riesgo y revisó el seguimiento de las acciones CAPA asociadas. Julia consideró que la plataforma puede ser una buena opción para su área, pero señaló que debe mejorar en la presentación de información al momento de reportar o generar documentos —indicando con mayor claridad los límites y campos requeridos— y que los proveedores deberían quedar mejor diferenciados visualmente una vez registrados. |
+
+| Número | 2|
+|---------|--------|
+| **Campo** | **Información** |
+| Nombre | Mariana    |
+| Apellido | Morocho Pinedo |
+| Edad | 27  |
+| Distrito | Chorrillos  |
+| Evidencia | ![Entrevista 2 - Segmento 1](assets/img/chapter5/validation/entrevista-mariana-pinedo.jpg) |
+| Link | https://shorturl.at/vkckb|
+| Inicio | 05:00 min |
+| Duración | 04:59 min |
+| Resumen | Mariana Morocho, profesional del área de Calidad, participó en una entrevista realizada por Cobades Zamora, Yhoshua Hebert el 28/11/2026 por videollamada, con la aplicación DoofPlus compartida en pantalla. Mariana completó las tareas asignadas: en el flujo QA-1 ingresó a DoofPlus y accedió al entorno de QA/QC; en el flujo QA-2 buscó procedimientos y revisó versiones vigentes de documentación de calidad; en el flujo QA-3 revisó una desviación y el seguimiento de las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad de un lote y realizó su liberación. Mariana consideró que la plataforma puede ser una buena opción para la gestión de calidad, pero señaló que algunos procesos podrían ser más intuitivos para usuarios nuevos. Indicó que la diferenciación entre ciertos elementos del resumen de calidad debería ser más clara y recomendó contar con tutoriales o guías paso a paso para facilitar la comprensión de funcionalidades complejas. |
+
+| Número | 3 |
+|---------|--------|
+| **Campo** | **Información** |
+| Nombre | Domingo Guillermo |
+| Apellido | Aguirre Rodríguez |
+| Edad | 29 |
+| Distrito | Chorrillos|
+| Evidencia | ![Entrevista 3 - Segmento 1](assets/img/chapter5/validation/entrevista-guillermo-rodiguez.jpg) |
+| Link | https://shorturl.at/vkckb|
+| Inicio | 10:00 min |
+| Duración | 04:58 min |
+| Resumen | Domingo Guillermo Aguirre Rodríguez, químico farmacéutico y analista de control de calidad en un laboratorio farmacéutico, participó en una entrevista realizada por Zavaleta Gutierrez, Rodolfo Martin el 28/11/2026 por videollamada, con la Web Application de DoofPlus compartida en pantalla. Domingo completó las tareas asignadas: en el flujo QA-1 ingresó a DoofPlus y accedió al entorno de QA/QC; en el flujo QA-2 gestionó la documentación de calidad revisando procedimientos y versiones vigentes; en el flujo QA-3 revisó una desviación y las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad completa de un lote y el proceso de liberación mediante firma electrónica. Domingo consideró que la plataforma puede ser una buena opción para laboratorios farmacéuticos, destacando la centralización de la información de calidad, la mejora de la trazabilidad y la reducción de procesos manuales. Asimismo, sugirió incorporar notificaciones automáticas por correo para firmas urgentes y una funcionalidad para exportar el historial completo de un lote en un único archivo PDF. |
 
 **Segmento: Jefe o Supervisor de Producción Farmacéutica**
 
-| Numero | 1 |
+| Número | 1 |
 |---------|--------|
 | **Campo** | **Información** |
 | Nombre | Alberto  |
 | Apellido | Valle Vega |
 | Edad | 68 |
-| Distrito | Arequipa  |
-| Evidencia | ![Entrevista 1 - Segmento 2](report/assets/img/chapter5/validation/entrevista-alberto-vega.jpg) |
-| Link | https://shorturl.at/HvIxm|
-| Inicio | 05:01 min |
-| Duración | 10:00 min |
-| Resumen | Alberto Valle es químico farmacéutico con cerca de cuarenta años de experiencia en producción farmacéutica. La entrevista la realizó Angulo Ramírez el 11/11/2026 por videollamada, con la Web Application en pantalla compartida. Se recorrió el entorno de las Ordenes de Producción, Productos y Formulas, a la vez que se muestra brevemente los Lotes. Alberto consideró que la aplicación  mostraba detalles interesantes como la parte del chat entre equipos, aunque señaló que en la parte de lotes falta más información clave en el desarrollo de los lotes. |
+| Distrito | Cercado de Arequipa  |
+| Evidencia | ![Entrevista 1 - Segmento 2](assets/img/chapter5/validation/entrevista-alberto-vega.jpg) |
+| Link | https://shorturl.at/vkckb|
+| Inicio | 14:58 min |
+| Duración | 04:59 min |
+| Resumen | Alberto Valle es químico farmacéutico con cerca de cuarenta años de experiencia en producción farmacéutica. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 25/11/2026 por videollamada. Alberto visitó primero el Website de DoofPlus, donde exploró la propuesta de valor del producto, e inició sesión en el entorno de Producción de la Web Application (PR-1). A continuación ejecutó el flujo PR-2: consultó las órdenes de producción activas, revisó el catálogo de productos con sus fórmulas maestras y el historial de los lotes. Alberto destacó como punto positivo el chat integrado entre equipos, que facilita la comunicación sin salir de la plataforma; sin embargo, indicó que la sección de lotes carece de información clave para el seguimiento real del proceso productivo y que ese apartado debería ampliarse. |
 
-| Numero | 2|
+| Número | 2|
 |---------|--------|
 | **Campo** | **Información** |
 | Nombre | Mariela  |
 | Apellido | Alanya Mercado |
 | Edad | 35  |
-| Distrito | Lima  |
-| Evidencia | ![Entrevista 2 - Segmento 2](report/assets/img/chapter5/validation/entrevista-mariela-mercado.jpg) |
-| Link | https://shorturl.at/HvIxm|
-| Inicio | 10:01 min |
-| Duración | 15:00 min |
-| Resumen | Mariela Alanya es química farmacéutica y responsable del laboratorio de Control de Calidad. La entrevista la realizó Angulo Ramírez el 12/11/2026 por videollamada, con la Web Application en pantalla compartida. Se exploraron pantallas como Materia primas, Resumen IoT y revisión breve de Equipos y Sensores. Mariela valoró el chat en la misma pagina junto con el formato de información, pero indicó que los datos deben de estar mejor agrupados al ejecutar los comandos de la plataforma. |
+| Distrito | Cercado de Lima  |
+| Evidencia | ![Entrevista 2 - Segmento 2](assets/img/chapter5/validation/entrevista-mariela-mercado.jpg) |
+| Link | https://shorturl.at/vkckb|
+| Inicio | 19:58 min |
+| Duración | 04:59 min |
+| Resumen | Mariela Alanya es química farmacéutica y responsable del laboratorio de Control de Calidad del Centro Nacional de Productos Biológicos del Instituto Nacional de Salud. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 26/11/2026 por videollamada, con la Web Application en pantalla compartida. Mariela ejecutó los flujos PR-2 y PR-3: en PR-2 consultó el inventario de materias primas y verificó su asignación a lotes de producción; en PR-3 revisó el resumen de monitoreo IoT e inspeccionó el estado de los equipos y sensores. Mariela valoró positivamente el chat integrado en la misma página y el formato general de presentación de datos; no obstante, señaló que la información necesita estar mejor agrupada cuando se ejecutan comandos dentro de la plataforma, para facilitar la lectura e interpretación de los resultados. |
 
-| Numero | 3|
+| Número | 3|
 |---------|--------|
 | **Campo** | **Información** |
 | Nombre | Jorge |
 | Apellido | Cruz |
 | Edad | 23 |
 | Distrito | Chorrillos |
-| Evidencia | ![Entrevista 3 - Segmento 2](report/assets/img/chapter5/validation/entrevista-jorge-cruz.jpg) |
-| Link | https://shorturl.at/HvIxm|
-| Inicio | 15:01 min |
-| Duración | 20:00 min |
-| Resumen | Jorge Cruz es supervisor de producción. La entrevista la realizó Zavaleta Gutierrez, Rodolfo Martin el 15/11/2026 por videollamada, con la Web Application publicada en pantalla compartida; las cámaras solo se ven al inicio del video. Se recorrió el entorno de Producción, entre otras pantallas la recepción de materias primas y el monitoreo IoT. Jorge consideró que DoofPlus es muy útil para su trabajo y que lo empezará a utilizar, pero sintió la interfaz saturada: cada pantalla muestra mucha información a la vez. |
+| Evidencia | ![Entrevista 3 - Segmento 2](assets/img/chapter5/validation/entrevista-jorge-cruz.jpg) |
+| Link | https://shorturl.at/vkckb|
+| Inicio | 24:58 min |
+| Duración | 04:59 min |
+| Resumen | Jorge Cruz es supervisor de producción. La entrevista la realizó Zavaleta Gutierrez, Rodolfo Martin el 15/11/2026 por videollamada, con la Web Application en pantalla compartida; las cámaras de los participantes solo son visibles al inicio del video. Jorge ejecutó los flujos PR-2 y PR-4: en PR-2 consultó las órdenes de producción, revisó el estado de los lotes activos y la recepción de materias primas; en PR-4 revisó las incidencias registradas en los equipos de producción. Jorge consideró que DoofPlus es muy útil para su trabajo diario y manifestó intención de adoptarlo; sin embargo, señaló que la interfaz le resultó saturada, ya que cada pantalla concentra demasiada información simultánea, lo que dificulta identificar rápidamente los datos relevantes. |
 
 ### 5.3.3. Evaluaciones según heurísticas
 
@@ -1950,7 +2085,7 @@ Para el AV2 el equipo hizo una primera evaluación heurística interna sobre los
 **UX Heuristics & Principles Evaluation**
 **Usability – Inclusive Design – Information Architecture**
 
-| | |
+| |     |
 |---|---|
 | **CARRERA** | Ingeniería de Software |
 | **CURSO** | Desarrollo de Aplicaciones Open Source |
@@ -1969,13 +2104,15 @@ El alcance de esta evaluación incluye la revisión de la usabilidad de las sigu
 2. Pasar del Website a la Web Application.
 3. Elegir el entorno de trabajo (QA/QC, Producción o Administración).
 4. Iniciar sesión y corregir los datos del formulario.
+5. Consultar los documentos de calidad, las desviaciones y los planes CAPA (QA/QC).
+6. Consultar las órdenes de producción, los productos, las fórmulas maestras y los lotes (Producción).
+7. Revisar las materias primas, el resumen IoT y los equipos y sensores (QA/QC y Producción).
+8. Recibir materias primas y monitorear los equipos de la planta (Producción).
+9. Liberar un lote con firma electrónica.
 
-No están incluidas en esta versión de la evaluación las siguientes tareas, porque requieren una sesión con usuarios reales de cada rol:
+No están incluidas en esta versión de la evaluación las siguientes tareas, porque ninguna sesión de validación llegó a ejecutarlas:
 
-1. Liberar un lote con firma electrónica.
-2. Registrar una desviación y su plan CAPA.
-3. Registrar una orden y un lote de producción.
-4. Invitar a un usuario y gestionar la suscripción.
+1. Invitar a un usuario y gestionar la suscripción.
 
 **ESCALA DE SEVERIDAD:**
 
@@ -1992,7 +2129,18 @@ No están incluidas en esta versión de la evaluación las siguientes tareas, po
 |---|---|:---:|---|
 | 1 | La primera petición al API, después de un rato sin uso, puede tardar hasta un minuto | 3 | Usability: Visibilidad del estado del sistema |
 | 2 | El Website y la Web Application se abren en inglés aunque el navegador esté en español | 2 | Inclusive Design: Considera la situación |
-| 3 | Mientras carga la fuente de íconos, se ven nombres como «science» o «check_circle» en lugar de los íconos | 1 | Usability: Consistencia y estándares |
+| 3 | La documentación en Scalar indica el servidor con `http://` y la versión 1.0.0 | 2 | Usability: Consistencia y estándares |
+| 4 | Las pantallas del entorno de Producción se perciben saturadas de información | 2 | Usability: Estética y diseño minimalista |
+| 5 | El detalle del lote no muestra la información clave de su avance en producción | 2 | Information Architecture: Is it findable? |
+| 6 | Los datos que resultan de cada acción no están bien agrupados | 2 | Information Architecture: Is it usable? |
+| 7 | Al reportar o generar documentos no se especifican sus límites | 2 | Usability: Prevención de errores |
+| 8 | Los proveedores no quedan bien marcados después de registrarse | 2 | Usability: Visibilidad del estado del sistema |
+| 9 | La cola de prioridades y las decisiones no se diferencian claramente | 2 | Usability: Reconocimiento antes que recuerdo |
+| 10 | El proceso para registrar acciones preventivas no es intuitivo | 2 | Usability: Correspondencia entre el sistema y el mundo real |
+| 11 | El proceso de liberación de lotes requiere mayor orientación para usuarios nuevos | 2 | Usability: Ayuda y documentación |
+| 12 | No existe una guía rápida para comprender los flujos de calidad más complejos | 2 | Usability: Ayuda y documentación |
+| 13 | No existe un mecanismo de notificación para aprobaciones o firmas urgentes | 2 | Usability: Visibilidad del estado del sistema |
+| 14 | No es posible exportar fácilmente el historial completo de un lote | 2 | Usability: Flexibilidad y eficiencia de uso |
 
 **DESCRIPCIÓN DE PROBLEMAS:**
 
@@ -2001,7 +2149,7 @@ No están incluidas en esta versión de la evaluación las siguientes tareas, po
 Severidad: 3
 Heurística violada: Usability - Visibilidad del estado del sistema
 
-Problema: los RESTful Web Services están en el plan gratuito de Render, que suspende el servicio cuando no recibe peticiones. La primera acción contra el API después de ese tiempo (por ejemplo, iniciar sesión) puede tardar cerca de un minuto, y el usuario no sabe si el sistema está procesando o si falló.
+Problema: los RESTful Web Services están en el plan gratuito de Render, que suspende el servicio cuando no recibe peticiones. La primera acción contra el API después de ese tiempo (por ejemplo, iniciar sesión) puede tardar cerca de un minuto. El botón muestra que está cargando, pero no dice por qué tarda, y el usuario no sabe si el sistema sigue procesando o si falló.
 
 Recomendación: mostrar un mensaje de espera («Conectando con DoofPlus…») cuando una petición tarda más de unos segundos y, para producción, usar un plan que no suspenda el servicio.
 
@@ -2014,16 +2162,117 @@ Problema: con el navegador en español (`es-US`, `es-419`) y sin una preferencia
 
 Recomendación: elegir el idioma inicial según el idioma del navegador y guardar la elección del usuario.
 
-**PROBLEMA #3: Mientras carga la fuente de íconos, se ven nombres como «science» o «check_circle» en lugar de los íconos**
+**PROBLEMA #3: La documentación en Scalar indica el servidor con `http://` y la versión 1.0.0**
 
-Severidad: 1
+Severidad: 2
 Heurística violada: Usability - Consistencia y estándares
 
-Problema: en la primera visita a la pantalla de inicio de sesión de la Web Application, los íconos de Material se muestran por un momento como texto («science», «check_circle», «mail») hasta que termina de cargar su fuente.
+Problema: la especificación OpenAPI publicada (https://doofplus-platform-aw.onrender.com/openapi/v1.json) declara el servidor como `http://doofplus-platform-aw.onrender.com/` y la versión `1.0.0`, aunque el API se publica con HTTPS y la versión desplegada es `v1.1.0`. Scalar se abre en HTTPS, así que el navegador bloquea por contenido mixto las peticiones de «Test Request» hacia la dirección `http://`, y quien integra el API no puede saber por la documentación qué versión está usando.
 
-Recomendación: ocultar los íconos hasta que la fuente esté lista (`font-display: block`) o incluir la fuente de íconos con la aplicación.
+Recomendación: declarar el servidor con `https://` (o tomar el esquema de la petición detrás del proxy de Render) y leer la versión del documento OpenAPI desde la versión del proyecto.
 
-**Aspectos que cumplen las heurísticas:** el formulario de inicio de sesión marca cada campo obligatorio vacío con un mensaje claro («Enter a valid work email.», «Enter your password.»), permite mostrar la contraseña y explica antes de empezar que se pedirá un código de dos pasos; las imágenes del Website tienen texto alternativo y las dos aplicaciones tienen enlaces a los términos y la privacidad en el pie de página.
+Estado en la TB2: corregido en los RESTful Web Services. El documento OpenAPI toma la versión del proyecto y respeta las cabeceras del proxy de Render, así que declara el servidor con `https://`; se publica con el release del Sprint 4.
+
+**PROBLEMA #4: Las pantallas del entorno de Producción se perciben saturadas de información**
+
+Severidad: 2
+Heurística violada: Usability - Estética y diseño minimalista
+
+Problema: en la entrevista de validación (5.3.2), el supervisor de producción consideró útil la Web Application, pero sintió la interfaz saturada, con mucha información a la vez en cada pantalla. En la TB2, la especialista de Aseguramiento de la Calidad también pidió mejorar la forma en que se muestra la información.
+
+Recomendación: dejar en cada pantalla solo lo que el rol necesita para su tarea principal y agrupar el resto en secciones plegables o pestañas.
+
+**PROBLEMA #5: El detalle del lote no muestra la información clave de su avance en producción**
+
+Severidad: 2
+Heurística violada: Information Architecture - Is it findable?
+
+Problema: en su sesión (5.3.2), el químico farmacéutico de producción recorrió las órdenes, los productos y las fórmulas, y al ver los lotes señaló que falta información clave del desarrollo de cada lote.
+
+Recomendación: mostrar en el detalle del lote, en un solo lugar, la orden y la fórmula de origen, la operación en curso, el avance, los materiales consumidos y las incidencias, con la línea de tiempo de sus eventos.
+
+**PROBLEMA #6: Los datos que resultan de cada acción no están bien agrupados**
+
+Severidad: 2
+Heurística violada: Information Architecture - Is it usable?
+
+Problema: la responsable del laboratorio de Control de Calidad revisó las materias primas, el resumen IoT y los equipos y sensores (5.3.2). Valoró el formato de la información, pero indicó que, al ejecutar las acciones de la plataforma, los datos que resultan deberían estar mejor agrupados.
+
+Recomendación: mostrar los resultados de cada acción dentro del registro al que pertenecen (por ejemplo, las lecturas y alertas dentro del equipo y su sensor, o la inspección dentro del lote de materia prima) y agrupar las listas por ese registro.
+
+**PROBLEMA #7: Al reportar o generar documentos no se especifican sus límites**
+
+Severidad: 2
+Heurística violada: Usability - Prevención de errores
+
+Problema: la especialista de Aseguramiento de la Calidad recorrió los documentos, las desviaciones y los planes CAPA (5.3.2) y señaló que, al reportar o generar documentos, la aplicación no especifica sus límites.
+
+Recomendación: indicar en cada formulario de Quality, antes de enviarlo, qué campos son obligatorios, sus rangos o formatos permitidos y su largo máximo, y validar cada campo al completarlo.
+
+**PROBLEMA #8: Los proveedores no quedan bien marcados después de registrarse**
+
+Severidad: 2
+Heurística violada: Usability - Visibilidad del estado del sistema
+
+Problema: en la misma sesión, la especialista de Aseguramiento de la Calidad indicó que los proveedores deberían quedar mejor marcados después de registrarse.
+
+Recomendación: confirmar el registro con un mensaje y resaltar el proveedor nuevo en la lista (o abrir su detalle) justo después de guardarlo.
+
+**PROBLEMA #9: La cola de prioridades y las decisiones no se diferencian claramente**
+
+Severidad: 2
+Heurística violada: Usability - Reconocimiento antes que recuerdo
+
+Problema: durante la validación del entorno QA/QC, la especialista identificó dificultades para distinguir visualmente la cola de prioridades de las decisiones pendientes dentro del resumen de calidad. Ambos elementos presentan una apariencia similar, lo que obliga al usuario a revisar el contenido detalladamente para entender su propósito.
+
+Recomendación: diferenciar ambos elementos mediante etiquetas, iconografía, colores o encabezados específicos que permitan reconocer rápidamente si se trata de una prioridad operativa o de una decisión pendiente.
+
+**PROBLEMA #10: El proceso para registrar acciones preventivas no es intuitivo**
+
+Severidad: 2
+Heurística violada: Usability - Correspondencia entre el sistema y el mundo real
+
+Problema: al intentar registrar una acción preventiva dentro del flujo CAPA, la entrevistada esperaba encontrar un formulario estructurado. Sin embargo, el sistema presenta inicialmente un campo de entrada directa, generando incertidumbre sobre el procedimiento correcto para registrar la acción.
+
+Recomendación: mostrar un formulario guiado para la creación de acciones preventivas o incorporar indicaciones visuales que expliquen claramente los pasos necesarios para completar el registro.
+
+**PROBLEMA #11: El proceso de liberación de lotes requiere mayor orientación para usuarios nuevos**
+
+Severidad: 2
+Heurística violada: Usability - Ayuda y documentación
+
+Problema: durante la ejecución de la tarea de liberación de lotes (QA-6), los usuarios comprendieron el flujo, pero indicaron que el proceso incorpora múltiples validaciones, revisiones y pasos previos que pueden resultar complejos para personas que utilizan el sistema por primera vez.
+
+Recomendación: incorporar ayudas contextuales, mensajes explicativos y guías paso a paso durante el proceso de revisión y liberación de lotes para facilitar su ejecución y reducir la curva de aprendizaje.
+
+**PROBLEMA #12: No existe una guía rápida para comprender los flujos de calidad más complejos**
+
+Severidad: 2
+Heurística violada: Usability - Ayuda y documentación
+
+Problema: los entrevistados del segmento QA/QC valoraron las funcionalidades del sistema, pero señalaron que algunos procesos, especialmente los relacionados con desviaciones, CAPA y liberación de lotes, requieren un nivel de conocimiento previo que podría dificultar la adopción inicial de la plataforma.
+
+Recomendación: incorporar tutoriales interactivos, recorridos guiados o documentación contextual dentro de la aplicación que expliquen los principales flujos operativos y regulatorios del sistema.
+
+**PROBLEMA #13: No existe un mecanismo de notificación para aprobaciones o firmas urgentes**
+
+Severidad: 2
+Heurística violada: Usability - Visibilidad del estado del sistema
+
+Problema: durante la validación se identificó la necesidad de alertar oportunamente a los responsables cuando existen aprobaciones, firmas electrónicas o revisiones pendientes. Actualmente el sistema no comunica de forma proactiva estas actividades críticas.
+
+Recomendación: implementar notificaciones automáticas por correo electrónico y dentro de la aplicación para recordar tareas pendientes relacionadas con aprobaciones, firmas y procesos de calidad.
+
+**PROBLEMA #14: No es posible exportar fácilmente el historial completo de un lote**
+
+Severidad: 2
+Heurística violada: Usability - Flexibilidad y eficiencia de uso
+
+Problema: durante la revisión de la trazabilidad y liberación de lotes, el entrevistado indicó que sería útil disponer de un único documento consolidado con toda la información histórica del lote para auditorías, revisiones regulatorias y consultas posteriores.
+
+Recomendación: incorporar una función de exportación que permita generar un PDF único con la trazabilidad completa del lote, incluyendo registros de producción, desviaciones, CAPA, aprobaciones y firmas electrónicas correspondientes.
+
+**Aspectos que cumplen las heurísticas:** los usuarios de los dos segmentos valoraron el chat entre equipos en la misma página y el formato con que se presenta la información; cada entorno de la pantalla de inicio de sesión explica qué módulos tiene antes de elegirlo; el formulario marca cada campo obligatorio vacío con un mensaje claro («Enter a valid work email.», «Enter your password.»), permite mostrar la contraseña, explica antes de empezar que se pedirá un código de dos pasos y desactiva «Verify» hasta que el código tiene 6 dígitos; las dos aplicaciones tienen enlaces a los términos y la privacidad en el pie de página.
 
 ## 5.4. Video About-the-Product
 
