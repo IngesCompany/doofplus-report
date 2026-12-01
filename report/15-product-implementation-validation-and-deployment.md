@@ -1879,7 +1879,7 @@ En esta sección se registra y explica el avance en términos de producto y trab
 | **Time** | 10:00 AM |
 | **Location** | Reunión virtual vía Discord |
 | **Prepared By** | Zavaleta Gutierrez, Rodolfo Martin  |
-| **Attendees (to planning meeting)** | Angulo Ramírez, Marcelo Martín / [Completar nombre] / Flores Martinez, Ricardo Andres / Rojas Ambicho, Nestor Daniel / Zavaleta Gutierrez, Rodolfo Martin |
+| **Attendees (to planning meeting)** | Angulo Ramírez, Marcelo Martín / Quispe Almonacid, Andre Sebastian / Flores Martinez, Ricardo Andres / Rojas Ambicho, Nestor Daniel / Zavaleta Gutierrez, Rodolfo Martin |
 | **Sprint 3 Review Summary** | Se entregó la primera versión desplegada de los RESTful Web Services (`v1.3.0`) con los seis bounded contexts, documentada con OpenAPI, y la Web Application `v1.4.0`, que ya no usa la Fake API. Como feedback, quedaron pendientes las fachadas ACL (T140 y T156), la policy que abre una desviación desde una incidencia (T163), el escalamiento de incidencias (T155) y los endpoints de calibraciones y mantenimientos (T149), además de las notificaciones en tiempo real, los indicadores y los reportes. |
 | **Sprint 3 Retrospective Summary** | Como acierto, el equipo publicó varias versiones del API y de la Web Application en pocos días siguiendo GitFlow. Como oportunidades de mejora, se acordó unir las feature branches a `develop` al terminar cada bounded context (las ramas `feature/quality` y `feature/monitoring` acumularon más de cien commits antes de unirse), repartir los commits a lo largo del sprint y actualizar el estado de cada tarea en Jira al terminar. |
 | **Sprint Goal & User Stories** | |
@@ -1894,8 +1894,8 @@ En el Sprint 4 se consideraron el Website, la Web Application y, en los RESTful 
 | Team Member (Last Name, First Name) | GitHub Username | Website | Web Application | Manufacturing | IoT Monitoring | Quality & Compliance | Notifications | Releases & Deployment | Documentation |
 |-------------------------------------|-----------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Angulo Ramírez, Marcelo Martín | Zock2005 | | | | L | | L | | C |
-| [Completar nombre] | [Completar usuario] | C | L | | | C | C | | C |
-| Flores Martinez, Ricardo Andres | Nitoryu28 | | | | | L | C | | |
+| Quispe Almonacid, Andre Sebastian| Seb2920 | C | L | | | C | C | | C |
+| Flores Martinez, Ricardo Andres | Nitoryu28 | | | | | L | C || |
 | Rojas Ambicho, Nestor Daniel | danRO-20 | L | | | | C | C | L | C |
 | Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | | C | L | | | | | L |
 
