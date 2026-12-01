@@ -109,5 +109,6 @@
 | 3.6.12 | 01/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V: los Sprint Backlogs 1 a 3 tienen 120 tareas, todas estimadas entre 4 y 8 horas, igual que en Jira: las tareas de una misma persona para una misma User Story se agrupan en una sola, una tarea que sigue bajo 4 horas se estima en 4 y las dos tareas de 10 horas (T199 y T200) se dividen en dos (T231 y T232). |
 | 3.6.13 | 01/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V: los Sprint Goals de los Sprints 1 a 3 siguen la plantilla del enunciado con el foco en los usuarios y una confirmación medible; el del Sprint 3 deja de centrarse en el despliegue y, como el ejemplo del enunciado para un API, incluye a los frontend developers que consumen los servicios. |
 | 3.6.14 | 01/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Student Outcome: las celdas «Acciones realizadas» siguen el formato del Anexo A del enunciado (apellidos y nombres del integrante y, debajo, cada entrega en cursiva con sus acciones). |
+| 3.6.15 | 01/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Carátula: vuelve a la plantilla de carátula del curso (sin la línea de facultad y con el título «Informe del Trabajo Final»), que el PDF reproduce línea por línea; se mantiene el mes de la entrega. |
 
 ---
