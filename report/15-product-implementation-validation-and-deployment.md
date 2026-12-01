@@ -2006,7 +2006,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Edad | 64  |
 | Distrito | San Miguel  |
 | Evidencia | ![Entrevista 1 - Segmento 1](assets/img/chapter5/validation/entrevista-julia-zotelo.jpg) |
-| Link | https://shorturl.at/FKU1x|
+| Link | https://shorturl.at/vkckb|
 | Inicio | 00:00 min |
 | Duración | 04:59 min |
 | Resumen | Julia Collasos es química farmacéutica en el área de Aseguramiento de la Calidad. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 26/11/2026 por videollamada, con la Web Application en pantalla compartida. Julia completó las tareas asignadas: en el flujo QA-2 navegó por el repositorio de documentos de calidad, revisó versiones y el flujo de aprobación con firma electrónica; en el flujo QA-3 revisó una desviación, realizó su evaluación de riesgo y revisó el seguimiento de las acciones CAPA asociadas. Julia consideró que la plataforma puede ser una buena opción para su área, pero señaló que debe mejorar en la presentación de información al momento de reportar o generar documentos —indicando con mayor claridad los límites y campos requeridos— y que los proveedores deberían quedar mejor diferenciados visualmente una vez registrados. |
@@ -2019,7 +2019,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Edad | 27  |
 | Distrito | Chorrillos  |
 | Evidencia | ![Entrevista 2 - Segmento 1](assets/img/chapter5/validation/entrevista-mariana-pinedo.jpg) |
-| Link | https://shorturl.at/FKU1x|
+| Link | https://shorturl.at/vkckb|
 | Inicio | 05:00 min |
 | Duración | 04:59 min |
 | Resumen | Mariana Morocho, profesional del área de Calidad, participó en una entrevista realizada por Cobades Zamora, Yhoshua Hebert el 28/11/2026 por videollamada, con la aplicación DoofPlus compartida en pantalla. Mariana completó las tareas asignadas: en el flujo QA-1 ingresó a DoofPlus y accedió al entorno de QA/QC; en el flujo QA-2 buscó procedimientos y revisó versiones vigentes de documentación de calidad; en el flujo QA-3 revisó una desviación y el seguimiento de las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad de un lote y realizó su liberación. Mariana consideró que la plataforma puede ser una buena opción para la gestión de calidad, pero señaló que algunos procesos podrían ser más intuitivos para usuarios nuevos. Indicó que la diferenciación entre ciertos elementos del resumen de calidad debería ser más clara y recomendó contar con tutoriales o guías paso a paso para facilitar la comprensión de funcionalidades complejas. |
@@ -2032,7 +2032,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Edad | 29 |
 | Distrito | Chorrillos|
 | Evidencia | ![Entrevista 3 - Segmento 1](assets/img/chapter5/validation/entrevista-guillermo-rodiguez.jpg) |
-| Link | https://shorturl.at/FKU1x|
+| Link | https://shorturl.at/vkckb|
 | Inicio | 10:00 min |
 | Duración | 04:58 min |
 | Resumen | Domingo Guillermo Aguirre Rodríguez, químico farmacéutico y analista de control de calidad en un laboratorio farmacéutico, participó en una entrevista realizada por Zavaleta Gutierrez, Rodolfo Martin el 28/11/2026 por videollamada, con la Web Application de DoofPlus compartida en pantalla. Domingo completó las tareas asignadas: en el flujo QA-1 ingresó a DoofPlus y accedió al entorno de QA/QC; en el flujo QA-2 gestionó la documentación de calidad revisando procedimientos y versiones vigentes; en el flujo QA-3 revisó una desviación y las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad completa de un lote y el proceso de liberación mediante firma electrónica. Domingo consideró que la plataforma puede ser una buena opción para laboratorios farmacéuticos, destacando la centralización de la información de calidad, la mejora de la trazabilidad y la reducción de procesos manuales. Asimismo, sugirió incorporar notificaciones automáticas por correo para firmas urgentes y una funcionalidad para exportar el historial completo de un lote en un único archivo PDF. |
@@ -2047,7 +2047,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Edad | 68 |
 | Distrito | Cercado de Arequipa  |
 | Evidencia | ![Entrevista 1 - Segmento 2](assets/img/chapter5/validation/entrevista-alberto-vega.jpg) |
-| Link | https://shorturl.at/FKU1x|
+| Link | https://shorturl.at/vkckb|
 | Inicio | 14:58 min |
 | Duración | 04:59 min |
 | Resumen | Alberto Valle es químico farmacéutico con cerca de cuarenta años de experiencia en producción farmacéutica. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 25/11/2026 por videollamada. Alberto visitó primero el Website de DoofPlus, donde exploró la propuesta de valor del producto, e inició sesión en el entorno de Producción de la Web Application (PR-1). A continuación ejecutó el flujo PR-2: consultó las órdenes de producción activas, revisó el catálogo de productos con sus fórmulas maestras y el historial de los lotes. Alberto destacó como punto positivo el chat integrado entre equipos, que facilita la comunicación sin salir de la plataforma; sin embargo, indicó que la sección de lotes carece de información clave para el seguimiento real del proceso productivo y que ese apartado debería ampliarse. |
@@ -2060,7 +2060,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Edad | 35  |
 | Distrito | Cercado de Lima  |
 | Evidencia | ![Entrevista 2 - Segmento 2](assets/img/chapter5/validation/entrevista-mariela-mercado.jpg) |
-| Link | https://shorturl.at/FKU1x|
+| Link | https://shorturl.at/vkckb|
 | Inicio | 19:58 min |
 | Duración | 04:59 min |
 | Resumen | Mariela Alanya es química farmacéutica y responsable del laboratorio de Control de Calidad del Centro Nacional de Productos Biológicos del Instituto Nacional de Salud. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 26/11/2026 por videollamada, con la Web Application en pantalla compartida. Mariela ejecutó los flujos PR-2 y PR-3: en PR-2 consultó el inventario de materias primas y verificó su asignación a lotes de producción; en PR-3 revisó el resumen de monitoreo IoT e inspeccionó el estado de los equipos y sensores. Mariela valoró positivamente el chat integrado en la misma página y el formato general de presentación de datos; no obstante, señaló que la información necesita estar mejor agrupada cuando se ejecutan comandos dentro de la plataforma, para facilitar la lectura e interpretación de los resultados. |
@@ -2073,7 +2073,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 | Edad | 23 |
 | Distrito | Chorrillos |
 | Evidencia | ![Entrevista 3 - Segmento 2](assets/img/chapter5/validation/entrevista-jorge-cruz.jpg) |
-| Link | https://shorturl.at/FKU1x|
+| Link | https://shorturl.at/vkckb|
 | Inicio | 24:58 min |
 | Duración | 04:59 min |
 | Resumen | Jorge Cruz es supervisor de producción. La entrevista la realizó Zavaleta Gutierrez, Rodolfo Martin el 15/11/2026 por videollamada, con la Web Application en pantalla compartida; las cámaras de los participantes solo son visibles al inicio del video. Jorge ejecutó los flujos PR-2 y PR-4: en PR-2 consultó las órdenes de producción, revisó el estado de los lotes activos y la recepción de materias primas; en PR-4 revisó las incidencias registradas en los equipos de producción. Jorge consideró que DoofPlus es muy útil para su trabajo diario y manifestó intención de adoptarlo; sin embargo, señaló que la interfaz le resultó saturada, ya que cada pantalla concentra demasiada información simultánea, lo que dificulta identificar rápidamente los datos relevantes. |
