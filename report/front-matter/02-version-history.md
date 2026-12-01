@@ -102,5 +102,6 @@
 | 3.6.5 | 01/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo III: TS04 (en 3.2 y en el Product Backlog) se redacta desde el Developer de la integración IoT, que consume el endpoint de telemetría del RESTful API, como las demás Technical Stories. |
 | 3.6.6 | 01/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V: en 5.3.3 cada problema indica la sesión de estudio de la que proviene (entrevista, segmento y minuto del video de validación), el problema 3 describe la documentación publicada del API de DoofPlus (Swagger UI, `localhost:8080` y versión 1.3.0) y se corrige la introducción de la sección. |
 | 3.6.7 | 01/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulos I y II: ortografía (tildes en «Número», «Características» y «tecnología», signos de interrogación en la guía de entrevistas) y se quita una «X» suelta al inicio del resumen de una entrevista. |
+| 3.6.8 | 01/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Collaboration Insights: se agregan la entrega AV1 (actividades y commits de cada integrante hasta el 21/09/2026) y la tabla de mejoras aplicadas según la retroalimentación del AV2; se corrige el usuario de GitHub de Flores Martinez, Ricardo Andres. |
 
 ---
