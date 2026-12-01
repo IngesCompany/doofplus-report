@@ -39,5 +39,5 @@ filters:
   - pandoc/report.lua
 
 metadata:
-  title: Informe del Trabajo Final - DoofPlus
+  title: Informe de Trabajo Final - DoofPlus
   lang: es-PE

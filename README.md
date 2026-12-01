@@ -1,4 +1,4 @@
-# Informe del Trabajo Final - DoofPlus
+# Informe de Trabajo Final - DoofPlus
 
 Informe del startup **IngesCompany** para el curso **1ASI0729 Desarrollo de Aplicaciones Open Source** (NRC 7742, periodo 202620). El informe se escribe como Docs-as-Code: cada sección es un archivo Markdown dentro de [`report/`](report), numerado en el orden en que se compila, y el PDF de cada entrega se exporta con Pandoc (ver [`pandoc/README.md`](pandoc/README.md)).
 
