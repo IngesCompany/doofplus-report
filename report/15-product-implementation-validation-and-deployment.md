@@ -1974,7 +1974,7 @@ Cada sesión dura entre 20 y 30 minutos, se graba y sigue este orden:
 | W2. Encontrar la sección de su segmento y entrar a la Web Application desde su botón | Si el llamado a la acción por segmento es claro |
 | W3. Revisar los planes y las preguntas frecuentes | Si la información de planes responde sus dudas |
 
-**Web Application:** https://ingescompany-frontend.web.app. Los user flows son los de la sección 4.4.4.
+**Web Application:** https://doofplus-webapp.web.app.. Los user flows son los de la sección 4.4.4.
 
 | Segmento | User flow (4.4.4) | Tarea que se le da al usuario |
 |---|---|---|
@@ -2078,7 +2078,7 @@ En el marco de la TB2 se realizaron seis sesiones de validación de las funciona
 
 ### 5.3.3. Evaluaciones según heurísticas
 
-Para el AV2 el equipo hizo una primera evaluación heurística interna sobre los productos publicados, con el formato del curso (Anexo D). Las sesiones de validación con usuarios de los segmentos objetivo (5.3.1 y 5.3.2) se hacen en la TB2, y esta evaluación se repetirá sobre ellas.
+Para el AV2 el equipo hizo una primera evaluación heurística interna sobre los productos publicados, con el formato del curso (Anexo D). Las sesiones de validación con usuarios de los segmentos objetivo (5.3.1 y 5.3.2) En la TB2 la evaluación se actualizó con todas las sesiones de validación.
 
 **UX Heuristics & Principles Evaluation**
 **Usability – Inclusive Design – Information Architecture**
@@ -2127,7 +2127,7 @@ No están incluidas en esta versión de la evaluación las siguientes tareas, po
 |---|---|:---:|---|
 | 1 | La primera petición al API, después de un rato sin uso, puede tardar hasta un minuto | 3 | Usability: Visibilidad del estado del sistema |
 | 2 | El Website y la Web Application se abren en inglés aunque el navegador esté en español | 2 | Inclusive Design: Considera la situación |
-| 3 | La documentación en Scalar indica el servidor con `http://` y la versión 1.0.0 | 2 | Usability: Consistencia y estándares |
+| 3 | La documentación en Swagger UI indica el servidor con `http://` y la versión 1.0.0 | 2 | Usability: Consistencia y estándares |
 | 4 | Las pantallas del entorno de Producción se perciben saturadas de información | 2 | Usability: Estética y diseño minimalista |
 | 5 | El detalle del lote no muestra la información clave de su avance en producción | 2 | Information Architecture: Is it findable? |
 | 6 | Los datos que resultan de cada acción no están bien agrupados | 2 | Information Architecture: Is it usable? |
@@ -2160,12 +2160,12 @@ Problema: con el navegador en español (`es-US`, `es-419`) y sin una preferencia
 
 Recomendación: elegir el idioma inicial según el idioma del navegador y guardar la elección del usuario.
 
-**PROBLEMA #3: La documentación en Scalar indica el servidor con `http://` y la versión 1.0.0**
+**PROBLEMA #3: La documentación en Swagger UI indica el servidor con `http://` y la versión 1.3.0**
 
 Severidad: 2
 Heurística violada: Usability - Consistencia y estándares
 
-Problema: la especificación OpenAPI publicada (https://doofplus-platform-aw.onrender.com/openapi/v1.json) declara el servidor como `http://doofplus-platform-aw.onrender.com/` y la versión `1.0.0`, aunque el API se publica con HTTPS y la versión desplegada es `v1.1.0`. Scalar se abre en HTTPS, así que el navegador bloquea por contenido mixto las peticiones de «Test Request» hacia la dirección `http://`, y quien integra el API no puede saber por la documentación qué versión está usando.
+Problema: la especificación OpenAPI publicada (https://doofplus-platform.onrender.com/swagger-ui/index.html) declara el servidor como `https://doofplus-platform.onrender.com/swagger-ui/index.html` y la versión `1.0.0`, aunque el API se publica con HTTPS y la versión desplegada es `v1.1.0`. Scalar se abre en HTTPS, así que el navegador bloquea por contenido mixto las peticiones de «Test Request» hacia la dirección `http://`, y quien integra el API no puede saber por la documentación qué versión está usando.
 
 Recomendación: declarar el servidor con `https://` (o tomar el esquema de la petición detrás del proxy de Render) y leer la versión del documento OpenAPI desde la versión del proyecto.
 
