@@ -144,7 +144,7 @@ Teniendo en cuenta la importancia de la información que pueden proporcionar los
 
 - ¿Cuál es su nombre?
 - ¿Cuál es su edad?
-- ¿Que dispositivo y buscador emplea?
+- ¿Qué dispositivo y qué navegador emplea?
 - ¿Cuál es su cargo actual dentro de la organización?
 - ¿Cuántos años de experiencia tiene trabajando en aseguramiento o control de calidad farmacéutica?
 
@@ -167,7 +167,7 @@ Teniendo en cuenta la importancia de la información que pueden proporcionar los
 
 - ¿Cuál es su nombre?
 - ¿Cuál es su edad?
-- ¿Que dispositivo y buscador emplea?
+- ¿Qué dispositivo y qué navegador emplea?
 - ¿Cuál es su cargo actual dentro de la organización?
 - ¿Cuántos años de experiencia tiene supervisando procesos de producción farmacéutica?
 
@@ -190,7 +190,7 @@ En esta sección se presentan los resultados obtenidos de las entrevistas realiz
 
 **Segmento 1: Especialista de Aseguramiento y Control de Calidad (QA/QC)**
 
-| Numero | 1 |
+| Número | 1 |
 |---------|--------|
 | **Campo** | **Información** |
 | Nombre | María |
@@ -204,7 +204,7 @@ En esta sección se presentan los resultados obtenidos de las entrevistas realiz
 | Tecnología | Pc con Windows; Chrome; En papel; correo y WhatsApp. |
 | Resumen | María México es química farmacéutica y se desempeña en el área de Control de Calidad de un laboratorio farmacéutico. Entre sus funciones principales se encuentran la validación de procesos, la revisión documental, la verificación de equipos y la evaluación del personal analista para asegurar el cumplimiento de los estándares de calidad.<br><br>Para el desarrollo de sus actividades utiliza computadoras y sistemas digitales de gestión de calidad, complementados con documentación física. Gestiona información relacionada con registros de análisis, protocolos, reportes de conformidad y no conformidad, resultados analíticos e informes de validación.<br><br>Uno de los principales problemas identificados es la revisión manual de cálculos e informes analíticos antes de registrar los resultados en el sistema, actividad que consume una cantidad considerable de tiempo y aumenta el riesgo de errores operativos. Asimismo, la coexistencia de procesos físicos y digitales genera tareas repetitivas y mayores esfuerzos de control.<br><br>Las desviaciones detectadas son investigadas mediante el análisis de posibles causas asociadas al personal, los equipos o el producto, manteniendo registros actualizados para auditorías e inspecciones regulatorias.<br><br>María considera que la implementación de una plataforma integrada que permita automatizar la revisión de resultados, generar reportes automáticos y centralizar la documentación de calidad contribuiría significativamente a reducir la carga administrativa y mejorar la trazabilidad de la información. |
 
-| Numero | 2 |
+| Número | 2 |
 |---------|--------|
 | **Campo** | **Información** |
 | Nombre | Julia  |
@@ -218,7 +218,7 @@ En esta sección se presentan los resultados obtenidos de las entrevistas realiz
 | Tecnología | Pc con Windows; Edge; Excel y Word; correo y WhatsApp. |
 | Resumen | Julia Collasos Zotelo es química farmacéutica y trabaja en el área de Aseguramiento de la Calidad del Centro de Producción de Productos Biológicos del Instituto Nacional de Salud. Sus funciones incluyen la supervisión del sistema de calidad, la verificación del cumplimiento de las Buenas Prácticas de Manufactura (BPM), la revisión documental y la participación en auditorías internas y externas.<br><br>Para ejecutar sus actividades utiliza computadora o laptop, Microsoft Word, Microsoft Excel, Google Chrome y sistemas institucionales de gestión documental y control de procesos. Asimismo, trabaja con procedimientos normalizados, registros de producción, protocolos de validación, documentación técnica y sistemas de trazabilidad de lotes.<br><br>Julia destaca que la organización dispone de mecanismos que permiten identificar información relacionada con proveedores, materias primas, operadores y productos terminados. Sin embargo, menciona que existen dificultades para acceder oportunamente a determinadas fuentes de información y que algunos problemas se originan cuando los colaboradores no siguen adecuadamente los procedimientos establecidos.<br><br>Las desviaciones y no conformidades son registradas e investigadas mediante metodologías de análisis de causa raíz, implementándose acciones correctivas y preventivas coordinadas por equipos multidisciplinarios.<br><br>Considera que una de las principales oportunidades de mejora consiste en fortalecer las capacidades del personal para analizar problemas, mejorar el registro de información y asumir una cultura de calidad compartida por toda la organización. |
 
-| Numero | 3 |
+| Número | 3 |
 |---------|--------|
 | **Campo** | **Información** |
 | Nombre | Edith |
@@ -234,7 +234,7 @@ En esta sección se presentan los resultados obtenidos de las entrevistas realiz
 
 **Segmento 2: Jefe o Supervisor de Producción Farmacéutica**
 
-| Numero | 1 |
+| Número | 1 |
 |---------|--------|
 | **Campo** | **Información** |
 | Nombre | Alberto |
@@ -246,9 +246,9 @@ En esta sección se presentan los resultados obtenidos de las entrevistas realiz
 | Inicio | 14:35 min |
 | Duración | 04:48 min |
 | Tecnología | Laptop con Windows; Chrome; Excel y Word; correo y WhatsApp. |
-| Resumen | X<br><br>Alberto Valle Vega es químico farmacéutico y cuenta con cerca de cuarenta años de experiencia en la industria farmacéutica. Actualmente participa en actividades relacionadas con la supervisión de procesos de producción, el seguimiento de la fabricación de jarabes, inyectables, cremas y tabletas, así como en la coordinación con las áreas responsables del control y aseguramiento de la calidad.<br><br>Para el desarrollo de sus actividades utiliza documentación técnica, procedimientos operativos, registros de producción y sistemas de control asociados a los procesos de manufactura. Asimismo, trabaja con información relacionada con materiales de empaque, parámetros de producción, resultados de muestreo y reportes de calidad necesarios para la liberación de productos.<br><br>La gestión de la producción requiere un seguimiento continuo de los lotes mediante controles documentados y actividades de verificación realizadas antes y durante la fabricación. Sin embargo, señala que muchas actividades de control continúan dependiendo de registros manuales, muestreos y revisiones documentales que demandan tiempo y coordinación entre distintas áreas.<br><br>Las desviaciones identificadas durante la producción son registradas e investigadas mediante procedimientos establecidos. Cuando se detectan problemas recurrentes o situaciones críticas, pueden realizarse investigaciones más exhaustivas e incluso detener temporalmente la producción hasta completar las evaluaciones correspondientes.<br><br>Alberto considera que una mayor digitalización de los procesos productivos permitiría optimizar el monitoreo de lotes, agilizar el acceso a la información y fortalecer la coordinación entre Producción y Calidad, mejorando la trazabilidad y reduciendo los tiempos asociados a actividades manuales. |
+| Resumen | Alberto Valle Vega es químico farmacéutico y cuenta con cerca de cuarenta años de experiencia en la industria farmacéutica. Actualmente participa en actividades relacionadas con la supervisión de procesos de producción, el seguimiento de la fabricación de jarabes, inyectables, cremas y tabletas, así como en la coordinación con las áreas responsables del control y aseguramiento de la calidad.<br><br>Para el desarrollo de sus actividades utiliza documentación técnica, procedimientos operativos, registros de producción y sistemas de control asociados a los procesos de manufactura. Asimismo, trabaja con información relacionada con materiales de empaque, parámetros de producción, resultados de muestreo y reportes de calidad necesarios para la liberación de productos.<br><br>La gestión de la producción requiere un seguimiento continuo de los lotes mediante controles documentados y actividades de verificación realizadas antes y durante la fabricación. Sin embargo, señala que muchas actividades de control continúan dependiendo de registros manuales, muestreos y revisiones documentales que demandan tiempo y coordinación entre distintas áreas.<br><br>Las desviaciones identificadas durante la producción son registradas e investigadas mediante procedimientos establecidos. Cuando se detectan problemas recurrentes o situaciones críticas, pueden realizarse investigaciones más exhaustivas e incluso detener temporalmente la producción hasta completar las evaluaciones correspondientes.<br><br>Alberto considera que una mayor digitalización de los procesos productivos permitiría optimizar el monitoreo de lotes, agilizar el acceso a la información y fortalecer la coordinación entre Producción y Calidad, mejorando la trazabilidad y reduciendo los tiempos asociados a actividades manuales. |
 
-| Numero | 2 |
+| Número | 2 |
 |---------|--------|
 | **Campo** | **Información** |
 | Nombre | Mariela |
@@ -262,7 +262,7 @@ En esta sección se presentan los resultados obtenidos de las entrevistas realiz
 | Tecnología | Pc con Windows; Chrome; Excel y Word; correo y WhatsApp. |
 | Resumen | Mariela Alanya Mercado es química farmacéutica y responsable del laboratorio de Control de Calidad del Centro Nacional de Productos Biológicos del Instituto Nacional de Salud. Sus funciones comprenden la supervisión de análisis, ensayos de calidad, gestión de recursos, mantenimiento de equipos y adquisición de insumos necesarios para las operaciones del laboratorio.<br><br>Para desarrollar sus actividades utiliza principalmente computadoras o laptops, Microsoft Excel, correos electrónicos y documentación física, además de registros digitales asociados al seguimiento de lotes y resultados analíticos.<br><br>La documentación gestionada incluye hojas de cálculo, formularios de control, registros de análisis, documentación técnica, expedientes de lotes y comunicaciones entre áreas relacionadas con la fabricación y evaluación de productos biológicos.<br><br>Una de las principales dificultades identificadas es que la información suele encontrarse distribuida entre archivos digitales, correos electrónicos, formularios físicos y documentación impresa, dificultando la búsqueda de antecedentes y aumentando el riesgo de pérdida, duplicidad o inconsistencia de registros.<br><br>Las incidencias y desviaciones detectadas durante la producción son comunicadas a las áreas correspondientes para su evaluación, investigación y aplicación de acciones correctivas.<br><br>Mariela considera que una plataforma centralizada permitiría integrar documentación, registros de lotes e información de calidad dentro de un mismo entorno, mejorando la trazabilidad, reduciendo actividades manuales y facilitando el acceso seguro a la información. |
 
-| Numero | 3 |
+| Número | 3 |
 |---------|--------|
 | **Campo** | **Información** |
 | Nombre | Rick |
@@ -282,7 +282,7 @@ En esta sección se presenta el análisis detallado de la información recolecta
 
 ##### Segmento 1: Especialista de Aseguramiento y Control de Calidad (QA/QC)
 
-**Caracteristicas Objetivas:**
+**Características objetivas:**
 
 - Respecto a la infraestructura tecnológica utilizada, el 100% utiliza computadoras o laptops como herramienta principal de trabajo. Asimismo, el 33% utiliza dispositivos Android como apoyo para actividades operativas y consulta de información.
 - En relación con las tecnologías empleadas, el 100% utiliza sistemas digitales de registro o gestión institucional, mientras que el 33% utiliza Microsoft Word, el 33% utiliza Microsoft Excel y el 33% utiliza Google Chrome como herramientas complementarias para la gestión documental y el acceso a información corporativa.
@@ -290,7 +290,7 @@ En esta sección se presenta el análisis detallado de la información recolecta
 - Por otro lado, el 67% de los entrevistados manifestó dificultades relacionadas con la búsqueda, acceso o integración de información proveniente de diferentes fuentes, situación que genera retrasos en actividades de validación, consulta y seguimiento de registros.
 - Finalmente, el 100% participa en procesos de gestión de incidencias, desviaciones, no conformidades o eventos que requieren trazabilidad y seguimiento documental, reflejando la necesidad de mantener información confiable y actualizada.
 
-**Características Subjetivas:**
+**Características subjetivas:**
 
 - Desde una perspectiva subjetiva, el 100% de los entrevistados manifestó una percepción favorable hacia la digitalización y automatización de procesos como mecanismo para mejorar la eficiencia operativa.
 - Asimismo, el 67% considera que la automatización de actividades como la elaboración de reportes, la revisión de información y la consolidación de registros permitiría reducir significativamente la carga operativa y los errores humanos.
@@ -303,14 +303,14 @@ En esta sección se presenta el análisis detallado de la información recolecta
 
 ##### Segmento 2: Jefe o Supervisor de Producción Farmacéutica
 
-**Caracteristicas Objetivas:**
+**Características objetivas:**
 
 - Respecto a los dispositivos de trabajo, el 67% de los entrevistados manifestó utilizar computadoras o laptops como herramienta principal para realizar actividades relacionadas con el seguimiento de lotes, gestión documental y consulta de información operativa.
 - En relación con las tecnologías empleadas, el 67% utiliza Microsoft Excel como herramienta para registrar, controlar o analizar información relacionada con la producción, mientras que el 67% utiliza correos electrónicos para coordinar actividades con otras áreas. Además, el 33% utiliza sistemas internos de gestión documental para acceder y administrar registros asociados a la fabricación y control de calidad.
 - Por otra parte, el 100% de los entrevistados utiliza registros físicos, formularios o documentación documental para realizar actividades de seguimiento y control de producción, evidenciando que gran parte de la trazabilidad continúa dependiendo de mecanismos manuales o esquemas híbridos de gestión de información.
 - Asimismo, el 100% considera fundamental el seguimiento de lotes, las desviaciones, los resultados de calidad y los parámetros de producción para la toma de decisiones operativas. Sin embargo, el 67% manifestó dificultades para acceder rápidamente al historial completo de un lote debido a que la información se encuentra distribuida entre documentos físicos, correos electrónicos y archivos digitales independientes.
 
-**Características Subjetivas:**
+**Características subjetivas:**
 
 - Desde una perspectiva subjetiva, el 100% de los entrevistados manifestó interés en implementar una plataforma centralizada que permita integrar la información de producción, calidad y trazabilidad de los lotes.
 - Asimismo, el 100% considera que la digitalización de registros y la reducción de procesos manuales permitirían mejorar la eficiencia operativa, disminuir los tiempos de búsqueda de información y reducir riesgos asociados a la duplicidad o pérdida de registros.
