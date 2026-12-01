@@ -3,6 +3,8 @@
 
 Universidad Peruana de Ciencias Aplicadas
 
+Facultad de Ingeniería
+
 Carrera de Ingeniería de Software
 
 ### 1ASI0729
@@ -13,7 +15,7 @@ NRC:
 
 ### 7742
 
-## Informe del Trabajo Final
+## Informe de Trabajo Final
 
 Docente
 
@@ -45,7 +47,7 @@ u202624323 &nbsp; &nbsp; Torres Juárez, Alisee Muriel<br>
 
 ### Período 202620
 
-### Octubre 2026
+### Diciembre 2026
 
 </div>
 
