@@ -55,12 +55,13 @@ A partir de la retroalimentación del docente sobre el AV2, el equipo corrigió 
 
 | Observación del AV2 | Mejora aplicada |
 |---|---|
-| En las primeras páginas se veía lo hecho en el TB1 y el AV2, pero no el AV1. | Estos Collaboration Insights registran la entrega AV1, con las actividades y los commits de cada integrante. |
+| En las primeras páginas se veía lo hecho en el TB1 y el AV2, pero no el AV1. | Estos Collaboration Insights registran la entrega AV1, con las actividades y los commits de cada integrante, y el Student Outcome registra lo que cada integrante redactó para el AV1. |
 | Las Technical Stories describían lo que cada rol puede hacer por sí mismo. | Las Technical Stories TS01 a TS12 se redactan desde el rol que consume un producto de la solución y describen lo que necesita del producto que lo provee (sección 3.2 y Product Backlog). |
 | Algunas User Stories tenían datos específicos, como el precio de los planes. | Los escenarios de US03 describen los planes y sus precios sin montos concretos (sección 3.2). |
 | No había entrevistas de validación adicionales mostrando los productos. | La sección 5.3 registra seis sesiones de validación, tres por segmento, con el Website y la Web Application publicados, en un video de validación; la evaluación según heurísticas indica la sesión de estudio de cada hallazgo. |
 | Los User Flows no mostraban los mock-ups de las pantallas. | En la sección 4.4.4 cada paso de los User Flow Diagrams muestra el mock-up de su pantalla y cada camino alternativo, el mock-up del estado que ve el usuario. |
 | Los anexos estaban incompletos. | El Anexo A registra los videos de exposición de cada entrega con la nomenclatura del curso, el Anexo B los videos de evidencia y el Anexo C los repositorios y los productos desplegados. |
+| Las referencias bibliográficas eran las del TB1. | La Bibliografía tiene 57 referencias en APA 7, en orden alfabético, e incluye las tecnologías, técnicas y servicios que se usan en el informe. |
 | Algunos endpoints del RESTful API tenían verbos en su nombre (`/release`, `/close`) y mezclaban sub-recursos en singular y en plural. | Los cambios de estado son sub-recursos con sustantivos en plural (por ejemplo, `POST /production-batches/{id}/closures` y `/distribution-releases`), y las tablas de endpoints del Capítulo V usan esas rutas. |
 
 ---
