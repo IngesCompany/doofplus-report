@@ -100,5 +100,6 @@
 | 3.6.3 | 01/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulos III y V: las rutas de los endpoints con sub-recursos en sustantivo plural, como el API 2.0.0 (tabla de 5.2.3.6, TS03 y TS07); las búsquedas de liberaciones por lote y de lotes por número pasan a parámetros de consulta. |
 | 3.6.4 | 01/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo III: los escenarios de US03 describen los planes y sus precios sin montos concretos, que son datos del Website y no criterios de aceptación. |
 | 3.6.5 | 01/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo III: TS04 (en 3.2 y en el Product Backlog) se redacta desde el Developer de la integración IoT, que consume el endpoint de telemetría del RESTful API, como las demás Technical Stories. |
+| 3.6.6 | 01/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V: en 5.3.3 cada problema indica la sesión de estudio de la que proviene (entrevista, segmento y minuto del video de validación), el problema 3 describe la documentación publicada del API de DoofPlus (Swagger UI, `localhost:8080` y versión 1.3.0) y se corrige la introducción de la sección. |
 
 ---
