@@ -97,5 +97,6 @@
 | 3.6.0 | 26/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Anexos: el Anexo A suma el video de exposición del AV1 y sus títulos siguen la nomenclatura del enunciado (`expo`); se agregan el Anexo B (videos de evidencia con la nomenclatura del Anexo C del enunciado) y el Anexo C (repositorios y productos desplegados); cada anexo empieza en página nueva. |
 | 3.6.1 | 26/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Anexo A: enlace del video de exposición del AV2 (Sprint 3, 16:46). |
 | 3.6.2 | 26/11/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V y Anexo B: video de navegación del producto del Sprint 1 (Website, 3:03) en 5.2.1.5 y en el Anexo B. |
+| 3.6.3 | 01/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulos III y V: las rutas de los endpoints con sub-recursos en sustantivo plural, como el API 2.0.0 (tabla de 5.2.3.6, TS03 y TS07); las búsquedas de liberaciones por lote y de lotes por número pasan a parámetros de consulta. |
 
 ---
