@@ -40,6 +40,7 @@ u202423162 &nbsp; &nbsp; Flores Martinez, Ricardo Andres<br>
 u20241f397 &nbsp; &nbsp; Rojas Ambicho, Nestor Daniel<br>
 u20241f733 &nbsp; &nbsp; Zavaleta Gutierrez, Rodolfo Martin<br>
 u202624323 &nbsp; &nbsp; Torres Juárez, Alisee Muriel<br>
+u201815005 &nbsp; &nbsp; Quispe Almonacid, Andre Sebastian<br>
 
 </div>
 
