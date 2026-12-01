@@ -3,8 +3,6 @@
 
 Universidad Peruana de Ciencias Aplicadas
 
-Facultad de Ingeniería
-
 Carrera de Ingeniería de Software
 
 ### 1ASI0729
@@ -15,7 +13,7 @@ NRC:
 
 ### 7742
 
-## Informe de Trabajo Final
+## Informe del Trabajo Final
 
 Docente
 
