@@ -22,6 +22,8 @@ La versión entregada en la TB2 cubre el ciclo de calidad de un lote, el acceso 
 3. **Límites del plan por dispositivo:** asociar cada sensor y equipo a su laboratorio y a su planta, para aplicar el límite de dispositivos IoT del plan Standard Lab de la misma forma que hoy se aplica el límite de usuarios.
 4. **Renovación automática:** guardar de forma segura el medio de pago en Niubiz y cobrar cada periodo en la fecha de renovación, en lugar de que el administrador pague cada periodo.
 5. **Pagos reales con Niubiz:** al afiliar DoofPlus como comercio, configurar sus credenciales para que la integración, hoy en modo de pruebas, cobre en producción sin cambiar el código.
+6. **Indicadores y reportes desde el API:** exponer los indicadores de calidad y de producción por rango de fechas y generar el reporte regulatorio mensual en PDF en el servidor, para que la Web Application deje de calcularlos con los registros que consulta.
+7. **Auditoría en modo lectura:** filtrar el audit trail por rango de fechas y dar al auditor interno un acceso de solo lectura a las evidencias, con cada intento de edición registrado.
 
 ## Video About-The-Team
 
