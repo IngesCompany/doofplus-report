@@ -1908,23 +1908,396 @@ El objetivo principal del Sprint 4 es cerrar el ciclo de calidad de un lote en l
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
-*(Pendiente: al cerrar el Sprint, copiar desde `main` y `develop` de cada repositorio los commits desde el 16/11/2026, con las columnas Repository, Branch, Commit Id, Commit Message, Commit Message Body y Committed on (Date), como en 5.2.3.4.)*
+En el Sprint 4 se trabajó en los tres productos siguiendo GitFlow: una rama `feature/` por cambio, unida a `develop` con `--no-ff`, y ramas `release/` y `hotfix/` unidas a `main` y a `develop` con su tag. Los principales avances fueron:
+
+- **RESTful Web Services:** rutas con sustantivos en plural (`v2.0.0`), seguridad del sign-up y del JWT (`v2.0.1`), el rechazo de una orden de producción, el evento de incidencia y la desviación que abre en Quality, las reglas de cierre de una desviación, las fachadas ACL de Manufacturing, Organizations, Subscriptions y Quality, el historial de calibraciones y mantenimientos, las reglas de Subscriptions con el modo de pruebas de Niubiz, el servicio de correo con SendGrid, los ejemplos de request en OpenAPI (`v3.0.0` y `v3.1.0`), el privilegio de la invitación (`v3.2.0`) y, en `develop`, la liberación bloqueada con desviaciones sin disponer y las pruebas de integración de Manufacturing.
+- **Web Application:** el retiro de la Fake API, el rechazo de órdenes, el historial de equipos, los indicadores de calidad de los últimos 12 meses, el registro con el plan elegido en el Website y el footer con la columna para desarrolladores (`v1.5.0` y `v3.0.0`).
+- **Website:** los botones de cada plan, que abren el registro con el plan y el ciclo elegidos, y la columna para desarrolladores con el Swagger UI del API (`v2.4.0`, `v2.4.1` y `v2.4.2`).
+
+Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/2026, en orden cronológico; la columna Branch indica la rama `feature/`, `release/` o `hotfix/` que llevó cada commit a `develop`.
+
+**Website** (15 commits)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|---------------------|
+| IngesCompany/doofplus-website | feature/plan-buttons-and-developers | `77bd6cd` | feat(plans): open the registration of the web app with the chosen plan and billing cycle | — | 01/12/2026 |
+| IngesCompany/doofplus-website | feature/plan-buttons-and-developers | `d1eb847` | feat(footer): add the developers column with the documentation of the restful api | — | 01/12/2026 |
+| IngesCompany/doofplus-website | feature/plan-buttons-and-developers | `b651eac` | feat(i18n): add the texts of the plan buttons and the developers column | — | 01/12/2026 |
+| IngesCompany/doofplus-website | feature/plan-buttons-and-developers | `c1f9970` | docs(changelog): add the plan buttons and the developers column | — | 01/12/2026 |
+| IngesCompany/doofplus-website | develop | `0eedaa1` | Merge branch 'feature/plan-buttons-and-developers' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-website | release/v2.4.0 | `33f9de9` | chore(release): prepare version 2.4.0 | — | 01/12/2026 |
+| IngesCompany/doofplus-website | hotfix/v2.4.1 | `ceb2d36` | Merge branch 'release/v2.4.0' into main | — | 01/12/2026 |
+| IngesCompany/doofplus-website | develop | `58f0709` | Merge branch 'release/v2.4.0' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-website | hotfix/v2.4.1 | `8644ae0` | fix(footer): link the developers column to the documentation of the deployed restful api | — | 01/12/2026 |
+| IngesCompany/doofplus-website | hotfix/v2.4.1 | `6d8cd77` | chore(release): prepare version 2.4.1 | — | 01/12/2026 |
+| IngesCompany/doofplus-website | hotfix/v2.4.2 | `2c41de4` | Merge branch 'hotfix/v2.4.1' | — | 01/12/2026 |
+| IngesCompany/doofplus-website | develop | `7521ea1` | Merge branch 'hotfix/v2.4.1' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-website | hotfix/v2.4.2 | `7894498` | fix(config): open the web application deployed on firebase hosting at its new url | — | 01/12/2026 |
+| IngesCompany/doofplus-website | hotfix/v2.4.2 | `6554fef` | chore(release): prepare version 2.4.2 | — | 01/12/2026 |
+| IngesCompany/doofplus-website | develop | `45c7694` | Merge branch 'hotfix/v2.4.2' into develop | — | 01/12/2026 |
+
+**Web Application** (58 commits)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|---------------------|
+| IngesCompany/doofplus-web-application | feature/restful-resource-naming | `9735630` | refactor(manufacturing): call the distribution-release endpoint of production batches | — | 24/11/2026 |
+| IngesCompany/doofplus-web-application | develop | `af311c8` | Merge branch 'feature/restful-resource-naming' into develop | — | 24/11/2026 |
+| IngesCompany/doofplus-web-application | release/v1.4.1 | `b19fdf1` | chore(release): prepare version v1.4.1 | — | 24/11/2026 |
+| IngesCompany/doofplus-web-application | develop | `5d1fa3d` | Merge branch 'release/v1.4.1' into develop | — | 24/11/2026 |
+| IngesCompany/doofplus-web-application | feature/plural-sub-resources | `ca97246` | refactor(manufacturing): call the plural sub-resources of the api | — | 26/11/2026 |
+| IngesCompany/doofplus-web-application | develop | `4ddb683` | Merge branch 'feature/plural-sub-resources' into develop | — | 26/11/2026 |
+| IngesCompany/doofplus-web-application | feature/aws-amplify | `9776311` | build(deploy): write the API base URL from API_URL before the production build | — | 26/11/2026 |
+| IngesCompany/doofplus-web-application | feature/aws-amplify | `c04be5d` | build(deploy): add the AWS Amplify build settings | — | 26/11/2026 |
+| IngesCompany/doofplus-web-application | feature/aws-amplify | `5783e22` | docs(readme): explain the deployment on AWS Amplify | — | 26/11/2026 |
+| IngesCompany/doofplus-web-application | develop | `b6c45bb` | Merge branch 'feature/aws-amplify' into develop | — | 26/11/2026 |
+| IngesCompany/doofplus-web-application | feature/production-order-rejection | `3661be1` | feat(manufacturing): reject a production order with its reason through the platform | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/production-order-rejection | `348d2d4` | feat(manufacturing): add the reject order action to the manufacturing store | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/production-order-rejection | `99a633a` | feat(manufacturing): add the dialog to reject a production order | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/production-order-rejection | `fa2fcad` | feat(manufacturing): reject planned orders from the list and the detail and show the reason | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/production-order-rejection | `c531a85` | fix(manufacturing): submit the reject order dialog without reloading the page | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/production-order-rejection | `2d2354c` | fix(manufacturing): show why the platform refused the rejection of an order | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/production-order-rejection | `89ac706` | docs(changelog): add the rejection of a production order | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | develop | `78ba505` | Merge branch 'feature/production-order-rejection' into develop | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/remove-fake-api | `64c3b25` | chore(api): remove the fake api and json-server | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/remove-fake-api | `8afd8db` | docs(readme): describe the app against the doofplus platform | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/remove-fake-api | `55d6694` | docs(changelog): note the removal of the fake api | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | develop | `5742780` | Merge pull request #3 from IngesCompany/feature/remove-fake-api | Feature/remove fake api | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/equipment-history | `f093061` | feat(equipment): add EquipmentCalibration entity for tracking calibration records | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/equipment-history | `ff1143a` | feat(equipment): add EquipmentMaintenance entity for tracking maintenance records | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/equipment-history | `fcfa0ab` | feat(equipment): add maintenanceOverdue property to Equipment entity | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/equipment-history | `900fec8` | feat(equipment): add API endpoints for equipment calibrations and maintenances | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/equipment-history | `e979560` | feat(equipment): add response interfaces for equipment calibrations and maintenances | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/equipment-history | `2752d6f` | feat(equipment): add assemblers for mapping equipment calibrations and maintenances | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/equipment-history | `7ab9ac1` | feat(equipment): add maintenanceOverdue property to equipment response and assembler | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/equipment-history | `ba4b561` | feat(equipment): add API methods for retrieving and recording equipment calibrations and maintenances | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/equipment-history | `1b342dd` | feat(equipment): implement loading and recording of equipment history for calibrations and maintenances | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/equipment-history | `f73b93f` | feat(equipment): enhance equipment history UI with calibration and maintenance forms | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/equipment-history | `4926f5c` | feat(equipment): add localization for calibration and maintenance history | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | develop | `f984399` | Merge branch 'feature/equipment-history' into develop | — | 30/11/2026 |
+| IngesCompany/doofplus-web-application | feature/subscription-texts | `1737068` | fix(subscriptions): stop promising renewal reminders and email verification in the subscription texts | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | feature/subscription-texts | `b91d9a2` | docs(changelog): note the subscription texts | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `c16ee89` | Merge branch 'feature/subscription-texts' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | feature/equipment-history-fields | `d5430a8` | feat(equipment): update calibration and maintenance fields for consistency and localization | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `bd142cf` | Merge branch 'feature/equipment-history-fields' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | feature/website-footer-and-plan-selection | `f8e0d7a` | feat(organizations): start the registration with the plan and billing cycle chosen in the website | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | feature/website-footer-and-plan-selection | `1275ee8` | feat(shared): show the footer of the website with the developers column in every page | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | feature/website-footer-and-plan-selection | `9270cf9` | fix(shared): point the development build to the published website | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | feature/website-footer-and-plan-selection | `7345582` | docs(changelog): add the plan selection from the website and the new footer | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `2c98d2a` | Merge branch 'feature/website-footer-and-plan-selection' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | feature/quality-indicators-last-year | `cdb0de9` | feat(quality): compute the quality indicators from the data of the last 12 months | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | feature/quality-indicators-last-year | `30a5124` | feat(i18n): describe the quality indicators over the last 12 months | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | feature/quality-indicators-last-year | `fe1bac0` | docs(changelog): add the quality indicators of the last 12 months | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `7684b84` | Merge branch 'feature/quality-indicators-last-year' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | feature/platform-api-3 | `1b084be` | fix(shared): call the doofplus platform 3 deployed on render | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | feature/platform-api-3 | `3e3523a` | docs(readme): list the deployed app, api and documentation and drop the fake api | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | feature/platform-api-3 | `00d75c9` | docs(changelog): group the changes of the next release | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `525ddd1` | Merge branch 'feature/platform-api-3' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | release/1.5.0 | `5c97702` | chore(release): prepare version 1.5.0 | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `10faae1` | Merge branch 'release/1.5.0' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | release/3.0.0 | `554c44b` | chore(release): prepare version 3.0.0 | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `3c2633f` | Merge branch 'release/3.0.0' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | feature/readme-firebase-url | `b65c383` | docs(readme): publish the web application on the doofplus-webapp-open firebase project | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `f5ddf6a` | Merge branch 'feature/readme-firebase-url' into develop | — | 01/12/2026 |
+
+**RESTful Web Services** (164 commits)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|---------------------|
+| IngesCompany/doofplus-platform | feature/docs | `2f7d5f0` | docs(LICENSE): add LICENSE.md for Copyright permissions | — | 17/11/2026 |
+| IngesCompany/doofplus-platform | feature/docs | `1440fd6` | docs(README): update README.md with project overview, tech stack, and deployment instructions | — | 17/11/2026 |
+| IngesCompany/doofplus-platform | feature/docs | `38a6140` | docs(contributing): add contributing guide with project setup and contribution process | — | 17/11/2026 |
+| IngesCompany/doofplus-platform | develop | `316f530` | Merge branch 'feature/docs' into develop | — | 17/11/2026 |
+| IngesCompany/doofplus-platform | release/1.3.1 | `66c0857` | docs(changelog): update CHANGELOG.md for version 1.3.1 with new contributions and changes | — | 17/11/2026 |
+| IngesCompany/doofplus-platform | hotfix/2.0.1 | `b8bd3d6` | Merge branch 'release/1.3.1' into main | — | 17/11/2026 |
+| IngesCompany/doofplus-platform | develop | `341b2f8` | Merge branch 'release/1.3.1' into main | — | 17/11/2026 |
+| IngesCompany/doofplus-platform | feature/manufacturing-hardening | `9cda645` | fix(production-batch): update methods with IllegalStateException to advise the user if the batch is in a state not available | — | 18/11/2026 |
+| IngesCompany/doofplus-platform | feature/restful-resource-naming | `5d71e0b` | refactor(manufacturing): use noun sub-resources for production batch transitions | Rename start, resume, close and release to execution, resumption, closure and distribution-release. Remove GET /by-number/{batchNumber}: the collection is filtered with ?batchNumber= and always returns a list. | 24/11/2026 |
+| IngesCompany/doofplus-platform | feature/restful-resource-naming | `391ad05` | refactor(quality): use noun sub-resources for batch release decisions | Replace PUT /approve and /reject with POST /approval and /rejection, take the release id from the path instead of the body, replace GET /by-batch/{batchId} with ?batchId= and rename the controller to BatchReleasesController. | 24/11/2026 |
+| IngesCompany/doofplus-platform | feature/restful-resource-naming | `37baee7` | refactor(subscriptions): pluralize the renewals sub-resource | A subscription can be renewed many times, so POST /subscriptions/{id}/renewal becomes POST /subscriptions/{id}/renewals. | 24/11/2026 |
+| IngesCompany/doofplus-platform | feature/manufacturing-hardening | `30a9ed6` | fix(production-batch): return 409 and translated messages when the batch status blocks an action | Map the IllegalStateException of registerIncident and updateProgress to an invalid state error, add the productionFinished and cannotConsume messages in English and Spanish, and correct the javadoc of the guarded methods. | 24/11/2026 |
+| IngesCompany/doofplus-platform | develop | `9408a65` | Merge branch 'feature/manufacturing-hardening' into develop | — | 24/11/2026 |
+| IngesCompany/doofplus-platform | develop | `ed9aab1` | Merge branch 'feature/restful-resource-naming' into develop | — | 24/11/2026 |
+| IngesCompany/doofplus-platform | release/2.0.0 | `cb7bb37` | chore(release): prepare version 2.0.0 | — | 24/11/2026 |
+| IngesCompany/doofplus-platform | hotfix/2.0.1 | `338eb36` | Merge branch 'release/2.0.0' into main | — | 24/11/2026 |
+| IngesCompany/doofplus-platform | develop | `dc756a6` | Merge branch 'release/2.0.0' into develop | — | 24/11/2026 |
+| IngesCompany/doofplus-platform | feature/api-security-hardening | `1adfaf7` | fix(shared): answer 409 when the status of a resource blocks an operation | Add a global handler for IllegalStateException, so the command services that do not catch it answer 409 with the localized message instead of 500. | 25/11/2026 |
+| IngesCompany/doofplus-platform | feature/api-security-hardening | `ece98b4` | fix(iam): require the JWT on every endpoint outside the public zone | The API stayed open while the Web Application adopted the token, although TS02 and the Swagger documentation require it for protected resources. Only the authentication, the Swagger UI, the contact form, the plans, the RUC lookup and the registration of a laboratory (organization, facility and subscription) stay public. The telemetry endpoint keeps its own API key. | 25/11/2026 |
+| IngesCompany/doofplus-platform | feature/api-security-hardening | `9f85971` | test(iam): check the public and private endpoints of the security configuration | MockMvc integration tests send requests without a token, with an invalid token and to every public endpoint, without creating records. | 25/11/2026 |
+| IngesCompany/doofplus-platform | develop | `36ad781` | Merge branch 'feature/api-security-hardening' into develop | — | 25/11/2026 |
+| IngesCompany/doofplus-platform | feature/cors-and-secrets | `2227c0a` | fix(iam): allow only the origins of the product in CORS | The policy lives only in the security filter chain and reads cors.allowed-origins (CORS_ALLOWED_ORIGINS): the Web Application on Firebase, the Website on GitHub Pages and the local Web Application. The open MVC policy is removed. | 26/11/2026 |
+| IngesCompany/doofplus-platform | feature/cors-and-secrets | `4659b70` | fix(iam): require JWT_SECRET in the production profile | The prod profile no longer falls back to the development signing secret, so a deployment without JWT_SECRET fails at startup instead of signing tokens with a public key. README and Dockerfile list JWT_SECRET and CORS_ALLOWED_ORIGINS. | 26/11/2026 |
+| IngesCompany/doofplus-platform | develop | `8998646` | Merge branch 'feature/cors-and-secrets' into develop | — | 26/11/2026 |
+| IngesCompany/doofplus-platform | feature/problem-details | `07f3e15` | fix(monitoring): answer an empty list when no equipment matches the code | GET /api/v1/equipment?code= answered 404 for a filter without results; a filtered collection answers 200 with an empty list, as production batches and batch releases do. | 26/11/2026 |
+| IngesCompany/doofplus-platform | feature/problem-details | `c6eeb0a` | fix(rest): answer 404 with a problem detail in every lookup by id | Invitations, users, production batches, contact inquiries, organizations, user profiles and batch releases answered an empty 404; now they answer the ProblemDetail with the <RESOURCE>_NOT_FOUND code, as the other endpoints. | 26/11/2026 |
+| IngesCompany/doofplus-platform | feature/problem-details | `3beb94d` | test(manufacturing): check the problem detail of a production batch that does not exist | — | 26/11/2026 |
+| IngesCompany/doofplus-platform | develop | `c8d049b` | Merge branch 'feature/problem-details' into develop | — | 26/11/2026 |
+| IngesCompany/doofplus-platform | feature/plural-sub-resources | `a8b0374` | refactor(api): use plural nouns for event sub-resources | — | 26/11/2026 |
+| IngesCompany/doofplus-platform | develop | `483f9fd` | Merge branch 'feature/plural-sub-resources' into develop | — | 26/11/2026 |
+| IngesCompany/doofplus-platform | hotfix/2.0.1 | `b0ff409` | fix(iam): stop taking the role and organization of a sign-up from the client | The first user of an organization becomes its administrator, an invited user takes the role, organization and facility of the pending invitation, and any other sign-up to an organization that already has users answers 403 FORBIDDEN (iam.error.signUp.invitationRequired). | 27/11/2026 |
+| IngesCompany/doofplus-platform | hotfix/2.0.1 | `79c7774` | test(iam): check that a sign-up ignores the role and organization of the client | — | 27/11/2026 |
+| IngesCompany/doofplus-platform | hotfix/2.0.1 | `24a137d` | chore(release): prepare version 2.0.1 | — | 27/11/2026 |
+| IngesCompany/doofplus-platform | feature/docker-image | `a1d8511` | ci(docker): publish the image of the API to GitHub Container Registry | — | 27/11/2026 |
+| IngesCompany/doofplus-platform | develop | `df4cd82` | Merge branch 'feature/docker-image' into develop | — | 27/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `0af13f7` | feat(calibration): add EquipmentCalibration record with validation logic | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `1514178` | feat(maintenance): add EquipmentMaintenance record with validation logic | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `ad460b5` | feat(calibration): add RecordCalibrationCommand record for calibration data | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `780443b` | feat(calibration): add RecordCalibrationCommand record for calibration data | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `8adfcde` | feat(calibration): add GetCalibrationsByEquipmentIdQuery for retrieving calibrations | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `d3467c2` | feat(maintenance): add GetMaintenancesByEquipmentIdQuery for retrieving maintenances | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `c5a4746` | feat(calibration): add EquipmentCalibrationRepository interface for calibration data management | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `efc2b6a` | feat(maintenance): add EquipmentMaintenanceRepository interface for managing equipment maintenance data | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `141c8ff` | feat(persistence): add EquipmentCalibrationPersistenceEntity and EquipmentMaintenancePersistenceEntity for managing calibration and maintenance data | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `bf43609` | feat(persistence): add EquipmentCalibrationPersistenceRepository and EquipmentMaintenancePersistenceRepository for managing calibration and maintenance data | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `0cfd583` | feat(persistence): add EquipmentCalibrationPersistenceAssembler and EquipmentMaintenancePersistenceAssembler for entity conversion | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `d2143a4` | feat(persistence): implement EquipmentCalibrationRepositoryImpl and EquipmentMaintenanceRepositoryImpl for data management | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `b5418c6` | feat(equipment): add maintenance recording and overdue check methods | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `57b0cad` | feat(equipment): add methods for recording calibration and maintenance commands | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `b9a7e6c` | feat(query): add methods for retrieving calibrations and maintenances by equipment ID | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `21178f9` | feat(equipment): add methods for recording calibrations and maintenance in EquipmentCommandServiceImpl | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `1b5fb72` | feat(query): add methods for retrieving calibrations and maintenances by equipment ID in EquipmentQueryServiceImpl | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `51c8112` | feat(resource): add RecordCalibrationResource for calibration data transfer | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `bd610ee` | feat(resource): add RecordMaintenanceResource for maintenance data transfer | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `9b73cec` | feat(resource): add CalibrationResource for calibration data transfer | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `7f81b6b` | feat(resource): add MaintenanceResource for maintenance data transfer | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `40e0f60` | feat(resource): add maintenanceOverdue flag to EquipmentResource for maintenance status | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `9c1d380` | feat(resource): add assemblers for Calibration and Maintenance resources | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `6a46974` | feat(resource): include maintenanceOverdue status in EquipmentResource assembler | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `c864f2d` | feat(resource): add endpoints for recording and retrieving equipment calibration and maintenance history | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `333fe7d` | feat(validation): add error messages for calibration and maintenance requirements | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `cc399c3` | feat(changelog): add entry for calibration and maintenance history | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `b64b635` | docs(changelog): add entry for calibration and maintenance history | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/equipment-calibrations | `582be51` | Merge remote-tracking branch 'origin/feature/equipment-calibrations' into feature/equipment-calibrations | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | develop | `5d0af5f` | Merge branch 'feature/equipment-calibrations' into develop | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/monitoring-tests | `9dc1d54` | test(monitoring): add unit tests for value object validation | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/monitoring-tests | `801ee94` | test(monitoring): add unit tests for EquipmentCommandServiceImpl | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/monitoring-tests | `34a0508` | test(monitoring): add integration tests for EquipmentController | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/monitoring-tests | `015f20e` | test(monitoring): enhance EquipmentHistoryTest with additional calibration and maintenance checks | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | develop | `13c21b1` | Merge branch 'feature/monitoring-tests' into develop | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/deviation-from-incident | `32f2703` | feat(quaility): add tests incident registered event | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | develop | `58ad5b2` | Merge branch 'hotfix/2.0.1' into develop | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | main | `5d08d9f` | Merge branch 'hotfix/2.0.1' into main | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/manufacturing-facade | `83e8c13` | feat(manufacturing): add the context facade to read production batches by number | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/manufacturing-facade | `5475366` | test(manufacturing): cover the context facade with known, unknown and malformed batch numbers | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | develop | `5645591` | Merge branch 'feature/manufacturing-facade' into develop | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/incident-registered-event | `c3c8ba4` | feat(manufacturing): add the event of an incident registered on a production batch | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/incident-registered-event | `5f35bba` | feat(manufacturing): publish the incident event with the code of the production order | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/incident-registered-event | `92896a4` | test(manufacturing): check the event published when an incident is registered | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/incident-registered-event | `6ce5553` | docs(changelog): add the incident event and the manufacturing facade | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | develop | `6f705d4` | Merge branch 'feature/incident-registered-event' into develop | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/production-order-rejection | `fc68164` | feat(manufacturing): reject a planned production order with its reason | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/production-order-rejection | `aaa8652` | feat(manufacturing): add the endpoint to reject a production order | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/production-order-rejection | `965794f` | test(manufacturing): cover the rejection of a production order | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/production-order-rejection | `7700957` | docs(changelog): add the rejection of a production order | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | develop | `922797b` | Merge branch 'feature/production-order-rejection' into develop | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/organizations-facade | `8c3973f` | feat(organizations): add the organizations context facade | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/organizations-facade | `81d2001` | test(organizations): cover the organizations context facade | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | main | `4fb4b0b` | Merge pull request #1 from IngesCompany/feature/organizations-facade | Feature/organizations facade | 30/11/2026 |
+| IngesCompany/doofplus-platform | develop | `3a03f2e` | Merge pull request #2 from IngesCompany/feature/organizations-facade | Feature/organizations facade | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/subscription-organization-check | `c03a553` | feat(subscriptions): reject the subscription of an organization that does not exist | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/subscription-organization-check | `0c08fd7` | test(subscriptions): cover the subscription of a missing organization | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/subscription-organization-check | `7026dbe` | docs(changelog): note the organization check of the subscriptions | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/openapi-https-behind-proxy | `7a95ceb` | fix(shared): honor the forwarded headers so openapi uses https behind the proxy | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/openapi-https-behind-proxy | `f03ccfa` | docs(readme): show the current version in the badge | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/openapi-https-behind-proxy | `4fa3ef0` | docs(changelog): note the openapi server behind the proxy | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | develop | `300e904` | Merge branch 'feature/subscription-organization-check' into develop | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | develop | `ab45188` | Merge branch 'feature/openapi-https-behind-proxy' into develop | — | 30/11/2026 |
+| IngesCompany/doofplus-platform | feature/deviation-from-incident | `8ba408e` | Merge branch 'develop' into feature/deviation-from-incident | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/deviation-from-incident | `6ef94d6` | feat(quality): cover automatic deviation from incident | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | develop | `51734f0` | Merge branch 'feature/deviation-from-incident' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/email-service-and-user-limit | `5c9bfcb` | feat(shared): add the email service with sendgrid for the invitations and contact inquiries | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/email-service-and-user-limit | `382a518` | test(shared): cover the sendgrid email service | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/email-service-and-user-limit | `ea22775` | feat(subscriptions): add the context facade with the user limit of the plan of an organization | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/email-service-and-user-limit | `c658efa` | test(subscriptions): cover the user limit of the subscriptions context facade | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/email-service-and-user-limit | `7219982` | docs(changelog): add the email service and the subscriptions context facade | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | develop | `74cc61e` | Merge branch 'feature/email-service-and-user-limit' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/subscription-rules | `9a1a81a` | feat(subscriptions): let only the administrator of the laboratory manage its subscription, activated only by a payment | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/subscription-rules | `c63a131` | feat(subscriptions): load the plan catalog when the platform starts instead of creating plans through the api | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/subscription-rules | `512b314` | fix(subscriptions): renew only a subscription that has a paid period | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/subscription-rules | `27d5caf` | fix(shared): answer 404 for a path that no endpoint serves | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/subscription-rules | `20fe180` | test(subscriptions): cover the plan catalog, an unknown organization and the access of the administrator | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/subscription-rules | `1fa7cfa` | docs(changelog): add the subscription rules and the plan catalog | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | develop | `f918046` | Merge branch 'feature/subscription-rules' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/deviation-closure-rules | `a0dc253` | feat(quality): enforce the closure rules of a deviation | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/deviation-closure-rules | `54bc263` | feat(quality): add the quality context facade with the unresolved deviations of a batch | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/deviation-closure-rules | `97895a9` | feat(quality): cover the closure rules and the quality context facade | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/deviation-closure-rules | `1e1ef23` | docs(changelog): add the closure rules of a deviation | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/deviation-closure-rules | `a6b135e` | Merge branch 'develop' into feature/deviation-closure-rules | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | develop | `0d8b537` | Merge branch 'feature/deviation-closure-rules' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/openapi-request-examples | `1fb51c9` | docs(iam): add request examples to the openapi schemas of iam | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/openapi-request-examples | `0f24e8c` | docs(manufacturing): add request examples to the openapi schemas of manufacturing | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/openapi-request-examples | `85b72e1` | docs(monitoring): add request examples to the openapi schemas of monitoring | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/openapi-request-examples | `f84af58` | docs(organizations): add request examples to the openapi schemas of organizations | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/openapi-request-examples | `d26a0ad` | docs(quality): add request examples to the openapi schemas of quality | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/openapi-request-examples | `3109f9b` | docs(changelog): add the request examples of the openapi documentation | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | develop | `f0fbcdd` | Merge branch 'feature/openapi-request-examples' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/restore-changelog-entries | `abedfb9` | docs(changelog): restore the entries of the subscriptions, email and quality changes | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | develop | `a41bd18` | Merge branch 'feature/restore-changelog-entries' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | develop | `995e28d` | Merge branch 'main' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | release/3.0.0 | `68764e1` | chore(release): prepare version 3.0.0 | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | develop | `1060a1c` | Merge branch 'release/3.0.0' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | hotfix/3.1.1 | `3317658` | Merge branch 'release/3.0.0' into main | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/niubiz-test-mode | `536f5ab` | feat(subscriptions): approve the test card of the niubiz test mode when there are no merchant credentials | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/niubiz-test-mode | `e74a2d2` | test(subscriptions): cover the niubiz test mode | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/niubiz-test-mode | `edb7834` | docs(changelog): add the niubiz test mode | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | develop | `a10dec0` | Merge branch 'feature/niubiz-test-mode' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/root-redirect-to-swagger | `29ed78f` | feat(shared): redirect the root of the platform to its swagger ui documentation | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/root-redirect-to-swagger | `6ba550e` | test(iam): check that the root redirects to the documentation without a token | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/root-redirect-to-swagger | `0eac4db` | docs(changelog): add the redirection of the root to the documentation | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | develop | `bbfa552` | Merge branch 'feature/root-redirect-to-swagger' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | release/3.1.0 | `77fb232` | chore(release): prepare version 3.1.0 | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | develop | `21455f7` | Merge branch 'release/3.1.0' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | hotfix/3.1.1 | `e57a6a9` | Merge branch 'release/3.1.0' | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/web-application-url | `029ec3c` | fix(iam): allow the web application deployed on the doofplus-webapp-open firebase project | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/web-application-url | `70321d8` | docs(changelog): add the new url of the web application | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | develop | `a73782f` | Merge branch 'feature/web-application-url' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | hotfix/3.1.1 | `9407b4a` | fix(iam): allow the web application deployed on the doofplus-webapp-open firebase project | (cherry picked from commit 029ec3c3ea7326f121cd81ded92ba2ca936b5eda) | 01/12/2026 |
+| IngesCompany/doofplus-platform | hotfix/3.1.1 | `3983efd` | chore(release): prepare version 3.1.1 | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | develop | `9923dd5` | Merge branch 'hotfix/3.1.1' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | develop | `70edec2` | docs(changelog): keep the new url of the web application only in version 3.1.1 | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | feature/invitation-privilege | `733ff43` | feat(iam): grant the privilege chosen by the administrator in the invitation of a member | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | feature/invitation-privilege | `484cbc8` | test(iam): cover the privilege of an invitation and of the invited member | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | feature/invitation-privilege | `9cbf512` | docs(changelog): add the privilege of an invitation | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | develop | `4f957eb` | Merge branch 'feature/invitation-privilege' into develop | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | release/3.2.0 | `9c55349` | chore(release): prepare version 3.2.0 | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | develop | `0dedcac` | Merge branch 'release/3.2.0' into develop | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | feature/batch-release-deviation-check | `8dd153c` | feat(manufacturing): block the release of a batch with deviations that quality has not dispositioned | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | feature/batch-release-deviation-check | `7ae9b50` | test(manufacturing): cover the release of a batch with and without unresolved deviations | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | feature/batch-release-deviation-check | `222aa0a` | docs(changelog): add the release rule of a batch with unresolved deviations | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | develop | `90096fb` | Merge branch 'feature/batch-release-deviation-check' into develop | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | feature/manufacturing-integration-tests | `2f33220` | test(manufacturing): cover the endpoints of products, formulas, orders, batches and lots with integration tests | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | feature/manufacturing-integration-tests | `282915a` | docs(changelog): add the integration tests of manufacturing | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | develop | `c083aee` | Merge branch 'feature/manufacturing-integration-tests' into develop | — | 02/12/2026 |
+
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
-*(Pendiente: capturas del rechazo de una orden con su motivo, de la desviación abierta desde una incidencia, del historial de calibraciones y mantenimientos, de los indicadores de calidad de los últimos 12 meses y de la selección del plan desde el Website, y los enlaces a la Web Application y al Swagger UI.)*
+En este Sprint el ciclo de calidad de un lote funciona de punta a punta entre la Web Application y los RESTful Web Services: una incidencia registrada en producción abre una desviación en el entorno de QA/QC, un supervisor rechaza una orden planificada dejando su motivo, el historial de cada equipo muestra sus calibraciones y si su mantenimiento está vencido, y los indicadores de calidad se calculan con los datos de los últimos 12 meses. Desde el Website, cada plan abre el registro del laboratorio con ese plan ya elegido. Las capturas se tomaron con las cuentas de prueba del README de la Web Application y sus datos de demostración.
+
+- **Website:** https://ingescompany.github.io/doofplus-website/
+- **Web Application:** https://doofplus-webapp-open.web.app
+- **RESTful Web Services (Swagger UI):** https://doofplus-platform-api.onrender.com
+
+![Website: cada plan abre el registro con el plan elegido](assets/img/chapter5/sprint4/sprint4-website-plans.jpg)
+
+*Figura: los botones «Choose Standard Lab» y «Choose Enterprise» del Website abren `/register?plan=<plan>&billing=<ciclo>` en la Web Application.*
+
+![Web Application: registro con el plan elegido en el Website](assets/img/chapter5/sprint4/sprint4-registration-plan.jpg)
+
+*Figura: el registro del laboratorio empieza con el plan Enterprise mensual que llegó desde el Website; se puede cambiar con «Change plan».*
+
+![Web Application: rechazo de una orden planificada](assets/img/chapter5/sprint4/sprint4-order-rejection-dialog.jpg)
+
+*Figura: el supervisor de producción rechaza la orden planificada PO-26044; el motivo es obligatorio (US57).*
+
+![Web Application: orden rechazada con su motivo](assets/img/chapter5/sprint4/sprint4-order-rejected.jpg)
+
+*Figura: el detalle de la orden muestra el estado «Rejected» y el motivo del rechazo.*
+
+![Web Application: desviación abierta desde una incidencia](assets/img/chapter5/sprint4/sprint4-deviation-from-incident.jpg)
+
+*Figura: la incidencia crítica registrada en el lote B-26041 abrió la desviación `DEV-B-26041-…` en el entorno de QA/QC sin volver a ingresarla; la liberación del lote queda bloqueada hasta que Calidad la disponga (US56 y US54).*
+
+![Web Application: equipos con mantenimiento vencido](assets/img/chapter5/sprint4/sprint4-equipment-maintenance-overdue.jpg)
+
+*Figura: el inventario de equipos marca «Maintenance overdue» cuando la fecha del próximo mantenimiento ya pasó.*
+
+![Web Application: historial de calibraciones y mantenimientos](assets/img/chapter5/sprint4/sprint4-equipment-history.jpg)
+
+*Figura: historial de calibraciones y mantenimientos del equipo EQ-COAT-02, registrado y consultado a través del API (TS07).*
+
+![Web Application: indicadores de calidad de los últimos 12 meses](assets/img/chapter5/sprint4/sprint4-quality-indicators.jpg)
+
+*Figura: desviaciones por causa raíz y mes de los últimos 12 meses, con las causas recurrentes y su CAPA vinculado (US31).*
+
+![Web Application: footer con la columna para desarrolladores](assets/img/chapter5/sprint4/sprint4-footer-developers.jpg)
+
+*Figura: el footer de la Web Application es el del Website y enlaza la documentación del API para desarrolladores.*
+
+Video de navegación del producto: *(pendiente: lo graba Marcelo Angulo el 04/12/2026 con el nombre `upc-pre-202620-1asi0729-7742-IngesCompany-productnavigation-sprint-4`, recorriendo el Website, la Web Application y el Swagger UI en ese orden; se agrega aquí su enlace y los minutos de cada producto).*
+
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
-*(Pendiente: tabla de los endpoints nuevos o cambiados, con la sintaxis, los parámetros, los códigos de respuesta y el enlace a Swagger UI, como en 5.2.3.6: `POST /production-orders/{id}/rejections`, las calibraciones y los mantenimientos de `/equipment/{id}`, las reglas de cierre de `PUT /deviations/{id}`, la liberación de `POST /production-batches/{id}/distribution-releases` y los endpoints de Subscriptions sin `POST /plans`, `/activations` ni `/renewals`.)*
+En este Sprint la documentación de los RESTful Web Services quedó completa en OpenAPI (springdoc-openapi) y Swagger UI: cada uno de los 61 requests con body documenta un ejemplo en cada campo, tomado de los datos de demostración y probado contra el API, para que Swagger UI llene un request válido; la raíz del API redirige a Swagger UI y el servidor de la especificación usa HTTPS detrás del proxy de Render. La versión desplegada es la `v3.2.0`, en https://doofplus-platform-api.onrender.com (especificación en `/v3/api-docs`). La siguiente tabla documenta los endpoints nuevos o cambiados en este Sprint; el resto se mantiene como en 5.2.3.6, sin `POST /plans` ni las rutas `/activations` y `/renewals` de Subscriptions, que se retiraron porque solo el pago activa o renueva una suscripción.
+
+| Endpoint | Verbo HTTP | Sintaxis | Parámetros | Response | URL documentación |
+|---|---|---|---|---|---|
+| `/production-orders` | POST | `/api/v1/production-orders/{productionOrderId}/rejections` | `productionOrderId` (path); body `{"reason": "The line is under preventive maintenance during the planned dates"}` | 200: la orden con `status` `REJECTED` y su `rejectionReason`. 400 sin motivo; 404 si la orden no existe; 409 si ya no está planificada. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Production%20Orders/rejectProductionOrder |
+| `/equipment` | GET | `/api/v1/equipment/{equipmentId}/calibrations` | `equipmentId` (path) | 200: lista de calibraciones (`calibrationDate`, `certificate`, `performedBy`, `calibrationDue`), la más reciente primero. 404 si el equipo no existe. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Equipment/getCalibrations |
+| `/equipment` | POST | `/api/v1/equipment/{equipmentId}/calibrations` | `equipmentId` (path); body con `calibrationDate`, `certificate`, `performedBy` y `calibrationDue` | 201: la calibración registrada. 400 si faltan datos; 404 si el equipo no existe. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Equipment/recordCalibration |
+| `/equipment` | GET | `/api/v1/equipment/{equipmentId}/maintenances` | `equipmentId` (path) | 200: lista de mantenimientos (`maintenanceDate`, `workOrder`, `performedBy`, `nextMaintenance`). 404 si el equipo no existe. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Equipment/getMaintenances |
+| `/equipment` | POST | `/api/v1/equipment/{equipmentId}/maintenances` | `equipmentId` (path); body con `maintenanceDate`, `performedBy`, `workOrder` y `nextMaintenance` | 201: el mantenimiento registrado; el equipo recalcula `maintenanceOverdue`. 400 si faltan datos; 404 si el equipo no existe. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Equipment/recordMaintenance |
+| `/production-batches` | POST | `/api/v1/production-batches/{batchId}/distribution-releases` | `batchId` (path); body `{"releasedBy": "Lucía Paredes"}` | 200: el lote `RELEASED`. 409 si la liberación no fue solicitada; 422 «A batch with deviations that Quality has not dispositioned cannot be released» si tiene una desviación `OPEN` o `SUBMITTED` (en `develop`, próxima versión). | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Production%20Batches/releaseBatch |
+| `/deviations` | PUT | `/api/v1/deviations/{deviationId}` | `deviationId` (path); body de la desviación con `status` `CLOSED`, `rootCause` y `capaCode` | 200: la desviación cerrada. 422 si se cierra sin causa raíz, o si es mayor o crítica y no tiene CAPA; 409 si se intenta reabrir una desviación cerrada. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Deviations/updateDeviation |
+| `/invitations` | POST | `/api/v1/invitations` | body con `organizationId`, `fullName`, `email`, `role`, `facility`, `note` y `privilege` (opcional) | 201: la invitación `PENDING` con su privilegio. 400 si el privilegio no existe o es `qa-release` para un rol que no es de Calidad; 403 si no es el administrador; 409 si el correo ya tiene cuenta o invitación. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Invitations/sendInvitation |
+| `/subscriptions` | POST | `/api/v1/subscriptions/{id}/payments` | `id` (path); body `{"cardToken": "..."}` | 200: el pago aprobado y la suscripción `ACTIVE` (en modo de pruebas, sin credenciales del comercio). 403 si no es el administrador de su laboratorio; 422 si el pago es rechazado. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Subscriptions/paySubscription |
+| `/plans` | GET | `/api/v1/plans` | — | 200: el catálogo fijo de planes (Standard Lab y Enterprise), que la plataforma carga al arrancar; ya no existe `POST /plans`. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Plans/getAllPlans |
+
+![Swagger UI: rechazo de una orden con datos de muestra](assets/img/chapter5/sprint4/sprint4-swagger-order-rejection.jpg)
+
+*Figura: en Swagger UI, `POST /api/v1/production-orders/8/rejections` con el ejemplo del request responde 200 con la orden PO-26050 en `REJECTED` y su `rejectionReason`.*
+
+![Swagger UI: historial de calibraciones con datos de muestra](assets/img/chapter5/sprint4/sprint4-swagger-calibrations.jpg)
+
+*Figura: `GET /api/v1/equipment/2/calibrations` responde 200 con las dos calibraciones del equipo EQ-COAT-02, la más reciente primero.*
+
+**Repositorio de los RESTful Web Services:** https://github.com/IngesCompany/doofplus-platform
+
+**Commits de documentación del Sprint:** `1fb51c9` (ejemplos de IAM), `0f24e8c` (Manufacturing), `85b72e1` (IoT Monitoring), `f84af58` (Organizations), `d26a0ad` (Quality), `3109f9b` (CHANGELOG de los ejemplos), `7a95ceb` y `4fa3ef0` (servidor HTTPS de OpenAPI detrás del proxy) y `29ed78f` (la raíz redirige a Swagger UI).
+
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
-*(Pendiente: versiones publicadas del Website, de la Web Application y de los RESTful Web Services en este Sprint, con su tag y su fecha.)*
+En este Sprint se cambió la forma de desplegar los RESTful Web Services y la Web Application, porque las cuentas de Render, Railway y Firebase que se usaron hasta el Sprint 3 eran de un integrante que dejó el equipo. Se realizó lo siguiente:
+
+1. **Imagen Docker del API en GitHub Container Registry.** Se agregó el workflow `docker-image.yml`, que en cada push a `develop` y en cada tag `v*` construye la imagen con el `Dockerfile` del proyecto y la publica como `ghcr.io/ingescompany/doofplus-platform:<versión>`. El paquete es público, así que Render la descarga sin credenciales.
+2. **Base de datos MySQL 8 en Aiven.** Se creó un servicio MySQL administrado con SSL obligatorio. Render se conecta con las variables `DATABASE_URL`, `DATABASE_PORT`, `DATABASE_NAME`, `DATABASE_USER` y `DATABASE_PASSWORD` del perfil `prod`, que no están en el repositorio.
+3. **Web Service en Render desde la imagen.** Se creó el servicio `doofplus-platform-api` (plan gratuito, región Oregón) a partir de la imagen de cada release, con las variables `JWT_SECRET`, la base de datos y `JAVA_TOOL_OPTIONS`. Se publicaron `v3.0.0`, `v3.1.0` (la raíz redirige a Swagger UI), `v3.1.1` (orígenes de CORS de la Web Application) y `v3.2.0` (privilegio de la invitación). Después se cargaron los datos de demostración y un año de historia con los scripts del equipo, para que las cuentas de prueba del README entren y vean datos.
+4. **Web Application en Firebase Hosting.** Se creó el proyecto `doofplus-webapp-open` y se publicó la release `v3.0.0` con `npm run build` y `npx firebase-tools deploy --only hosting`; su `environment.ts` apunta al API 3.x.
+5. **Website en GitHub Pages.** El workflow `deploy.yml` publica `main` en cada push; se publicaron `v2.4.0`, `v2.4.1` y `v2.4.2`, que enlazan la Web Application y el Swagger UI nuevos.
+
+| Producto | Versión | Fecha | URL |
+|---|---|---|---|
+| Website | `v2.4.2` (antes `v2.4.0` y `v2.4.1`) | 01/12/2026 | https://ingescompany.github.io/doofplus-website/ |
+| Web Application | `v3.0.0` (antes `v1.4.1` y `v1.5.0`) | 01/12/2026 | https://doofplus-webapp-open.web.app |
+| RESTful Web Services | `v3.2.0` (antes `v2.0.0`, `v2.0.1`, `v3.0.0`, `v3.1.0` y `v3.1.1`) | 02/12/2026 | https://doofplus-platform-api.onrender.com |
+
+![GitHub Container Registry: imagen del API por versión](assets/img/chapter5/sprint4/sprint4-ghcr-image.jpg)
+
+*Figura: el paquete público `doofplus-platform` en GitHub Container Registry, con una imagen por tag de release.*
+
+![GitHub Actions: construcción de la imagen del API](assets/img/chapter5/sprint4/sprint4-actions-docker-image.jpg)
+
+*Figura: ejecuciones del workflow «Docker image» para `develop` y para los tags `v3.1.1` y `v3.2.0`.*
+
+![GitHub Actions: despliegue del Website en GitHub Pages](assets/img/chapter5/sprint4/sprint4-actions-website-pages.jpg)
+
+*Figura: el workflow «Deploy to GitHub Pages» publica cada merge de una release o hotfix en `main` del Website.*
+
+![Firebase Hosting: Web Application desplegada](assets/img/chapter5/sprint4/sprint4-webapp-firebase.jpg)
+
+*Figura: la Web Application `v3.0.0` publicada en https://doofplus-webapp-open.web.app.*
+
+*(Pendiente: capturas del servicio en Render y de la base en Aiven, tomadas por Rodolfo Zavaleta desde su cuenta, sin mostrar credenciales.)*
+
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
-*(Pendiente: tabla de commits por integrante desde el 16/11/2026, sin contar los commits de merge, y enlaces a Insights › Contributors e Insights › Network de cada repositorio, como en 5.2.3.8.)*
+En el Sprint 4 participaron cinco integrantes, con la incorporación de Andre Quispe. Cada bounded context de los RESTful Web Services tuvo un responsable (Manufacturing, Rodolfo Zavaleta; IoT Monitoring, Marcelo Angulo; Quality & Compliance, Ricardo Flores; Subscriptions y la capa compartida, Daniel Rojas; Organizations, Andre Quispe), que trabajó en su propia rama `feature/` y la unió a `develop`; las releases y los despliegues los hizo Rodolfo Zavaleta. La siguiente tabla resume los commits de cada integrante desde el 16/11/2026 en `develop` de cada repositorio, sin contar los commits de merge. En el Website solo hubo cambios de Rodolfo Zavaleta en este Sprint; la release `4.0.0` del Website, con Daniel Rojas, se registra al cerrar el Sprint.
+
+| Team Member | GitHub Username | Website | Web Application | RESTful Web Services | Total |
+|---|---|:---:|:---:|:---:|:---:|
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 9 | 25 | 58 | 92 |
+| Rojas Ambicho, Nestor Daniel | danRO-20 | 0 | 3 | 21 | 24 |
+| Angulo Ramírez, Marcelo Martín | Zock2005 | 0 | 12 | 32 | 44 |
+| Flores Martinez, Ricardo Andres | Nitoryu2801 | 0 | 0 | 6 | 6 |
+| Quispe Almonacid, Andre Sebastian | Seb2920 | 0 | 3 | 2 | 5 |
+
+- **Website:** https://github.com/IngesCompany/doofplus-website/graphs/contributors y https://github.com/IngesCompany/doofplus-website/network
+- **Web Application:** https://github.com/IngesCompany/doofplus-web-application/graphs/contributors y https://github.com/IngesCompany/doofplus-web-application/network
+- **RESTful Web Services:** https://github.com/IngesCompany/doofplus-platform/graphs/contributors y https://github.com/IngesCompany/doofplus-platform/network
+
+*(Pendiente: capturas de Insights › Contributors e Insights › Network de cada repositorio con el rango del Sprint 4, al cerrar el Sprint.)*
 
 
 ## 5.3. Validation Interviews
