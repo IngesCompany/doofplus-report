@@ -145,7 +145,7 @@ El Sprint Planning Meeting sirvió para definir los objetivos iniciales, asignar
 | **Sprint 0 Review Summary** | No aplica por ser el primer Sprint del proyecto. |
 | **Sprint 0 Retrospective Summary** | No aplica por ser el primer Sprint del proyecto. |
 | **Sprint Goal & User Stories** | |
-| **Sprint 1 Goal** | **Our focus is on** QA/QC specialists and production supervisors of small and medium-sized pharmaceutical laboratories being able to learn, from a bilingual website, how DoofPlus centralizes their quality records and batch traceability, compare its subscription plans and contact the team.<br>**We believe it delivers** a clear understanding of how DoofPlus replaces paper forms and spreadsheets and shortens audit preparation, so they can decide to evaluate the platform, **to** QA/QC specialists and production supervisors.<br>**This will be confirmed when** a visitor from each segment, on desktop or mobile and in English or Spanish, identifies the features for their role, compares the two plans and sends an inquiry through the contact form. |
+| **Sprint 1 Goal** | **Our focus is on** QA/QC specialists and production supervisors of small and medium-sized pharmaceutical laboratories learning, from a bilingual website, how DoofPlus centralizes their quality records and batch traceability, comparing its subscription plans and contacting the team.<br>**We believe it delivers** a clear understanding of how DoofPlus replaces paper forms and spreadsheets and shortens audit preparation, so that they can decide to evaluate the platform, **to** QA/QC specialists and production supervisors.<br>**This will be confirmed when** a visitor from each segment, on desktop or mobile and in English or Spanish, identifies the features for their role, compares the plans and sends an inquiry through the contact form in no more than three minutes and without help. |
 | **Sprint 1 Velocity** | 16 Story Points |
 | **Sum of Story Points** | 13 Story Points (US44: 3, US03: 2, US45: 1, US04: 1, US46: 5, US47: 1) |
 
@@ -171,24 +171,23 @@ El objetivo principal de este Sprint fue implementar y publicar el Website de Do
 
 **Enlace al board en Jira:** https://doofplus.atlassian.net/jira/software/projects/UPC/boards/3
 
+Cada tarea está estimada entre 4 y 8 horas: las tareas de una misma persona para una misma User Story se agrupan en una sola y una tarea mayor se divide en dos, igual que en Jira.
+
 | Sprint # | Sprint 1 | | | | | | |
 |----------|----------|---|---|---|---|---|---|
 | **User Story** | | **Work-Item / Task** | | | | | |
 | **Id** | **Title** | **Id** | **Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status (To-do / In-Process / To-Review / Done)** |
-| US44 | Navegación por secciones | T001 | Implementar navbar responsivo | Estructurar el menú de navegación con los enlaces a Home, Features, Benefits, Plans y Contact. | 2 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| US44 | Navegación por secciones | T002 | Estilos y menú hamburguesa | Aplicar estilos CSS al menú y añadir el comportamiento responsive con menú hamburguesa para móvil. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US03 | Visualización de planes y precios | T003 | Diseñar tarjetas de planes | Crear las tarjetas de los planes Standard Lab (US$199/mes) y Enterprise (US$599/mes) con sus características. | 3 | Flores Martinez, Ricardo Andres | Done |
-| US03 | Visualización de planes y precios | T004 | Toggle mensual/anual | Implementar el cambio entre precios mensuales y anuales con un ahorro equivalente a dos meses (≈17%). | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US45 | Visualización del equipo y de la startup | T005 | Maquetar sección Our Team | Implementar las tarjetas de los 5 integrantes del equipo Inges Company con foto, nombre y descripción. | 2 | Rojas Ambicho, Nestor Daniel | Done |
-| US45 | Visualización del equipo y de la startup | T006 | Correcciones sección Our Team | Corregir la estructura y el contenido de la sección del equipo tras la revisión de pares. | 1 | Angulo Ramírez, Marcelo Martín | Done |
-| US04 | Formulario de contacto | T007 | Footer con datos de contacto | Desarrollar el footer con los datos de contacto y los enlaces legales. | 2 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| US04 | Formulario de contacto | T008 | Formulario de suscripción por email | Implementar el formulario de suscripción por email con la validación del correo. | 1 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| US44 | Navegación por secciones | T009 | Estructura semántica de index | Corregir la estructura general de `index.html` con etiquetas semánticas (header, main, section y footer). | 1 | Flores Martinez, Ricardo Andres | Done |
-| US44 | Navegación por secciones | T010 | Revisión de accesibilidad | Revisar los textos alternativos, los atributos aria y el contraste de colores del Website. | 1 | Flores Martinez, Ricardo Andres | Done |
-| US46 | Cambio de idioma | T011 | Archivos de traducción ES/EN | Crear los archivos de traducción en.json y es.json con los textos de cada sección. | 1 | Cobades Zamora, Yhoshua Hebert | Done |
-| US46 | Cambio de idioma | T012 | Selector de idioma e i18n | Implementar el selector de idioma ES/EN y la lógica JavaScript que aplica las traducciones. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US47 | Consulta de términos y política de privacidad | T013 | Agregar Terms of Service | Redactar e implementar la página de Términos de Servicio de DoofPlus. | 2 | Rojas Ambicho, Nestor Daniel | Done |
-| US47 | Consulta de términos y política de privacidad | T014 | Agregar Privacy Policy | Redactar e implementar la Política de Privacidad conforme a la Ley N.° 29733. | 2 | Angulo Ramírez, Marcelo Martín | Done |
+| US44 | Navegación por secciones | T001 | Implementar navbar responsivo | Estructurar el menú de navegación con los enlaces a Home, Features, Benefits, Plans y Contact. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| US44 | Navegación por secciones | T002 | Estilos y menú hamburguesa | Aplicar estilos CSS al menú y añadir el comportamiento responsive con menú hamburguesa para móvil. | 4 | Angulo Ramírez, Marcelo Martín | Done |
+| US03 | Visualización de planes y precios | T003 | Diseñar tarjetas de planes | Crear las tarjetas de los planes Standard Lab (US$199/mes) y Enterprise (US$599/mes) con sus características. | 4 | Flores Martinez, Ricardo Andres | Done |
+| US03 | Visualización de planes y precios | T004 | Toggle mensual/anual | Implementar el cambio entre precios mensuales y anuales con un ahorro equivalente a dos meses (≈17%). | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US45 | Visualización del equipo y de la startup | T005 | Maquetar sección Our Team | Implementar las tarjetas de los 5 integrantes del equipo Inges Company con foto, nombre y descripción. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| US45 | Visualización del equipo y de la startup | T006 | Correcciones sección Our Team | Corregir la estructura y el contenido de la sección del equipo tras la revisión de pares. | 4 | Angulo Ramírez, Marcelo Martín | Done |
+| US04 | Formulario de contacto | T007 | Footer con datos de contacto; Formulario de suscripción por email | Desarrollar el footer con los datos de contacto y los enlaces legales. Implementar el formulario de suscripción por email con la validación del correo. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| US44 | Navegación por secciones | T009 | Estructura semántica de index; Revisión de accesibilidad | Corregir la estructura general de `index.html` con etiquetas semánticas (header, main, section y footer). Revisar los textos alternativos, los atributos aria y el contraste de colores del Website. | 4 | Flores Martinez, Ricardo Andres | Done |
+| US46 | Cambio de idioma | T011 | Archivos de traducción ES/EN; Selector de idioma e i18n | Crear los archivos de traducción en.json y es.json con los textos de cada sección. Implementar el selector de idioma ES/EN y la lógica JavaScript que aplica las traducciones. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US47 | Consulta de términos y política de privacidad | T013 | Agregar Terms of Service | Redactar e implementar la página de Términos de Servicio de DoofPlus. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| US47 | Consulta de términos y política de privacidad | T014 | Agregar Privacy Policy | Redactar e implementar la Política de Privacidad conforme a la Ley N.° 29733. | 4 | Angulo Ramírez, Marcelo Martín | Done |
 
 #### 5.2.1.4. Development Evidence for Sprint Review
 
@@ -242,6 +241,8 @@ En este Sprint se logró un Website funcional, responsive y bilingüe (español 
 
 **Website desplegado:** https://ingescompany.github.io/doofplus-website/
 
+Video de navegación del producto: upc-pre-202620-1asi0729-7742-IngesCompany-productnavigation-sprint-1 (duración: 3:03), ver en Microsoft Stream: https://shorturl.at/ezIzk. Muestra la navegación del Website, el único producto del Sprint 1.
+
 #### 5.2.1.6. Services Documentation Evidence for Sprint Review
 
 El alcance del Sprint 1 se limitó al Website, por lo que no se implementaron ni documentaron endpoints. La documentación de los RESTful Web Services con OpenAPI se elaborará en el sprint en que se implementen dichos servicios.
@@ -285,7 +286,7 @@ El Sprint Planning Meeting sirvió para definir los objetivos del Sprint, asigna
 | **Sprint 1 Review Summary** | Se entregó la primera versión del Website de DoofPlus publicada en GitHub Pages, con navegación por secciones, planes y precios, sección del equipo, formulario de contacto, cambio de idioma ES/EN y páginas legales. Como feedback, se pidió que el formulario de contacto sirva para enviar consultas sobre la plataforma y sus planes, y alinear el Website con los mock-ups del capítulo 4. |
 | **Sprint 1 Retrospective Summary** | Como acierto, el equipo integró la versión estable mediante una rama de release siguiendo GitFlow. Como oportunidades de mejora, se acordó trabajar en feature branches que nazcan de `develop`, una por sección o bounded context, distribuir los commits a lo largo del sprint y usar los types de Conventional Commits según su significado. |
 | **Sprint Goal & User Stories** | |
-| **Sprint 2 Goal** | **Our focus is on** QA/QC specialists and production supervisors being able to manage, in a single web platform, the life cycle of a batch: register production orders and batches, receive raw materials, monitor equipment readings, record deviations and CAPA, and release batches with an electronic signature.<br>**We believe it delivers** complete batch traceability and audit-ready records without paper forms or spreadsheets, together with a website that guides new laboratories to the platform, **to** QA/QC specialists and production supervisors of small and medium-sized pharmaceutical laboratories.<br>**This will be confirmed when** a QA/QC specialist and a production supervisor sign in to their own environment, follow a batch from its creation to its release with an electronic signature and retrieve its complete history in a single view. |
+| **Sprint 2 Goal** | **Our focus is on** QA/QC specialists and production supervisors managing, in a single web application, the life cycle of a batch: production orders and batches, the reception of raw materials, the readings of the equipment, deviations and CAPA, and the release of the batch with an electronic signature.<br>**We believe it delivers** complete batch traceability and audit-ready records without paper forms or spreadsheets **to** QA/QC specialists and production supervisors of small and medium-sized pharmaceutical laboratories, and a direct path to the platform to the laboratories that visit the website.<br>**This will be confirmed when** a QA/QC specialist and a production supervisor sign in to their own environment, follow a batch from its creation to its release with an electronic signature and retrieve its complete history in a single view, in no more than 15 minutes and without asking the team for help. |
 | **Sprint 2 Velocity** | 177 Story Points |
 | **Sum of Story Points** | 177 Story Points (US01: 2, US02: 2, US48: 2, US49: 2, US05: 1, US06: 2, US07: 3, US08: 5, US55: 3, US50: 3, US51: 3, US52: 5, US53: 3, US35: 3, US36: 5, US57: 3, US14: 3, US15: 5, US16: 2, US58: 3, US17: 3, US32: 3, US23: 3, US24: 3, US25: 5, US26: 3, US37: 3, US38: 3, US39: 3, US56: 3, US22: 2, US09: 5, US10: 3, US12: 5, US13: 3, US18: 3, US19: 5, US20: 5, US21: 3, US11: 5, US54: 5, US31: 3, US27: 5, US28: 5, US29: 5, US30: 3, US59: 3, US33: 3, US34: 3, US40: 3, US41: 3, US42: 2, US43: 3) |
 
@@ -311,132 +312,82 @@ El objetivo del Sprint fue completar el Website y entregar la primera versión d
 
 **Enlace al board en Jira:** https://doofplus.atlassian.net/jira/software/projects/UPC/boards/3
 
+Cada tarea está estimada entre 4 y 8 horas: las tareas de una misma persona para una misma User Story se agrupan en una sola y una tarea mayor se divide en dos, igual que en Jira.
+
 | Sprint # | Sprint 2 | | | | | | |
 |----------|----------|---|---|---|---|---|---|
 | **User Story** | | **Work-Item / Task** | | | | | |
 | **Id** | **Title** | **Id** | **Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status (To-do / In-Process / To-Review / Done)** |
-| US01 | Visualización de la propuesta de valor | T015 | Hero con propuesta de valor | Implementar el hero con el título, el subtítulo, los indicadores de confianza y los botones Get Started y View plans. | 2 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| US01 | Visualización de la propuesta de valor | T016 | Hero con propuesta de valor: estilos y traducciones | Aplicar los estilos responsive de la sección y agregar sus textos en en.json y es.json. | 1 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| US02 | Visualización de servicios y características | T017 | Sección Services | Implementar las tarjetas de servicios con sus estilos y sus textos en en.json y es.json. | 2 | Flores Martinez, Ricardo Andres | Done |
-| US02 | Visualización de servicios y características | T018 | Sección Features | Implementar el acordeón de características con su panel de vista previa, sus estilos y sus textos en en.json y es.json. | 1 | Cobades Zamora, Yhoshua Hebert | Done |
-| US48 | Acceso por segmento a la Web Application | T019 | Acceso por segmento | Implementar la sección Choose your workspace y los enlaces con data-app-segment hacia el inicio de sesión de cada entorno. | 2 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| US48 | Acceso por segmento a la Web Application | T020 | Acceso por segmento: estilos y traducciones | Aplicar los estilos responsive de la sección y agregar sus textos en en.json y es.json. | 1 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| US49 | Visualización del video promocional | T021 | Sección About the Product con video | Implementar la sección del video del producto con su reproductor, sus estilos y sus textos en en.json y es.json. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US49 | Visualización del video promocional | T022 | Carga del video y video About the Team | Cargar el video de YouTube al pulsar play y agregar el video About the Team debajo de las tarjetas del equipo. | 1 | Rojas Ambicho, Nestor Daniel | Done |
-| US05 | Preguntas frecuentes | T023 | Sección FAQ | Implementar las preguntas frecuentes con acordeón accesible y el enlace al formulario de contacto. | 1 | Rojas Ambicho, Nestor Daniel | Done |
-| US05 | Preguntas frecuentes | T024 | Sección FAQ: estilos y traducciones | Aplicar los estilos responsive de la sección y agregar sus textos en en.json y es.json. | 1 | Rojas Ambicho, Nestor Daniel | Done |
-| US44 | Navegación por secciones | T025 | Navbar con menú móvil | Reimplementar la barra de navegación con anclas reales, Sign in y Get Started con destino propio y el menú overlay en mobile. | 2 | Rojas Ambicho, Nestor Daniel | Done |
-| US44 | Navegación por secciones | T026 | Navbar con menú móvil: estilos y traducciones | Aplicar los estilos responsive de la sección y agregar sus textos en en.json y es.json. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US03 | Visualización de planes y precios | T027 | Planes con toggle mensual/anual | Reimplementar las tarjetas de planes con el cambio de precio mensual/anual y su nota de precios. | 2 | Flores Martinez, Ricardo Andres | Done |
-| US03 | Visualización de planes y precios | T028 | Planes con toggle mensual/anual: estilos y traducciones | Aplicar los estilos responsive de la sección y agregar sus textos en en.json y es.json. | 1 | Flores Martinez, Ricardo Andres | Done |
-| US45 | Visualización del equipo y de la startup | T029 | Secciones About us y Our Team | Implementar la misión, la visión y las tarjetas de los integrantes con su foto y rol. | 1 | Rojas Ambicho, Nestor Daniel | Done |
-| US45 | Visualización del equipo y de la startup | T030 | Secciones About us y Our Team: estilos y traducciones | Aplicar los estilos responsive de la sección y agregar sus textos en en.json y es.json. | 1 | Rojas Ambicho, Nestor Daniel | Done |
-| US04 | Formulario de contacto | T031 | Formulario Contact us | Implementar el formulario de consulta con validación de campos y el estado de mensaje enviado. | 1 | Cobades Zamora, Yhoshua Hebert | Done |
-| US04 | Formulario de contacto | T032 | Formulario Contact us: estilos y traducciones | Aplicar los estilos responsive de la sección y agregar sus textos en en.json y es.json. | 1 | Cobades Zamora, Yhoshua Hebert | Done |
-| US47 | Consulta de términos y política de privacidad | T033 | Términos y política de privacidad | Implementar las páginas terms.html y privacy.html con sus estilos y traducciones. | 1 | Angulo Ramírez, Marcelo Martín | Done |
-| US47 | Consulta de términos y política de privacidad | T034 | Términos y política de privacidad: estilos y traducciones | Aplicar los estilos responsive de la sección y agregar sus textos en en.json y es.json. | 1 | Angulo Ramírez, Marcelo Martín | Done |
-| US06 | Inicio de sesión con segundo factor | T035 | Inicio de sesión con 2FA: vista | Implementar la elección de entorno, el inicio de sesión por entorno y la verificación con código de seis dígitos. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US06 | Inicio de sesión con segundo factor | T036 | Inicio de sesión con 2FA: store y Fake API | Agregar al store de IAM las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 1 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| US07 | Gestión de roles | T037 | Acceso por rol: vista | Implementar el guard de IAM y el estado Access not authorized cuando el rol no corresponde al entorno. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US07 | Gestión de roles | T038 | Acceso por rol: store y Fake API | Agregar al store de IAM las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| US08 | Firmas electrónicas | T039 | Firma electrónica: vista | Implementar la confirmación con contraseña en las aprobaciones, liberaciones y cierres críticos. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US08 | Firmas electrónicas | T040 | Firma electrónica: store y Fake API | Agregar al store de IAM las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US55 | Alta de usuarios del equipo | T041 | Usuarios e invitaciones: vista | Implementar el directorio de usuarios y perfiles y el formulario para invitar usuarios. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US55 | Alta de usuarios del equipo | T042 | Usuarios e invitaciones: store y Fake API | Agregar al store de IAM las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US50 | Registro de organización | T043 | Registro de organización: vista | Implementar el registro con razón social, RUC, planta, plan y primer administrador, y el resumen de administración. | 2 | Rojas Ambicho, Nestor Daniel | Done |
-| US50 | Registro de organización | T044 | Registro de organización: store y Fake API | Agregar al store de Organizations las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Rojas Ambicho, Nestor Daniel | Done |
-| US51 | Selección de plan | T045 | Selección de plan: vista | Implementar la revisión del cambio de plan en la página de suscripción. | 2 | Rojas Ambicho, Nestor Daniel | Done |
-| US51 | Selección de plan | T046 | Selección de plan: store y Fake API | Agregar al store de Subscriptions las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Rojas Ambicho, Nestor Daniel | Done |
-| US52 | Pago de suscripción | T047 | Pago de suscripción: vista | Implementar el historial de facturación y el reintento de un pago rechazado. | 3 | Rojas Ambicho, Nestor Daniel | Done |
-| US52 | Pago de suscripción | T048 | Pago de suscripción: store y Fake API | Agregar al store de Subscriptions las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 3 | Rojas Ambicho, Nestor Daniel | Done |
-| US53 | Renovación y cancelación | T049 | Renovación de la suscripción: vista | Mostrar la fecha de renovación y el estado de la suscripción en la página de suscripción y pagos. | 2 | Rojas Ambicho, Nestor Daniel | Done |
-| US53 | Renovación y cancelación | T050 | Renovación de la suscripción: store y Fake API | Agregar al store de Subscriptions las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Rojas Ambicho, Nestor Daniel | Done |
-| US35 | Catálogo de productos | T051 | Catálogo de productos: vista | Implementar el catálogo de productos con su fórmula maestra vigente. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US35 | Catálogo de productos | T052 | Catálogo de productos: store y Fake API | Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US36 | Gestión de fórmulas maestras | T053 | Fórmulas maestras: vista | Mostrar los componentes y la versión aprobada de la fórmula maestra de cada producto. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US36 | Gestión de fórmulas maestras | T054 | Fórmulas maestras: store y Fake API | Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US57 | Gestión de órdenes de producción | T055 | Órdenes de producción: vista | Implementar la lista y la ejecución de órdenes de producción contra la fórmula maestra. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US57 | Gestión de órdenes de producción | T056 | Órdenes de producción: store y Fake API | Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US14 | Registro de lotes | T057 | Registro de lotes: vista | Implementar el diálogo Create batch con el estado de lote rechazado por fórmula no aprobada. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US14 | Registro de lotes | T058 | Registro de lotes: store y Fake API | Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| US15 | Consulta del historial de lotes | T059 | Historial de lotes: vista | Implementar la lista de lotes con filtros y la genealogía y el historial de estados de cada lote. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US15 | Consulta del historial de lotes | T060 | Historial de lotes: store y Fake API | Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 3 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| US16 | Gestión de estados de lote | T061 | Estados de lote: vista | Implementar el cambio de estado de los lotes y sus conteos por estado. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US16 | Gestión de estados de lote | T062 | Estados de lote: store y Fake API | Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 1 | Cobades Zamora, Yhoshua Hebert | Done |
-| US58 | Recepción de materias primas | T063 | Recepción de materias primas: vista | Implementar la recepción de materias primas con cuarentena e inspección. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US58 | Recepción de materias primas | T064 | Recepción de materias primas: store y Fake API | Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US17 | Asociación de materias primas | T065 | Asociación de materias primas: vista | Asignar lotes de materia prima aprobados a un lote de producción. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US17 | Asociación de materias primas | T066 | Asociación de materias primas: store y Fake API | Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US32 | Panel de producción | T067 | Resumen de producción: vista | Implementar el resumen de producción con el programa del día, la disponibilidad de equipos y las incidencias. | 2 | Flores Martinez, Ricardo Andres | Done |
-| US32 | Panel de producción | T068 | Resumen de producción: store y Fake API | Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Flores Martinez, Ricardo Andres | Done |
-| US23 | Registro de dispositivos IoT | T069 | Inventario de equipos y sensores: vista | Implementar el inventario de equipos con sus sensores IoT y el registro de un sensor. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US23 | Registro de dispositivos IoT | T070 | Inventario de equipos y sensores: store y Fake API | Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US24 | Asociación de sensores a un lote | T071 | Asociación de sensores a lotes: vista | Implementar la evidencia IoT del lote con la asociación de equipos y sensores. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US24 | Asociación de sensores a un lote | T072 | Asociación de sensores a lotes: store y Fake API | Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US25 | Captura automática de evidencias | T073 | Telemetría: vista | Implementar el gráfico de telemetría con límites y lectura pico. | 3 | Angulo Ramírez, Marcelo Martín | Done |
-| US25 | Captura automática de evidencias | T074 | Telemetría: store y Fake API | Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 3 | Angulo Ramírez, Marcelo Martín | Done |
-| US26 | Consulta de registros IoT | T075 | Consulta de registros IoT: vista | Implementar el resumen IoT con la salud de los equipos y la cola de alertas. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US26 | Consulta de registros IoT | T076 | Consulta de registros IoT: store y Fake API | Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US37 | Gestión de equipos | T077 | Gestión de equipos: vista | Mostrar el estado operativo de cada equipo en el inventario. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US37 | Gestión de equipos | T078 | Gestión de equipos: store y Fake API | Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US38 | Gestión de calibraciones | T079 | Calibraciones: vista | Mostrar el estado de calibración (apto, por vencer, no apto) de equipos y sensores. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US38 | Gestión de calibraciones | T080 | Calibraciones: store y Fake API | Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US39 | Mantenimiento preventivo | T081 | Mantenimiento preventivo: vista | Mostrar el próximo mantenimiento y su responsable en el detalle del equipo. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US39 | Mantenimiento preventivo | T082 | Mantenimiento preventivo: store y Fake API | Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US56 | Registro y escalamiento de incidencias | T083 | Incidentes: vista | Implementar la lista de incidentes con su severidad y el reconocimiento de alertas. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US56 | Registro y escalamiento de incidencias | T084 | Incidentes: store y Fake API | Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US22 | Notificaciones de desviación crítica | T085 | Alertas críticas: vista | Implementar el detalle del sensor con la alerta activa y la regla de reconocimiento. | 2 | Angulo Ramírez, Marcelo Martín | Done |
-| US22 | Notificaciones de desviación crítica | T086 | Alertas críticas: store y Fake API | Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 1 | Angulo Ramírez, Marcelo Martín | Done |
-| US09 | Gestión de protocolos de calidad | T087 | Documentos de calidad: vista | Implementar el repositorio de documentos controlados con su flujo de aprobación. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US09 | Gestión de protocolos de calidad | T088 | Documentos de calidad: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US10 | Repositorio de SOP | T089 | Repositorio de SOP: vista | Filtrar los documentos por tipo y estado para consultar la versión vigente. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US10 | Repositorio de SOP | T090 | Repositorio de SOP: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US12 | Control de versiones documentales | T091 | Versiones de documentos: vista | Implementar el historial de versiones de cada documento. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US12 | Control de versiones documentales | T092 | Versiones de documentos: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US13 | Aprobación documental | T093 | Aprobación documental: vista | Implementar la aprobación con firma y el bloqueo de autoaprobación (segregación de funciones). | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US13 | Aprobación documental | T094 | Aprobación documental: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US18 | Registro de desviaciones | T095 | Registro de desviaciones: vista | Implementar el reporte de desviación con su evaluación de riesgo. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US18 | Registro de desviaciones | T096 | Registro de desviaciones: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US19 | Análisis de causa raíz | T097 | Análisis de causa raíz: vista | Implementar el registro de la causa raíz como requisito del plan CAPA. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US19 | Análisis de causa raíz | T098 | Análisis de causa raíz: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US20 | Gestión CAPA | T099 | Plan CAPA: vista | Implementar el plan CAPA con sus acciones, responsables y fechas. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US20 | Gestión CAPA | T100 | Plan CAPA: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US21 | Seguimiento de acciones CAPA | T101 | Seguimiento de CAPA: vista | Mostrar el avance de las acciones CAPA y bloquear el cierre sin evidencia de eficacia. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US21 | Seguimiento de acciones CAPA | T102 | Seguimiento de CAPA: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US11 | Automatización de cálculos de calidad | T103 | Resultados analíticos: vista | Implementar los resultados analíticos con su conformidad respecto de la especificación. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US11 | Automatización de cálculos de calidad | T104 | Resultados analíticos: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US54 | Revisión y liberación de lotes | T105 | Liberación de lotes: vista | Implementar la liberación de lotes con requisitos previos, firma electrónica y estado bloqueado. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US54 | Revisión y liberación de lotes | T106 | Liberación de lotes: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US31 | Panel de indicadores de calidad | T107 | Resumen de calidad: vista | Implementar el resumen de calidad con la cola de prioridades y las próximas decisiones. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US31 | Panel de indicadores de calidad | T108 | Resumen de calidad: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US27 | Audit trail | T109 | Audit trail: vista | Implementar el registro de eventos con filtros por registro y actor, compartido por los tres entornos. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US27 | Audit trail | T110 | Audit trail: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US28 | Generación automática de reportes | T111 | Reportes regulatorios: vista | Implementar la lista y generación de reportes regulatorios. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US28 | Generación automática de reportes | T112 | Reportes regulatorios: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US29 | Preparación de auditorías | T113 | Preparación de auditorías: vista | Implementar el registro de auditorías y su estado de preparación. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US29 | Preparación de auditorías | T114 | Preparación de auditorías: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| US30 | Acceso de auditor a evidencias | T115 | Evidencias para auditor: vista | Mostrar las evidencias vinculadas a cada hallazgo de auditoría. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US30 | Acceso de auditor a evidencias | T116 | Evidencias para auditor: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US59 | Registro de auditorías y hallazgos | T117 | Hallazgos de auditoría: vista | Implementar el registro de hallazgos con su severidad y acción asignada. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US59 | Registro de auditorías y hallazgos | T118 | Hallazgos de auditoría: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US33 | Indicadores de trazabilidad | T119 | Indicadores de trazabilidad: vista | Implementar los indicadores de brechas de trazabilidad. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US33 | Indicadores de trazabilidad | T120 | Indicadores de trazabilidad: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US34 | Indicadores de desviaciones | T121 | Indicadores de desviaciones: vista | Implementar la tendencia de desviaciones por periodo. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US34 | Indicadores de desviaciones | T122 | Indicadores de desviaciones: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US40 | Bandeja de tareas | T123 | Bandeja de tareas: vista | Implementar la lista de tareas pendientes vinculadas a registros. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US40 | Bandeja de tareas | T124 | Bandeja de tareas: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US41 | Notificaciones entre áreas | T125 | Comunicación entre áreas: vista | Implementar los comentarios de cada tarea para la coordinación entre Producción y Calidad. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US41 | Notificaciones entre áreas | T126 | Comunicación entre áreas: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US42 | Solicitudes de aprobación | T127 | Solicitudes de aprobación: vista | Crear tareas de aprobación dirigidas a Calidad desde un registro. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US42 | Solicitudes de aprobación | T128 | Solicitudes de aprobación: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 1 | Cobades Zamora, Yhoshua Hebert | Done |
-| US43 | Seguimiento de tareas | T129 | Seguimiento de tareas: vista | Mostrar el estado de las tareas asignadas por el usuario. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
-| US43 | Seguimiento de tareas | T130 | Seguimiento de tareas: store y Fake API | Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
+| US01 | Visualización de la propuesta de valor | T015 | Hero con propuesta de valor; Hero con propuesta de valor: estilos y traducciones | Implementar el hero con el título, el subtítulo, los indicadores de confianza y los botones Get Started y View plans. Aplicar los estilos responsive de la sección y agregar sus textos en en.json y es.json. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| US02 | Visualización de servicios y características | T017 | Sección Services | Implementar las tarjetas de servicios con sus estilos y sus textos en en.json y es.json. | 4 | Flores Martinez, Ricardo Andres | Done |
+| US02 | Visualización de servicios y características | T018 | Sección Features | Implementar el acordeón de características con su panel de vista previa, sus estilos y sus textos en en.json y es.json. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US48 | Acceso por segmento a la Web Application | T019 | Acceso por segmento; Acceso por segmento: estilos y traducciones | Implementar la sección Choose your workspace y los enlaces con data-app-segment hacia el inicio de sesión de cada entorno. Aplicar los estilos responsive de la sección y agregar sus textos en en.json y es.json. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| US49 | Visualización del video promocional | T021 | Sección About the Product con video | Implementar la sección del video del producto con su reproductor, sus estilos y sus textos en en.json y es.json. | 4 | Angulo Ramírez, Marcelo Martín | Done |
+| US49 | Visualización del video promocional | T022 | Carga del video y video About the Team | Cargar el video de YouTube al pulsar play y agregar el video About the Team debajo de las tarjetas del equipo. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| US05 | Preguntas frecuentes | T023 | Sección FAQ; Sección FAQ: estilos y traducciones | Implementar las preguntas frecuentes con acordeón accesible y el enlace al formulario de contacto. Aplicar los estilos responsive de la sección y agregar sus textos en en.json y es.json. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| US44 | Navegación por secciones | T025 | Navbar con menú móvil | Reimplementar la barra de navegación con anclas reales, Sign in y Get Started con destino propio y el menú overlay en mobile. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| US44 | Navegación por secciones | T026 | Navbar con menú móvil: estilos y traducciones | Aplicar los estilos responsive de la sección y agregar sus textos en en.json y es.json. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US03 | Visualización de planes y precios | T027 | Planes con toggle mensual/anual; Planes con toggle mensual/anual: estilos y traducciones | Reimplementar las tarjetas de planes con el cambio de precio mensual/anual y su nota de precios. Aplicar los estilos responsive de la sección y agregar sus textos en en.json y es.json. | 4 | Flores Martinez, Ricardo Andres | Done |
+| US45 | Visualización del equipo y de la startup | T029 | Secciones About us y Our Team; Secciones About us y Our Team: estilos y traducciones | Implementar la misión, la visión y las tarjetas de los integrantes con su foto y rol. Aplicar los estilos responsive de la sección y agregar sus textos en en.json y es.json. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| US04 | Formulario de contacto | T031 | Formulario Contact us; Formulario Contact us: estilos y traducciones | Implementar el formulario de consulta con validación de campos y el estado de mensaje enviado. Aplicar los estilos responsive de la sección y agregar sus textos en en.json y es.json. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US47 | Consulta de términos y política de privacidad | T033 | Términos y política de privacidad; Términos y política de privacidad: estilos y traducciones | Implementar las páginas terms.html y privacy.html con sus estilos y traducciones. Aplicar los estilos responsive de la sección y agregar sus textos en en.json y es.json. | 4 | Angulo Ramírez, Marcelo Martín | Done |
+| US06 | Inicio de sesión con segundo factor | T035 | Inicio de sesión con 2FA: vista | Implementar la elección de entorno, el inicio de sesión por entorno y la verificación con código de seis dígitos. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US06 | Inicio de sesión con segundo factor | T036 | Inicio de sesión con 2FA: store y Fake API | Agregar al store de IAM las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| US07 | Gestión de roles | T037 | Acceso por rol: vista | Implementar el guard de IAM y el estado Access not authorized cuando el rol no corresponde al entorno. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US07 | Gestión de roles | T038 | Acceso por rol: store y Fake API | Agregar al store de IAM las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| US08 | Firmas electrónicas | T039 | Firma electrónica: vista y store y Fake API | Implementar la confirmación con contraseña en las aprobaciones, liberaciones y cierres críticos. Agregar al store de IAM las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 6 | Cobades Zamora, Yhoshua Hebert | Done |
+| US55 | Alta de usuarios del equipo | T041 | Usuarios e invitaciones: vista y store y Fake API | Implementar el directorio de usuarios y perfiles y el formulario para invitar usuarios. Agregar al store de IAM las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US50 | Registro de organización | T043 | Registro de organización: vista y store y Fake API | Implementar el registro con razón social, RUC, planta, plan y primer administrador, y el resumen de administración. Agregar al store de Organizations las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| US51 | Selección de plan | T045 | Selección de plan: vista y store y Fake API | Implementar la revisión del cambio de plan en la página de suscripción. Agregar al store de Subscriptions las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| US52 | Pago de suscripción | T047 | Pago de suscripción: vista y store y Fake API | Implementar el historial de facturación y el reintento de un pago rechazado. Agregar al store de Subscriptions las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 6 | Rojas Ambicho, Nestor Daniel | Done |
+| US53 | Renovación y cancelación | T049 | Renovación de la suscripción: vista y store y Fake API | Mostrar la fecha de renovación y el estado de la suscripción en la página de suscripción y pagos. Agregar al store de Subscriptions las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| US35 | Catálogo de productos | T051 | Catálogo de productos: vista y store y Fake API | Implementar el catálogo de productos con su fórmula maestra vigente. Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US36 | Gestión de fórmulas maestras | T053 | Fórmulas maestras: vista y store y Fake API | Mostrar los componentes y la versión aprobada de la fórmula maestra de cada producto. Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 6 | Cobades Zamora, Yhoshua Hebert | Done |
+| US57 | Gestión de órdenes de producción | T055 | Órdenes de producción: vista y store y Fake API | Implementar la lista y la ejecución de órdenes de producción contra la fórmula maestra. Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US14 | Registro de lotes | T057 | Registro de lotes: vista | Implementar el diálogo Create batch con el estado de lote rechazado por fórmula no aprobada. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US14 | Registro de lotes | T058 | Registro de lotes: store y Fake API | Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| US15 | Consulta del historial de lotes | T059 | Historial de lotes: vista | Implementar la lista de lotes con filtros y la genealogía y el historial de estados de cada lote. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US15 | Consulta del historial de lotes | T060 | Historial de lotes: store y Fake API | Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| US16 | Gestión de estados de lote | T061 | Estados de lote: vista y store y Fake API | Implementar el cambio de estado de los lotes y sus conteos por estado. Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US58 | Recepción de materias primas | T063 | Recepción de materias primas: vista y store y Fake API | Implementar la recepción de materias primas con cuarentena e inspección. Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US17 | Asociación de materias primas | T065 | Asociación de materias primas: vista y store y Fake API | Asignar lotes de materia prima aprobados a un lote de producción. Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US32 | Panel de producción | T067 | Resumen de producción: vista y store y Fake API | Implementar el resumen de producción con el programa del día, la disponibilidad de equipos y las incidencias. Agregar al store de Manufacturing las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Flores Martinez, Ricardo Andres | Done |
+| US23 | Registro de dispositivos IoT | T069 | Inventario de equipos y sensores: vista y store y Fake API | Implementar el inventario de equipos con sus sensores IoT y el registro de un sensor. Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Angulo Ramírez, Marcelo Martín | Done |
+| US24 | Asociación de sensores a un lote | T071 | Asociación de sensores a lotes: vista y store y Fake API | Implementar la evidencia IoT del lote con la asociación de equipos y sensores. Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Angulo Ramírez, Marcelo Martín | Done |
+| US25 | Captura automática de evidencias | T073 | Telemetría: vista y store y Fake API | Implementar el gráfico de telemetría con límites y lectura pico. Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 6 | Angulo Ramírez, Marcelo Martín | Done |
+| US26 | Consulta de registros IoT | T075 | Consulta de registros IoT: vista y store y Fake API | Implementar el resumen IoT con la salud de los equipos y la cola de alertas. Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Angulo Ramírez, Marcelo Martín | Done |
+| US37 | Gestión de equipos | T077 | Gestión de equipos: vista y store y Fake API | Mostrar el estado operativo de cada equipo en el inventario. Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Angulo Ramírez, Marcelo Martín | Done |
+| US38 | Gestión de calibraciones | T079 | Calibraciones: vista y store y Fake API | Mostrar el estado de calibración (apto, por vencer, no apto) de equipos y sensores. Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Angulo Ramírez, Marcelo Martín | Done |
+| US39 | Mantenimiento preventivo | T081 | Mantenimiento preventivo: vista y store y Fake API | Mostrar el próximo mantenimiento y su responsable en el detalle del equipo. Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Angulo Ramírez, Marcelo Martín | Done |
+| US56 | Registro y escalamiento de incidencias | T083 | Incidentes: vista y store y Fake API | Implementar la lista de incidentes con su severidad y el reconocimiento de alertas. Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Angulo Ramírez, Marcelo Martín | Done |
+| US22 | Notificaciones de desviación crítica | T085 | Alertas críticas: vista y store y Fake API | Implementar el detalle del sensor con la alerta activa y la regla de reconocimiento. Agregar al store de IoT Monitoring las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Angulo Ramírez, Marcelo Martín | Done |
+| US09 | Gestión de protocolos de calidad | T087 | Documentos de calidad: vista y store y Fake API | Implementar el repositorio de documentos controlados con su flujo de aprobación. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 6 | Cobades Zamora, Yhoshua Hebert | Done |
+| US10 | Repositorio de SOP | T089 | Repositorio de SOP: vista y store y Fake API | Filtrar los documentos por tipo y estado para consultar la versión vigente. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US12 | Control de versiones documentales | T091 | Versiones de documentos: vista y store y Fake API | Implementar el historial de versiones de cada documento. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 6 | Cobades Zamora, Yhoshua Hebert | Done |
+| US13 | Aprobación documental | T093 | Aprobación documental: vista y store y Fake API | Implementar la aprobación con firma y el bloqueo de autoaprobación (segregación de funciones). Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US18 | Registro de desviaciones | T095 | Registro de desviaciones: vista y store y Fake API | Implementar el reporte de desviación con su evaluación de riesgo. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US19 | Análisis de causa raíz | T097 | Análisis de causa raíz: vista y store y Fake API | Implementar el registro de la causa raíz como requisito del plan CAPA. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 6 | Cobades Zamora, Yhoshua Hebert | Done |
+| US20 | Gestión CAPA | T099 | Plan CAPA: vista y store y Fake API | Implementar el plan CAPA con sus acciones, responsables y fechas. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 6 | Cobades Zamora, Yhoshua Hebert | Done |
+| US21 | Seguimiento de acciones CAPA | T101 | Seguimiento de CAPA: vista y store y Fake API | Mostrar el avance de las acciones CAPA y bloquear el cierre sin evidencia de eficacia. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US11 | Automatización de cálculos de calidad | T103 | Resultados analíticos: vista y store y Fake API | Implementar los resultados analíticos con su conformidad respecto de la especificación. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 6 | Cobades Zamora, Yhoshua Hebert | Done |
+| US54 | Revisión y liberación de lotes | T105 | Liberación de lotes: vista y store y Fake API | Implementar la liberación de lotes con requisitos previos, firma electrónica y estado bloqueado. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 6 | Cobades Zamora, Yhoshua Hebert | Done |
+| US31 | Panel de indicadores de calidad | T107 | Resumen de calidad: vista y store y Fake API | Implementar el resumen de calidad con la cola de prioridades y las próximas decisiones. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US27 | Audit trail | T109 | Audit trail: vista y store y Fake API | Implementar el registro de eventos con filtros por registro y actor, compartido por los tres entornos. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 6 | Cobades Zamora, Yhoshua Hebert | Done |
+| US28 | Generación automática de reportes | T111 | Reportes regulatorios: vista y store y Fake API | Implementar la lista y generación de reportes regulatorios. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 6 | Cobades Zamora, Yhoshua Hebert | Done |
+| US29 | Preparación de auditorías | T113 | Preparación de auditorías: vista y store y Fake API | Implementar el registro de auditorías y su estado de preparación. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 6 | Cobades Zamora, Yhoshua Hebert | Done |
+| US30 | Acceso de auditor a evidencias | T115 | Evidencias para auditor: vista y store y Fake API | Mostrar las evidencias vinculadas a cada hallazgo de auditoría. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US59 | Registro de auditorías y hallazgos | T117 | Hallazgos de auditoría: vista y store y Fake API | Implementar el registro de hallazgos con su severidad y acción asignada. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US33 | Indicadores de trazabilidad | T119 | Indicadores de trazabilidad: vista y store y Fake API | Implementar los indicadores de brechas de trazabilidad. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US34 | Indicadores de desviaciones | T121 | Indicadores de desviaciones: vista y store y Fake API | Implementar la tendencia de desviaciones por periodo. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US40 | Bandeja de tareas | T123 | Bandeja de tareas: vista y store y Fake API | Implementar la lista de tareas pendientes vinculadas a registros. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US41 | Notificaciones entre áreas | T125 | Comunicación entre áreas: vista y store y Fake API | Implementar los comentarios de cada tarea para la coordinación entre Producción y Calidad. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US42 | Solicitudes de aprobación | T127 | Solicitudes de aprobación: vista y store y Fake API | Crear tareas de aprobación dirigidas a Calidad desde un registro. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| US43 | Seguimiento de tareas | T129 | Seguimiento de tareas: vista y store y Fake API | Mostrar el estado de las tareas asignadas por el usuario. Agregar al store de Quality las operaciones de la vista, sus datos en la Fake API (db.json) y las traducciones en inglés y español. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
 | — | Tareas técnicas | T131 | Configuración del proyecto Angular | Configurar Angular Material, ngx-translate, environments y json-server con las rutas /api/v1. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
 | — | Tareas técnicas | T132 | Capa shared | Implementar las clases base de la API, el layout público, el workspace shell, el page header y el selector de idioma. | 6 | Cobades Zamora, Yhoshua Hebert | Done |
-| — | Tareas técnicas | T133 | Traducciones de IoT Monitoring | Agregar las 121 claves de la sección monitoring en inglés y español. | 3 | Rojas Ambicho, Nestor Daniel | Done |
+| — | Tareas técnicas | T133 | Traducciones de IoT Monitoring; Releases v1.0.0 | Agregar las 121 claves de la sección monitoring en inglés y español. Preparar release/v1.0.0 en el Website y en la Web Application, con merge a main y tag SemVer. | 5 | Rojas Ambicho, Nestor Daniel | Done |
 | — | Tareas técnicas | T134 | Documentación del repositorio | Redactar el README, el CHANGELOG, la guía de contribución, las ADRs y el diagrama de clases. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| — | Tareas técnicas | T135 | Releases v1.0.0 | Preparar release/v1.0.0 en el Website y en la Web Application, con merge a main y tag SemVer. | 2 | Rojas Ambicho, Nestor Daniel | Done |
-| — | Tareas técnicas | T136 | Configuración de despliegue | Agregar firebase.json para Firebase Hosting y el script server:prod para publicar la Fake API. | 2 | Rojas Ambicho, Nestor Daniel | Done |
+| — | Tareas técnicas | T136 | Configuración de despliegue | Agregar firebase.json para Firebase Hosting y el script server:prod para publicar la Fake API. | 4 | Rojas Ambicho, Nestor Daniel | Done |
 
 #### 5.2.2.4. Development Evidence for Sprint Review
 
@@ -881,10 +832,11 @@ La sección 5 de los Términos de Servicio, «Compromiso profesional y ético»,
 
 *Figura: Inicio de sesión en mobile.*
 
-Videos de navegación del producto (upc-pre-202620-1asi0729-7742-IngesCompany-productnavigation-sprint-2):
+Video de navegación del producto: upc-pre-202620-1asi0729-7742-IngesCompany-productnavigation-sprint-2 (duración: 11:20), ver en Microsoft Stream: https://shorturl.at/6lL4u. Muestra la navegación del Website y de la Web Application implementados en el Sprint 2.
 
-- **Website:** ver en Microsoft Stream: https://shorturl.at/cI09z.
-- **Web Application:** ver en Microsoft Stream: https://shorturl.at/rqzbT.
+[![Video de navegación del producto del Sprint 2](assets/img/chapter5/sprint2/product-navigation-video.png)](https://shorturl.at/6lL4u)
+
+*Figura: Cuadro del video de navegación del producto del Sprint 2 (minuto 3:50, sección del equipo en el Website).*
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
@@ -1046,7 +998,7 @@ El Sprint Planning Meeting sirvió para definir los objetivos del Sprint, asigna
 | **Sprint 2 Review Summary** | Se entregó el Website completo en GitHub Pages y la primera versión de la Web Application (`v1.0.0`) en Firebase Hosting, con sus tres entornos y una Fake API en Render. Como feedback, se pidió llevar el formulario de contacto a la Web Application, unir el Website con el entorno de cada segmento y empezar los RESTful Web Services que reemplacen a la Fake API. |
 | **Sprint 2 Retrospective Summary** | Como acierto, el equipo publicó cada versión con ramas `release/` y `hotfix/` y tags SemVer. Como oportunidades de mejora, se acordó unir las feature branches a `develop` con más frecuencia (varias ramas de los Web Services acumularon más de cien commits sin unir) y mantener Jira al día con el estado real de cada tarea. |
 | **Sprint Goal & User Stories** | |
-| **Sprint 3 Goal** | **Our focus is on** delivering the first deployed version of the DoofPlus RESTful Web Services for organizations, subscriptions, manufacturing, IoT monitoring and quality, documented with OpenAPI.<br>**We believe it delivers** a real backend that the Web Application can use instead of the Fake API, together with a website that takes each segment to its own environment, **to** QA/QC specialists and production supervisors of small and medium-sized pharmaceutical laboratories.<br>**This will be confirmed when** the API is published on Render with its database on Railway, its Swagger documentation lists the endpoints of each bounded context and a contact inquiry sent through the API is stored. |
+| **Sprint 3 Goal** | **Our focus is on** the Web Application working with the real data of each laboratory instead of sample data, for organizations, subscriptions, manufacturing, IoT monitoring and quality, and on each segment reaching its own environment from the website.<br>**We believe it delivers** quality and batch records that persist and can be consulted at any time **to** QA/QC specialists and production supervisors, a direct path from the website to their workspace **to** the visitors of each segment, and documented services to build new features **to** the frontend developers of the Web Application.<br>**This will be confirmed when** a QA/QC specialist and a production supervisor register an organization, a batch and a deviation in the Web Application and find them again after signing in on another device, a visitor reaches the sign-in of their environment from the website in one click, and the frontend developers integrate each bounded context using only the published OpenAPI documentation, without the intervention of the backend developers. |
 | **Sprint 3 Velocity** | 34 Story Points |
 | **Sum of Story Points** | 34 Story Points (TS12: 3, TS09: 5, TS07: 5, TS03: 5, TS10: 5, TS11: 5, TS02: 3, US48: 2, US04: 1) |
 
@@ -1065,62 +1017,56 @@ En el Sprint 3 se consideraron el Website y la Web Application y, en los RESTful
 
 #### 5.2.3.3. Sprint Backlog 3
 
-El objetivo del Sprint fue entregar la primera versión desplegada de los RESTful Web Services. El Sprint Backlog 3 junta tres bloques: las mejoras del Website y de la Web Application hechas desde el 18/10 (T184 a T198), las tareas de los Web Services por Technical Story (T137 a T165) y la autenticación con JWT (TS02, T199 a T201). Una tarea está en *Done* solo cuando su rama se unió a `develop`; lo que no se termine pasa al Sprint 4. Al cierre del Sprint hay 42 tareas en *Done*, 2 en *In-Process* y 3 en *To-do*, con 177 horas estimadas en total.
+El objetivo del Sprint fue entregar la primera versión desplegada de los RESTful Web Services. El Sprint Backlog 3 junta tres bloques: las mejoras del Website y de la Web Application hechas desde el 18/10 (T184 a T198), las tareas de los Web Services por Technical Story (T137 a T165) y la autenticación con JWT (TS02, T199 a T201, T231 y T232). Una tarea está en *Done* solo cuando su rama se unió a `develop`; lo que no se termine pasa al Sprint 4. Al cierre del Sprint hay 34 tareas en *Done*, 2 en *In-Process* y 3 en *To-do*, con 189 horas estimadas en total.
 
 ![Sprint Backlog 3 en Jira](assets/img/chapter5/evidencia/jira-sprint3.png)
 
 **Enlace al board en Jira:** https://doofplus.atlassian.net/jira/software/projects/UPC/boards/3
+
+Cada tarea está estimada entre 4 y 8 horas: las tareas de una misma persona para una misma User Story se agrupan en una sola y una tarea mayor se divide en dos, igual que en Jira.
 
 | Sprint # | Sprint 3 | | | | | | |
 |----------|----------|---|---|---|---|---|---|
 | **User Story** | | **Work-Item / Task** | | | | | |
 | **Id** | **Title** | **Id** | **Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status (To-do / In-Process / To-Review / Done)** |
 | TS12 | API de organizaciones y consultas de contacto | T137 | Organizations: dominio y persistencia | Completar los aggregates Organization, UserProfile y ContactInquiry con sus value objects y repositorios Spring Data JPA (rama feature/organizations). | 4 | Cobades Zamora, Yhoshua Hebert | Done |
-| TS12 | API de organizaciones y consultas de contacto | T138 | Organizations: servicios de aplicación | Implementar los command services y query services de registro de la organización, perfiles y consultas de contacto. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
+| TS12 | API de organizaciones y consultas de contacto | T138 | Organizations: servicios de aplicación; Web App: registro de organización y contacto contra el API | Implementar los command services y query services de registro de la organización, perfiles y consultas de contacto. Reemplazar la Fake API en el módulo organizations de la Web Application (US50, US04). | 6 | Cobades Zamora, Yhoshua Hebert | Done |
 | TS12 | API de organizaciones y consultas de contacto | T139 | Organizations: endpoints REST | Exponer /api/v1/organizations, /api/v1/user-profiles y POST /api/v1/contact-inquiries con resources, assemblers y documentación OpenAPI. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
-| TS12 | API de organizaciones y consultas de contacto | T140 | Organizations: fachada ACL | Implementar OrganizationsContextFacade para que Subscriptions consulte la organización sin acceder a su modelo. | 2 | Cobades Zamora, Yhoshua Hebert | To-do |
-| TS12 | API de organizaciones y consultas de contacto | T141 | Web App: registro de organización y contacto contra el API | Reemplazar la Fake API en el módulo organizations de la Web Application (US50, US04). | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| TS09 | API de suscripciones y pagos | T142 | Subscriptions: revisión e integración en develop | Revisar feature/subscriptions, corregir observaciones y fusionarla en develop. | 2 | Rojas Ambicho, Nestor Daniel | Done |
+| TS12 | API de organizaciones y consultas de contacto | T140 | Organizations: fachada ACL | Implementar OrganizationsContextFacade para que Subscriptions consulte la organización sin acceder a su modelo. | 4 | Cobades Zamora, Yhoshua Hebert | To-do |
+| TS09 | API de suscripciones y pagos | T142 | Subscriptions: revisión e integración en develop y renovación | Revisar feature/subscriptions, corregir observaciones y fusionarla en develop. Agregar la renovación de la suscripción (US53) junto a la activación y cancelación existentes. | 4 | Rojas Ambicho, Nestor Daniel | Done |
 | TS09 | API de suscripciones y pagos | T143 | Subscriptions: pago con Niubiz | Agregar el pago de la suscripción: POST /api/v1/subscriptions/{id}/payments con el sandbox de Niubiz; responde 503 si la pasarela no está disponible y no registra el pago. | 5 | Rojas Ambicho, Nestor Daniel | Done |
-| TS09 | API de suscripciones y pagos | T144 | Subscriptions: renovación | Agregar la renovación de la suscripción (US53) junto a la activación y cancelación existentes. | 2 | Rojas Ambicho, Nestor Daniel | Done |
-| TS09 | API de suscripciones y pagos | T145 | Web App: planes, suscripción y pago contra el API | Usar el API en el módulo subscriptions de la Web Application: planes, suscripción, pago con Niubiz, cambio de plan y facturas desde los pagos (US51, US52, US53). | 3 | Rojas Ambicho, Nestor Daniel | Done |
-| TS09 | API de suscripciones y pagos | T146 | Subscriptions: pruebas | Pruebas unitarias del dominio y pruebas de integración de los endpoints de planes, suscripciones y pagos. | 3 | Rojas Ambicho, Nestor Daniel | Done |
+| TS09 | API de suscripciones y pagos | T145 | Web App: planes, suscripción y pago contra el API; Subscriptions: pruebas | Usar el API en el módulo subscriptions de la Web Application: planes, suscripción, pago con Niubiz, cambio de plan y facturas desde los pagos (US51, US52, US53). Pruebas unitarias del dominio y pruebas de integración de los endpoints de planes, suscripciones y pagos. | 6 | Rojas Ambicho, Nestor Daniel | Done |
 | TS07 | API de operaciones de laboratorio | T147 | Manufacturing: productos y fórmulas maestras (dominio) | Implementar los aggregates Product y MasterFormula con sus value objects y repositorios JPA. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
 | TS07 | API de operaciones de laboratorio | T148 | Manufacturing: endpoints de productos y fórmulas | Servicios y endpoints /api/v1/products y /api/v1/master-formulas con documentación OpenAPI (US35, US36). | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
 | TS07 | API de operaciones de laboratorio | T149 | IoT Monitoring: equipos, calibraciones y mantenimientos | Servicios y endpoints /api/v1/equipment con calibraciones y mantenimientos; DELETE responde 409 si el equipo está asociado a un lote en curso (US37, US38, US39). | 5 | Angulo Ramírez, Marcelo Martín | In-Process |
-| TS07 | API de operaciones de laboratorio | T150 | IoT Monitoring: sensores y telemetría | Servicios y endpoints /api/v1/sensors para el inventario de sensores (US23) y POST /api/v1/telemetry para recibir las lecturas de ThingsBoard con X-Api-Key; una lectura fuera de rango abre una alerta. | 3 | Angulo Ramírez, Marcelo Martín | Done |
-| TS07 | API de operaciones de laboratorio | T151 | Web App: productos, fórmulas y equipos contra el API | Reemplazar la Fake API en los módulos manufacturing (productos y fórmulas) e iot-monitoring (equipos y dispositivos). | 3 | Angulo Ramírez, Marcelo Martín | Done |
+| TS07 | API de operaciones de laboratorio | T150 | IoT Monitoring: sensores y telemetría; Web App: productos, fórmulas y equipos contra el API | Servicios y endpoints /api/v1/sensors para el inventario de sensores (US23) y POST /api/v1/telemetry para recibir las lecturas de ThingsBoard con X-Api-Key; una lectura fuera de rango abre una alerta. Reemplazar la Fake API en los módulos manufacturing (productos y fórmulas) e iot-monitoring (equipos y dispositivos). | 6 | Angulo Ramírez, Marcelo Martín | Done |
 | TS03 | API de trazabilidad de lotes | T152 | Manufacturing: órdenes, lotes y materias primas (dominio) | Implementar los aggregates ProductionOrder, ProductionBatch y RawMaterialLot con sus estados y repositorios JPA. | 5 | Zavaleta Gutierrez, Rodolfo Martin | Done |
 | TS03 | API de trazabilidad de lotes | T153 | Manufacturing: endpoints de órdenes y lotes | Endpoints /api/v1/production-orders y /api/v1/production-batches: registro (409 si el número de lote ya existe), cambio de estado con los estados de la Web Application (start, resume, release y progreso), GET /{batchId} con su línea de tiempo, y registro de las incidencias, eventos y consumos de cada lote (US57, US14, US15, US16). | 5 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| TS03 | API de trazabilidad de lotes | T154 | Manufacturing: recepción y asociación de materias primas | Endpoints de recepción de materias primas, que dejan el lote en SAMPLING/PENDING, y su asociación a un lote de producción (US58, US17). | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| TS03 | API de trazabilidad de lotes | T155 | Manufacturing: incidencias y escalamiento a Calidad | Registrar incidencias de un lote y publicar el domain event que Quality usa para abrir una desviación (US56). | 3 | Angulo Ramírez, Marcelo Martín | In-Process |
-| TS03 | API de trazabilidad de lotes | T156 | Manufacturing: fachada ACL | Implementar ManufacturingContextFacade para que Quality e IoT Monitoring consulten lotes y equipos. | 2 | Cobades Zamora, Yhoshua Hebert | To-do |
-| TS03 | API de trazabilidad de lotes | T157 | Web App: trazabilidad de lotes contra el API | Reemplazar la Fake API en el módulo manufacturing (órdenes, lotes, materias primas e incidencias). | 4 | Cobades Zamora, Yhoshua Hebert | Done |
-| TS10 | API de documentación de calidad | T158 | Quality: servicios de documentación | Implementar los command y query services de QualityDocument: registro, nuevas versiones y aprobación (US09, US10, US12, US13). | 4 | Flores Martinez, Ricardo Andres | Done |
-| TS10 | API de documentación de calidad | T159 | Quality: endpoints de documentación | Implementar QualityDocumentController: POST /api/v1/quality-documents responde 201 con la versión 1.0 y GET /{id} inexistente responde 404; documentación OpenAPI. | 3 | Flores Martinez, Ricardo Andres | Done |
-| TS10 | API de documentación de calidad | T160 | Web App: documentación de calidad contra el API | Reemplazar la Fake API en las vistas de protocolos, SOP y versiones del módulo quality. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
+| TS03 | API de trazabilidad de lotes | T154 | Manufacturing: recepción y asociación de materias primas; Web App: trazabilidad de lotes contra el API | Endpoints de recepción de materias primas, que dejan el lote en SAMPLING/PENDING, y su asociación a un lote de producción (US58, US17). Reemplazar la Fake API en el módulo manufacturing (órdenes, lotes, materias primas e incidencias). | 7 | Cobades Zamora, Yhoshua Hebert | Done |
+| TS03 | API de trazabilidad de lotes | T155 | Manufacturing: incidencias y escalamiento a Calidad | Registrar incidencias de un lote y publicar el domain event que Quality usa para abrir una desviación (US56). | 4 | Angulo Ramírez, Marcelo Martín | In-Process |
+| TS03 | API de trazabilidad de lotes | T156 | Manufacturing: fachada ACL | Implementar ManufacturingContextFacade para que Quality e IoT Monitoring consulten lotes y equipos. | 4 | Cobades Zamora, Yhoshua Hebert | To-do |
+| TS10 | API de documentación de calidad | T158 | Quality: servicios de documentación y endpoints de documentación | Implementar los command y query services de QualityDocument: registro, nuevas versiones y aprobación (US09, US10, US12, US13). Implementar QualityDocumentController: POST /api/v1/quality-documents responde 201 con la versión 1.0 y GET /{id} inexistente responde 404; documentación OpenAPI. | 7 | Flores Martinez, Ricardo Andres | Done |
+| TS10 | API de documentación de calidad | T160 | Web App: documentación de calidad contra el API | Reemplazar la Fake API en las vistas de protocolos, SOP y versiones del módulo quality. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
 | TS11 | API de desviaciones y CAPA | T161 | Quality: servicios de desviaciones y CAPA | Implementar los servicios de Deviation, CapaPlan y CapaAction: registro, causa raíz, acciones y cierre (US18, US19, US20, US21). | 5 | Flores Martinez, Ricardo Andres | Done |
-| TS11 | API de desviaciones y CAPA | T162 | Quality: endpoints de desviaciones y CAPA | Implementar DeviationController, CapaPlanController y CapaActionController; PATCH /api/v1/deviations/{id}/close sin causa raíz responde 422. | 4 | Flores Martinez, Ricardo Andres | Done |
-| TS11 | API de desviaciones y CAPA | T163 | Quality: desviación desde incidencia de Producción | Policy que abre una desviación cuando Manufacturing escala una incidencia (US56). | 2 | Flores Martinez, Ricardo Andres | To-do |
-| TS11 | API de desviaciones y CAPA | T164 | Web App: desviaciones y CAPA contra el API | Reemplazar la Fake API en las vistas de desviaciones y CAPA del módulo quality. | 3 | Cobades Zamora, Yhoshua Hebert | Done |
-| — | Tareas técnicas | T165 | Despliegue del RESTful API | Publicar el RESTful API en Render con la base de datos MySQL en Railway y la documentación Swagger accesible; configurar la URL del API en la Web Application. | 4 | Rojas Ambicho, Nestor Daniel | Done |
-| US48 | Acceso por segmento a la Web Application | T184 | Website: sección Call to action | Implementar la sección Call to action con sus estilos y sus textos en en.json y es.json. | 3 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| US48 | Acceso por segmento a la Web Application | T185 | Website: CTA por segmento y enlaces a la Web App | Mostrar un CTA por segmento y enlazar los botones de acceso y registro con el entorno correspondiente de la Web Application. | 3 | Rojas Ambicho, Nestor Daniel | Done |
-| — | Tareas técnicas | T186 | Website: redes sociales en el footer | Agregar los enlaces a las redes sociales de DoofPlus en el footer. | 2 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| — | Tareas técnicas | T187 | Website: release v2.1.0 y publicación con GitHub Actions | Preparar release/v2.1.0 y publicar el Website en GitHub Pages con un workflow de GitHub Actions. | 3 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| — | Tareas técnicas | T188 | Website: hotfix v2.1.1 | Corregir los enlaces del Website publicado y etiquetar v2.1.1. | 2 | Rojas Ambicho, Nestor Daniel | Done |
+| TS11 | API de desviaciones y CAPA | T162 | Quality: endpoints de desviaciones y CAPA | Implementar DeviationsController, CapaPlansController y CapaActionsController; una desviación se cierra con PUT /api/v1/deviations/{id} y el estado CLOSED, y una desviación cerrada no se puede reabrir (409). | 4 | Flores Martinez, Ricardo Andres | Done |
+| TS11 | API de desviaciones y CAPA | T163 | Quality: desviación desde incidencia de Producción | Policy que abre una desviación cuando Manufacturing escala una incidencia (US56). | 4 | Flores Martinez, Ricardo Andres | To-do |
+| TS11 | API de desviaciones y CAPA | T164 | Web App: desviaciones y CAPA contra el API | Reemplazar la Fake API en las vistas de desviaciones y CAPA del módulo quality. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
+| — | Tareas técnicas | T165 | Despliegue del RESTful API; Web App: hotfix v1.0.2 | Publicar el RESTful API en Render con la base de datos MySQL en Railway y la documentación Swagger accesible; configurar la URL del API en la Web Application. Corregir la Web Application publicada y etiquetar v1.0.2. | 6 | Rojas Ambicho, Nestor Daniel | Done |
+| US48 | Acceso por segmento a la Web Application | T184 | Website: sección Call to action | Implementar la sección Call to action con sus estilos y sus textos en en.json y es.json. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| US48 | Acceso por segmento a la Web Application | T185 | Website: CTA por segmento y enlaces a la Web App; Web App: enlaces de la Web App al Website | Mostrar un CTA por segmento y enlazar los botones de acceso y registro con el entorno correspondiente de la Web Application. Enlazar el sign-in y la zona pública de la Web Application con el Website. | 5 | Rojas Ambicho, Nestor Daniel | Done |
+| — | Tareas técnicas | T186 | Website: redes sociales en el footer y release v2.1.0 y publicación con GitHub Actions | Agregar los enlaces a las redes sociales de DoofPlus en el footer. Preparar release/v2.1.0 y publicar el Website en GitHub Pages con un workflow de GitHub Actions. | 5 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| — | Tareas técnicas | T188 | Website: hotfix v2.1.1; Web App: traducción de los permisos por rol | Corregir los enlaces del Website publicado y etiquetar v2.1.1. Traducir los permisos de cada rol en inglés y español. | 4 | Rojas Ambicho, Nestor Daniel | Done |
 | US04 | Formulario de contacto | T189 | Website: estilos de contacto, footer y release v2.2.0 | Ajustar los estilos de la sección de contacto y el footer con la organización de GitHub, y publicar v2.2.0. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
 | — | Tareas técnicas | T190 | Web App: correcciones de las pruebas de QA | Aplicar las observaciones de las pruebas de QA de la Web Application. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| US48 | Acceso por segmento a la Web Application | T191 | Web App: enlaces de la Web App al Website | Enlazar el sign-in y la zona pública de la Web Application con el Website. | 2 | Rojas Ambicho, Nestor Daniel | Done |
-| — | Tareas técnicas | T192 | Web App: traducción de los permisos por rol | Traducir los permisos de cada rol en inglés y español. | 2 | Rojas Ambicho, Nestor Daniel | Done |
 | — | Tareas técnicas | T193 | Web App: búsqueda global por código | Buscar lotes, órdenes, documentos y desviaciones por su código desde la barra superior. | 4 | Rojas Ambicho, Nestor Daniel | Done |
-| — | Tareas técnicas | T194 | Web App: hotfix v1.0.2 | Corregir la Web Application publicada y etiquetar v1.0.2. | 2 | Rojas Ambicho, Nestor Daniel | Done |
 | US04 | Formulario de contacto | T195 | Web App: Contact us en la zona pública | Implementar Contact us en la zona pública del sign-in con validación y envío de la consulta. | 6 | Cobades Zamora, Yhoshua Hebert | Done |
-| — | Tareas técnicas | T196 | Web App: release v1.1.0 y despliegue en Firebase | Preparar release/v1.1.0 y publicar la Web Application en Firebase Hosting. | 2 | Cobades Zamora, Yhoshua Hebert | Done |
+| — | Tareas técnicas | T196 | Web App: release v1.1.0 y despliegue en Firebase | Preparar release/v1.1.0 y publicar la Web Application en Firebase Hosting. | 4 | Cobades Zamora, Yhoshua Hebert | Done |
 | — | Tareas técnicas | T197 | Platform: configuración del proyecto y capa shared | Crear el proyecto Spring Boot con su configuración, OpenAPI y la capa shared. | 6 | Zavaleta Gutierrez, Rodolfo Martin | Done |
 | — | Tareas técnicas | T198 | Platform: shared con Result y ApplicationError | Agregar Result, ApplicationError y los assemblers de errores a la capa shared. | 6 | Rojas Ambicho, Nestor Daniel | Done |
-| TS02 | Autenticación JWT en el RESTful API | T199 | IAM: dominio y persistencia de User y Role | Implementar los aggregates User y Role con sus repositorios JPA y la carga inicial de roles. | 10 | Cobades Zamora, Yhoshua Hebert | Done |
-| TS02 | Autenticación JWT en el RESTful API | T200 | IAM: sign-up y sign-in con JWT | Exponer sign-up y sign-in que devuelven un JWT y filtrar las rutas por rol. | 10 | Cobades Zamora, Yhoshua Hebert | Done |
+| TS02 | Autenticación JWT en el RESTful API | T199 | IAM: dominio y persistencia de User y Role (parte 1) | Implementar los aggregates User y Role, sus value objects y sus comandos. | 5 | Cobades Zamora, Yhoshua Hebert | Done |
+| TS02 | Autenticación JWT en el RESTful API | T231 | IAM: dominio y persistencia de User y Role (parte 2) | Implementar los repositorios JPA de User y Role y la carga inicial de roles. | 5 | Cobades Zamora, Yhoshua Hebert | Done |
+| TS02 | Autenticación JWT en el RESTful API | T200 | IAM: sign-up y sign-in con JWT (parte 1) | Exponer sign-up y sign-in que devuelven un JWT. | 5 | Cobades Zamora, Yhoshua Hebert | Done |
+| TS02 | Autenticación JWT en el RESTful API | T232 | IAM: sign-up y sign-in con JWT (parte 2) | Validar el JWT en cada petición y filtrar las rutas por rol. | 5 | Cobades Zamora, Yhoshua Hebert | Done |
 | TS02 | Autenticación JWT en el RESTful API | T201 | Web App: sign-in contra el API | Iniciar sesión en la Web Application contra el API y enviar el token en cada petición. | 6 | Cobades Zamora, Yhoshua Hebert | Done |
 
 #### 5.2.3.4. Development Evidence for Sprint Review
@@ -1700,6 +1646,16 @@ En este Sprint el Website lleva a cada segmento a su entorno con un call to acti
 - **Web Application:** https://doofplus-webapp.web.app
 - **RESTful Web Services (Swagger UI):** https://doofplus-platform.onrender.com/swagger-ui.html
 
+Video de navegación del producto: upc-pre-202620-1asi0729-7742-IngesCompany-productnavigation-sprint-3 (duración: 12:45), ver en Microsoft Stream: https://shorturl.at/bdRv6. Muestra la navegación de los tres productos en este orden:
+
+- **Website:** 0:00 - 4:59.
+- **Web Application:** 5:00 - 9:58.
+- **RESTful Web Services (Swagger UI):** 9:59 - 12:45.
+
+[![Video de navegación del producto del Sprint 3](assets/img/chapter5/sprint3/product-navigation-video.jpg)](https://shorturl.at/bdRv6)
+
+*Figura: Cuadro del video de navegación del producto del Sprint 3 (minuto 7:10, evaluación de riesgo de una desviación en la Web Application conectada al API).*
+
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
 Los RESTful Web Services se documentan con OpenAPI (springdoc-openapi) y Swagger UI. La versión `v1.3.0`, desplegada en Render, expone 91 rutas y 134 operaciones bajo el prefijo `/api/v1`; la especificación se puede descargar en https://doofplus-platform.onrender.com/v3/api-docs. La URL base publicada es `https://doofplus-platform.onrender.com/api/v1` y la local, `http://localhost:8080/api/v1`. La siguiente tabla documenta cada operación, con su enlace a Swagger UI. El servicio usa el plan gratuito de Render, que lo suspende cuando no recibe peticiones, por lo que la primera petición puede tardar cerca de un minuto.
@@ -1726,12 +1682,11 @@ Los RESTful Web Services se documentan con OpenAPI (springdoc-openapi) y Swagger
 | `/audits` | GET | `/api/v1/audits/{auditId}` | `auditId` (path) | 200: Get a audit by its identifier | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Audits/getAuditById |
 | `/authentication` | POST | `/api/v1/authentication/sign-in` | recurso en el body (JSON) | 200, 401: Sign in | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Authentication/signIn |
 | `/authentication` | POST | `/api/v1/authentication/sign-up` | recurso en el body (JSON) | 201, 400, 409: Sign up | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Authentication/signUp |
-| `/batch-releases` | GET | `/api/v1/batch-releases` | — | 200: Get all batch releases | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Batch%20Releases/getAllBatchReleases |
+| `/batch-releases` | GET | `/api/v1/batch-releases` | `batchId` (query) | 200: Get all batch releases or filter them by production batch | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Batch%20Releases/getAllBatchReleases |
 | `/batch-releases` | POST | `/api/v1/batch-releases` | recurso en el body (JSON) | 200: Request a batch release | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Batch%20Releases/requestBatchRelease |
-| `/batch-releases` | GET | `/api/v1/batch-releases/by-batch/{batchId}` | `batchId` (path) | 200: Get batch releases by batch ID | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Batch%20Releases/getBatchReleasesByBatchId |
 | `/batch-releases` | GET | `/api/v1/batch-releases/{releaseId}` | `releaseId` (path) | 200: Get batch release by ID | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Batch%20Releases/getBatchReleaseById |
-| `/batch-releases` | PUT | `/api/v1/batch-releases/{releaseId}/approve` | `releaseId` (path), recurso en el body (JSON) | 200: Approve a batch release | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Batch%20Releases/approveBatchRelease |
-| `/batch-releases` | PUT | `/api/v1/batch-releases/{releaseId}/reject` | `releaseId` (path), recurso en el body (JSON) | 200: Reject a batch release | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Batch%20Releases/rejectBatchRelease |
+| `/batch-releases` | POST | `/api/v1/batch-releases/{releaseId}/approvals` | `releaseId` (path), recurso en el body (JSON) | 200: Approve a batch release | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Batch%20Releases/approveBatchRelease |
+| `/batch-releases` | POST | `/api/v1/batch-releases/{releaseId}/rejections` | `releaseId` (path), recurso en el body (JSON) | 200: Reject a batch release | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Batch%20Releases/rejectBatchRelease |
 | `/capa-actions` | GET | `/api/v1/capa-actions` | `capaCode` (query) | 200: Get the capa actions | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Capa%20actions/getCapaActions |
 | `/capa-actions` | POST | `/api/v1/capa-actions` | recurso en el body (JSON) | 200: Create a capa action | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Capa%20actions/createCapaAction |
 | `/capa-actions` | GET | `/api/v1/capa-actions/{capaActionId}` | `capaActionId` (path) | 200: Get a capa action by its identifier | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Capa%20actions/getCapaActionById |
@@ -1769,30 +1724,28 @@ Los RESTful Web Services se documentan con OpenAPI (springdoc-openapi) y Swagger
 | `/master-formulas` | GET | `/api/v1/master-formulas` | `productCode` (query) | 200: Get the master formulas, optionally of one product | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Master%20Formulas/getMasterFormulas |
 | `/master-formulas` | POST | `/api/v1/master-formulas` | recurso en el body (JSON) | 200: Write a master formula | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Master%20Formulas/createMasterFormula |
 | `/master-formulas` | GET | `/api/v1/master-formulas/{masterFormulaId}` | `masterFormulaId` (path) | 200: Get a master formula by its id | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Master%20Formulas/getMasterFormulaById |
-| `/master-formulas` | POST | `/api/v1/master-formulas/{masterFormulaId}/approval` | `masterFormulaId` (path), recurso en el body (JSON) | 200: Approve a master formula | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Master%20Formulas/approveMasterFormula |
+| `/master-formulas` | POST | `/api/v1/master-formulas/{masterFormulaId}/approvals` | `masterFormulaId` (path), recurso en el body (JSON) | 200: Approve a master formula | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Master%20Formulas/approveMasterFormula |
 | `/material-lots` | GET | `/api/v1/material-lots` | — | 200: Get all raw material lots | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Material%20Lots/getLots |
 | `/material-lots` | POST | `/api/v1/material-lots` | recurso en el body (JSON) | 200: Receive a raw material lot | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Material%20Lots/receiveLot |
 | `/material-lots` | GET | `/api/v1/material-lots/{rawMaterialLotId}` | `rawMaterialLotId` (path) | 200: Get a raw material lot by its id | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Material%20Lots/getLotById |
-| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/allocation` | `rawMaterialLotId` (path), recurso en el body (JSON) | 200: Allocate an approved lot to a batch | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Material%20Lots/allocateLot |
-| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/approval` | `rawMaterialLotId` (path) | 200: Approve a lot in inspection | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Material%20Lots/approveLot |
-| `/material-lots` | PUT | `/api/v1/material-lots/{rawMaterialLotId}/inspection` | `rawMaterialLotId` (path), recurso en el body (JSON) | 200: Record the QC inspection of a lot | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Material%20Lots/inspectLot |
-| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/rejection` | `rawMaterialLotId` (path) | 200: Reject a lot in inspection | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Material%20Lots/rejectLot |
+| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/allocations` | `rawMaterialLotId` (path), recurso en el body (JSON) | 200: Allocate an approved lot to a batch | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Material%20Lots/allocateLot |
+| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/approvals` | `rawMaterialLotId` (path) | 200: Approve a lot in inspection | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Material%20Lots/approveLot |
+| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/inspections` | `rawMaterialLotId` (path), recurso en el body (JSON) | 200: Record the QC inspection of a lot | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Material%20Lots/inspectLot |
+| `/material-lots` | POST | `/api/v1/material-lots/{rawMaterialLotId}/rejections` | `rawMaterialLotId` (path) | 200: Reject a lot in inspection | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Material%20Lots/rejectLot |
 | `/organizations` | GET | `/api/v1/organizations` | `ruc` (query) | 200: Get every organization, or the one registered with a RUC | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Organizations/getAllOrganizations |
 | `/organizations` | POST | `/api/v1/organizations` | recurso en el body (JSON) | 200: Register a new organization | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Organizations/registerOrganization |
 | `/organizations` | GET | `/api/v1/organizations/{organizationId}` | `organizationId` (path) | 200: Get an organization by id | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Organizations/getOrganizationById |
 | `/plans` | GET | `/api/v1/plans` | — | 200: Get all plans | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Plans/getAllPlans |
-| `/plans` | POST | `/api/v1/plans` | recurso en el body (JSON) | 201, 400, 409: Create a plan | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Plans/createPlan |
 | `/plans` | GET | `/api/v1/plans/{id}` | `id` (path) | 200, 404: Get a plan by ID | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Plans/getPlanById |
-| `/production-batches` | GET | `/api/v1/production-batches` | `batchNumber` (query) | 200: Get all production batches or filter by batch number | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Batches/getBatches |
+| `/production-batches` | GET | `/api/v1/production-batches` | `batchNumber` (query) | 200: Get all production batches or filter them by batch number | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Batches/getBatches |
 | `/production-batches` | POST | `/api/v1/production-batches` | recurso en el body (JSON) | 200: Create a new production batch | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Batches/createBatch |
-| `/production-batches` | GET | `/api/v1/production-batches/by-number/{batchNumber}` | `batchNumber` (path) | 200: Get a production batch by its batch number | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Batches/getBatchByNumber |
 | `/production-batches` | GET | `/api/v1/production-batches/{batchId}` | `batchId` (path) | 200: Get production batch by ID | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Batches/getBatchById |
-| `/production-batches` | POST | `/api/v1/production-batches/{batchId}/close` | `batchId` (path), recurso en el body (JSON) | 200: Close a production batch | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Batches/closeBatch |
+| `/production-batches` | POST | `/api/v1/production-batches/{batchId}/closures` | `batchId` (path), recurso en el body (JSON) | 200: Close a production batch | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Batches/closeBatch |
 | `/production-batches` | POST | `/api/v1/production-batches/{batchId}/incidents` | `batchId` (path), recurso en el body (JSON) | 200: Register an incident for a production batch | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Batches/registerIncident |
 | `/production-batches` | PATCH | `/api/v1/production-batches/{batchId}/progress` | `batchId` (path), recurso en el body (JSON) | 200: Update the progress of a production batch | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Batches/updateProgress |
-| `/production-batches` | POST | `/api/v1/production-batches/{batchId}/release` | `batchId` (path), recurso en el body (JSON) | 200: Release a production batch for distribution | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Batches/releaseBatch |
-| `/production-batches` | POST | `/api/v1/production-batches/{batchId}/resume` | `batchId` (path) | 200: Resume a production batch that is on hold | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Batches/resumeBatch |
-| `/production-batches` | POST | `/api/v1/production-batches/{batchId}/start` | `batchId` (path) | 200: Start a planned production batch | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Batches/startBatch |
+| `/production-batches` | POST | `/api/v1/production-batches/{batchId}/distribution-releases` | `batchId` (path), recurso en el body (JSON) | 200: Release a production batch for distribution | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Batches/releaseBatch |
+| `/production-batches` | POST | `/api/v1/production-batches/{batchId}/resumptions` | `batchId` (path) | 200: Resume a production batch that is on hold | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Batches/resumeBatch |
+| `/production-batches` | POST | `/api/v1/production-batches/{batchId}/executions` | `batchId` (path) | 200: Start a planned production batch | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Batches/startBatch |
 | `/production-orders` | GET | `/api/v1/production-orders` | — | 200: Get all production orders | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Orders/getProductionOrders |
 | `/production-orders` | POST | `/api/v1/production-orders` | recurso en el body (JSON) | 200: Plan a production order | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Orders/createProductionOrder |
 | `/production-orders` | GET | `/api/v1/production-orders/{productionOrderId}` | `productionOrderId` (path) | 200: Get a production order by its id | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Production%20Orders/getProductionOrderById |
@@ -1820,11 +1773,9 @@ Los RESTful Web Services se documentan con OpenAPI (springdoc-openapi) y Swagger
 | `/subscriptions` | GET | `/api/v1/subscriptions` | `organizationId` (query) | 200, 400: Get subscriptions by organization | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Subscriptions/getSubscriptionsByOrganizationId |
 | `/subscriptions` | POST | `/api/v1/subscriptions` | recurso en el body (JSON) | 201, 400, 404, 409: Create a subscription | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Subscriptions/createSubscription |
 | `/subscriptions` | GET | `/api/v1/subscriptions/{id}` | `id` (path) | 200, 404: Get a subscription by ID | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Subscriptions/getSubscriptionById |
-| `/subscriptions` | POST | `/api/v1/subscriptions/{id}/activation` | `id` (path) | 200, 404, 409: Activate a subscription | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Subscriptions/activateSubscription |
-| `/subscriptions` | POST | `/api/v1/subscriptions/{id}/cancellation` | `id` (path) | 200, 404, 409: Cancel a subscription | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Subscriptions/cancelSubscription |
+| `/subscriptions` | POST | `/api/v1/subscriptions/{id}/cancellations` | `id` (path) | 200, 404, 409: Cancel a subscription | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Subscriptions/cancelSubscription |
 | `/subscriptions` | POST | `/api/v1/subscriptions/{id}/payments` | `id` (path), recurso en el body (JSON) | 200, 400, 404, 409, 422, 503: Pay a subscription | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Subscriptions/paySubscription |
 | `/subscriptions` | PUT | `/api/v1/subscriptions/{id}/plan` | `id` (path), recurso en el body (JSON) | 200, 400, 404, 409: Change the plan of a subscription | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Subscriptions/changeSubscriptionPlan |
-| `/subscriptions` | POST | `/api/v1/subscriptions/{id}/renewal` | `id` (path) | 200, 404, 409: Renew a subscription | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Subscriptions/renewSubscription |
 | `/task-comments` | GET | `/api/v1/task-comments` | `recordCode` (query) | 200: Get the task comments | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Task%20comments/getTaskComments |
 | `/task-comments` | POST | `/api/v1/task-comments` | recurso en el body (JSON) | 200: Create a task comment | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Task%20comments/createTaskComment |
 | `/task-comments` | GET | `/api/v1/task-comments/{taskCommentId}` | `taskCommentId` (path) | 200: Get a task comment by its identifier | https://doofplus-platform.onrender.com/swagger-ui/index.html#/Task%20comments/getTaskCommentById |
@@ -1971,16 +1922,209 @@ El Sprint Backlog 4 reúne las tareas de las historias nuevas, las tareas pendie
 
 ### 5.3.1. Diseño de Entrevistas
 
+El diseño de las entrevistas de validación se centró en evaluar la usabilidad, funcionalidad y aceptación de **DoofPlus**, mediante la interacción de representantes de los dos segmentos objetivo con la versión implementada de la plataforma. El propósito fue identificar si las funcionalidades desarrolladas responden a las necesidades de los especialistas de Aseguramiento y Control de Calidad (QA/QC) y de los Jefes o Supervisores de Producción Farmacéutica, así como reconocer posibles dificultades durante la navegación y ejecución de sus actividades.
+
+Para obtener información relevante sobre la experiencia de los usuarios, las entrevistas se estructuraron en cuatro bloques principales: perfil y contexto, expectativas del producto, evaluación del prototipo y cierre. Asimismo, se combinaron preguntas abiertas con actividades de exploración guiada y libre, permitiendo observar el comportamiento de los participantes, conocer sus percepciones y recopilar oportunidades de mejora para la solución.
+
+Las preguntas se organizaron de acuerdo con las responsabilidades y necesidades de cada segmento objetivo, considerando los perfiles de usuario definidos previamente en la sección 2.3.1.
+
+### Preguntas para el Segmento: Especialista de Aseguramiento y Control de Calidad (QA/QC)
+
+**Perfil y contexto**
+
+1. ¿Cuál es su cargo actual, qué edad tiene y cuántos años de experiencia posee en el área de aseguramiento o control de calidad farmacéutica?
+2. ¿En qué distrito reside y cuáles son las principales responsabilidades que desempeña dentro de su organización?
+3. ¿Qué dispositivo usa principalmente en el trabajo (laptop, PC, celular, tablet) y con qué sistema operativo? ¿Qué navegador usa? ¿Qué software usa para su trabajo (por ejemplo LIMS, SAP, Excel, un QMS) y por qué canales se comunica con su equipo (correo, Teams, WhatsApp)?
+4. ¿Qué tan familiarizado se encuentra con el uso de plataformas digitales para la gestión de calidad farmacéutica?
+
+**Expectativas del producto**
+
+5. ¿Qué funcionalidades considera más importantes en una plataforma destinada a centralizar la gestión de calidad farmacéutica?
+6. ¿De qué manera espera que una plataforma como DoofPlus facilite la gestión documental y la trazabilidad de los lotes farmacéuticos?
+7. ¿Qué aspectos considera indispensables para confiar en la integridad, disponibilidad y seguimiento de los registros digitales?
+
+**Evaluación del prototipo**
+
+8. Después de explorar DoofPlus, ¿qué tan fácil le resultó localizar la información relacionada con un lote farmacéutico?
+9. ¿Cómo describiría su experiencia al consultar protocolos, procedimientos operativos estándar (SOP) y registros de calidad?
+10. ¿Considera que las funcionalidades de registro y seguimiento de desviaciones y acciones correctivas y preventivas (CAPA) permiten comprender adecuadamente el proceso de gestión?
+11. ¿Qué dificultades encontró al navegar por las funcionalidades de la plataforma o realizar las actividades presentadas?
+12. ¿De qué manera considera que DoofPlus podría mejorar la recopilación de evidencias y la preparación de auditorías e inspecciones regulatorias?
+
+**Cierre**
+
+13. En una escala del 1 al 10, ¿qué tan probable sería que recomendara DoofPlus a otros profesionales del área de aseguramiento y control de calidad? ¿Por qué?
+14. ¿Qué funcionalidades o mejoras considera necesarias antes de utilizar la plataforma en su organización?
+15. De acuerdo con lo que vio hoy, ¿con los valores de qué compañía o marca le gustaría identificarse? ¿Por qué?
+
+### Preguntas para el Segmento: Jefe o Supervisor de Producción Farmacéutica
+
+**Perfil y contexto**
+
+1. ¿Cuál es su cargo actual, qué edad tiene y cuántos años de experiencia posee supervisando procesos de producción farmacéutica?
+2. ¿En qué distrito reside y cuáles son las principales responsabilidades que desempeña dentro de los procesos de fabricación?
+3. ¿Qué dispositivo usa principalmente en el trabajo (laptop, PC, celular, tablet) y con qué sistema operativo? ¿Qué navegador usa? ¿Qué software usa para su trabajo (por ejemplo LIMS, SAP, Excel, un QMS) y por qué canales se comunica con su equipo (correo, Teams, WhatsApp)?
+4. ¿Qué tan familiarizado se encuentra con el uso de plataformas digitales para el seguimiento y control de procesos productivos?
+
+**Expectativas del producto**
+
+5. ¿Qué información considera indispensable para supervisar el estado de los lotes y tomar decisiones durante la fabricación?
+6. ¿De qué manera espera que una plataforma como DoofPlus facilite la coordinación entre las áreas de Producción y Calidad?
+7. ¿Qué beneficios esperaría obtener al contar con información centralizada sobre órdenes de producción, materias primas e incidencias operativas?
+
+**Evaluación del prototipo**
+
+8. Después de explorar DoofPlus, ¿qué tan fácil le resultó consultar el estado y el historial de los lotes de producción?
+9. ¿Cómo describiría su experiencia al consultar la información relacionada con las órdenes de producción, las fórmulas maestras y las materias primas?
+10. ¿Considera que las funcionalidades de registro y seguimiento de incidencias facilitan la comunicación y coordinación con el área de Calidad?
+11. ¿Qué tan útil considera la visualización de información procedente de dispositivos IoT para supervisar los procesos de fabricación y detectar posibles incidencias?
+12. ¿Qué dificultades encontró al navegar por la plataforma o realizar las actividades relacionadas con la supervisión de producción?
+
+**Cierre**
+
+13. En una escala del 1 al 10, ¿qué tan probable sería que recomendara DoofPlus a otros responsables de producción farmacéutica? ¿Por qué?
+14. ¿Qué funcionalidades o mejoras considera necesarias antes de utilizar la plataforma en su organización?
+15. De acuerdo con lo que vio hoy, ¿con los valores de qué compañía o marca le gustaría identificarse? ¿Por qué?
+
+### Perfil de los entrevistados
+
+Para que la validación represente a las User Personas de la sección 2.3.1, se entrevista de 3 a 5 personas por segmento que cumplan este perfil:
+
+| Segmento | User Persona | Perfil que debe cumplir el entrevistado |
+|---|---|---|
+| Especialista de Aseguramiento y Control de Calidad (QA/QC) | María México | Químico farmacéutico o profesional afín que trabaja (o trabajó) en aseguramiento o control de calidad de un laboratorio farmacéutico, y revisa documentación, desviaciones, CAPA o liberación de lotes. |
+| Jefe o Supervisor de Producción Farmacéutica | Alberto Valle Vega | Jefe, supervisor o coordinador de producción de un laboratorio farmacéutico (o de una planta con procesos regulados), con experiencia supervisando lotes, equipos y personal de planta. |
+
+### Estructura de la sesión
+
+Cada sesión dura entre 20 y 30 minutos, se graba y sigue este orden:
+
+1. **Propósito (2 min):** el entrevistador explica que se está validando DoofPlus, que se evalúa el producto y no a la persona, y pide permiso para grabar y para usar un fragmento como testimonio.
+2. **Perfil y contexto (3 a 5 min):** preguntas 1 a 4.
+3. **Expectativas (3 min):** preguntas 5 a 7.
+4. **Tareas en el Website y en la Web Application (10 a 15 min):** el entrevistador lee cada tarea y el usuario la realiza solo, pensando en voz alta. No se le indica dónde hacer clic; solo se le ayuda si queda bloqueado más de un minuto, y eso se anota como hallazgo.
+5. **Evaluación y cierre (5 min):** preguntas 8 a 15.
+
+### Elementos que se validan
+
+**Website (los dos segmentos):** https://ingescompany.github.io/doofplus-website/
+
+| Tarea | Qué se observa |
+|---|---|
+| W1. Entender qué es DoofPlus y para quién es, desde la página de inicio | Si la propuesta de valor se entiende en menos de un minuto |
+| W2. Encontrar la sección de su segmento y entrar a la Web Application desde su botón | Si el llamado a la acción por segmento es claro |
+| W3. Revisar los planes y las preguntas frecuentes | Si la información de planes responde sus dudas |
+
+**Web Application:** https://doofplus-webapp.web.app. Los user flows son los de la sección 4.4.4.
+
+| Segmento | User flow (4.4.4) | Tarea que se le da al usuario |
+|---|---|---|
+| QA/QC | QA-1 · Ingresar a DoofPlus y acceder al entorno QA/QC | «Ingrese a DoofPlus con la cuenta de prueba y entre al entorno de Calidad.» |
+| QA/QC | QA-2 · Gestionar la documentación de calidad | «Busque el procedimiento (SOP) de un producto y revise su versión vigente.» |
+| QA/QC | QA-3 · Registrar una desviación y gestionar su CAPA | «Registre una desviación de un lote y revise las acciones CAPA de otra.» |
+| QA/QC | QA-6 · Revisar la trazabilidad de un lote y liberarlo | «Revise la trazabilidad completa de un lote y decida si lo libera.» |
+| Producción | PR-1 · Ingresar a DoofPlus y acceder al entorno de Producción | «Ingrese a DoofPlus con la cuenta de prueba y entre al entorno de Producción.» |
+| Producción | PR-2 · Gestionar la ejecución de un lote y consultar su historial | «Revise el estado y el historial de un lote en fabricación.» |
+| Producción | PR-3 · Monitorear equipos y condiciones ambientales | «Revise los equipos y las lecturas de los sensores de un lote, y si algún equipo tiene la calibración vencida.» |
+| Producción | PR-4 · Reportar una incidencia de producción | «Reporte una incidencia en un lote en curso.» |
+| Visitante | VI-1 · Enviar una consulta al equipo de DoofPlus | «Envíe una consulta desde el formulario Contact us.» (al final, con cualquier segmento) |
+
+Durante las tareas se anota, para cada una: si la completó, cuánto tardó, dónde dudó y qué comentó. Esos datos alimentan el registro (5.3.2) y la evaluación según heurísticas (5.3.3).
+
 ### 5.3.2. Registro de Entrevistas
+
+En el marco de la TB2 se realizaron seis sesiones de validación de las funcionalidades implementadas hasta el Sprint 4, con representantes de los dos segmentos objetivo, con la Web Application publicada en pantalla compartida.
+
+**Segmento: Especialista de Aseguramiento y Control de Calidad (QA/QC)**
+
+| Número | 1 |
+|---------|--------|
+| **Campo** | **Información** |
+| Nombre | Julia    |
+| Apellido | Collasos Zotelo |
+| Edad | 64  |
+| Distrito | San Miguel  |
+| Evidencia | ![Entrevista 1 - Segmento 1](assets/img/chapter5/validation/entrevista-julia-zotelo.jpg) |
+| Link | https://shorturl.at/vkckb|
+| Inicio | 00:00 min |
+| Duración | 04:59 min |
+| Resumen | Julia Collasos es química farmacéutica en el área de Aseguramiento de la Calidad. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 26/11/2026 por videollamada, con la Web Application en pantalla compartida. Julia completó las tareas asignadas: en el flujo QA-2 navegó por el repositorio de documentos de calidad, revisó versiones y el flujo de aprobación con firma electrónica; en el flujo QA-3 revisó una desviación, realizó su evaluación de riesgo y revisó el seguimiento de las acciones CAPA asociadas. Julia consideró que la plataforma puede ser una buena opción para su área, pero señaló que debe mejorar en la presentación de información al momento de reportar o generar documentos —indicando con mayor claridad los límites y campos requeridos— y que los proveedores deberían quedar mejor diferenciados visualmente una vez registrados. |
+
+| Número | 2|
+|---------|--------|
+| **Campo** | **Información** |
+| Nombre | Mariana    |
+| Apellido | Morocho Pinedo |
+| Edad | 27  |
+| Distrito | Chorrillos  |
+| Evidencia | ![Entrevista 2 - Segmento 1](assets/img/chapter5/validation/entrevista-mariana-pinedo.jpg) |
+| Link | https://shorturl.at/vkckb|
+| Inicio | 05:00 min |
+| Duración | 04:59 min |
+| Resumen | Mariana Morocho, profesional del área de Calidad, participó en una entrevista realizada por Cobades Zamora, Yhoshua Hebert el 28/11/2026 por videollamada, con la aplicación DoofPlus compartida en pantalla. Mariana completó las tareas asignadas: en el flujo QA-1 ingresó a DoofPlus y accedió al entorno de QA/QC; en el flujo QA-2 buscó procedimientos y revisó versiones vigentes de documentación de calidad; en el flujo QA-3 revisó una desviación y el seguimiento de las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad de un lote y realizó su liberación. Mariana consideró que la plataforma puede ser una buena opción para la gestión de calidad, pero señaló que algunos procesos podrían ser más intuitivos para usuarios nuevos. Indicó que la diferenciación entre ciertos elementos del resumen de calidad debería ser más clara y recomendó contar con tutoriales o guías paso a paso para facilitar la comprensión de funcionalidades complejas. |
+
+| Número | 3 |
+|---------|--------|
+| **Campo** | **Información** |
+| Nombre | Domingo Guillermo |
+| Apellido | Aguirre Rodríguez |
+| Edad | 29 |
+| Distrito | Chorrillos|
+| Evidencia | ![Entrevista 3 - Segmento 1](assets/img/chapter5/validation/entrevista-guillermo-rodiguez.jpg) |
+| Link | https://shorturl.at/vkckb|
+| Inicio | 10:00 min |
+| Duración | 04:58 min |
+| Resumen | Domingo Guillermo Aguirre Rodríguez, químico farmacéutico y analista de control de calidad en un laboratorio farmacéutico, participó en una entrevista realizada por Zavaleta Gutierrez, Rodolfo Martin el 28/11/2026 por videollamada, con la Web Application de DoofPlus compartida en pantalla. Domingo completó las tareas asignadas: en el flujo QA-1 ingresó a DoofPlus y accedió al entorno de QA/QC; en el flujo QA-2 gestionó la documentación de calidad revisando procedimientos y versiones vigentes; en el flujo QA-3 revisó una desviación y las acciones CAPA asociadas; y en el flujo QA-6 revisó la trazabilidad completa de un lote y el proceso de liberación mediante firma electrónica. Domingo consideró que la plataforma puede ser una buena opción para laboratorios farmacéuticos, destacando la centralización de la información de calidad, la mejora de la trazabilidad y la reducción de procesos manuales. Asimismo, sugirió incorporar notificaciones automáticas por correo para firmas urgentes y una funcionalidad para exportar el historial completo de un lote en un único archivo PDF. |
+
+**Segmento: Jefe o Supervisor de Producción Farmacéutica**
+
+| Número | 1 |
+|---------|--------|
+| **Campo** | **Información** |
+| Nombre | Alberto  |
+| Apellido | Valle Vega |
+| Edad | 68 |
+| Distrito | Cercado de Arequipa  |
+| Evidencia | ![Entrevista 1 - Segmento 2](assets/img/chapter5/validation/entrevista-alberto-vega.jpg) |
+| Link | https://shorturl.at/vkckb|
+| Inicio | 14:58 min |
+| Duración | 04:59 min |
+| Resumen | Alberto Valle es químico farmacéutico con cerca de cuarenta años de experiencia en producción farmacéutica. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 25/11/2026 por videollamada. Alberto visitó primero el Website de DoofPlus, donde exploró la propuesta de valor del producto, e inició sesión en el entorno de Producción de la Web Application (PR-1). A continuación ejecutó el flujo PR-2: consultó las órdenes de producción activas, revisó el catálogo de productos con sus fórmulas maestras y el historial de los lotes. Alberto destacó como punto positivo el chat integrado entre equipos, que facilita la comunicación sin salir de la plataforma; sin embargo, indicó que la sección de lotes carece de información clave para el seguimiento real del proceso productivo y que ese apartado debería ampliarse. |
+
+| Número | 2|
+|---------|--------|
+| **Campo** | **Información** |
+| Nombre | Mariela  |
+| Apellido | Alanya Mercado |
+| Edad | 35  |
+| Distrito | Cercado de Lima  |
+| Evidencia | ![Entrevista 2 - Segmento 2](assets/img/chapter5/validation/entrevista-mariela-mercado.jpg) |
+| Link | https://shorturl.at/vkckb|
+| Inicio | 19:58 min |
+| Duración | 04:59 min |
+| Resumen | Mariela Alanya es química farmacéutica y responsable del laboratorio de Control de Calidad del Centro Nacional de Productos Biológicos del Instituto Nacional de Salud. La entrevista la realizó Angulo Ramírez, Marcelo Martín el 26/11/2026 por videollamada, con la Web Application en pantalla compartida. Mariela ejecutó los flujos PR-2 y PR-3: en PR-2 consultó el inventario de materias primas y verificó su asignación a lotes de producción; en PR-3 revisó el resumen de monitoreo IoT e inspeccionó el estado de los equipos y sensores. Mariela valoró positivamente el chat integrado en la misma página y el formato general de presentación de datos; no obstante, señaló que la información necesita estar mejor agrupada cuando se ejecutan comandos dentro de la plataforma, para facilitar la lectura e interpretación de los resultados. |
+
+| Número | 3|
+|---------|--------|
+| **Campo** | **Información** |
+| Nombre | Jorge |
+| Apellido | Cruz |
+| Edad | 23 |
+| Distrito | Chorrillos |
+| Evidencia | ![Entrevista 3 - Segmento 2](assets/img/chapter5/validation/entrevista-jorge-cruz.jpg) |
+| Link | https://shorturl.at/vkckb|
+| Inicio | 24:58 min |
+| Duración | 04:59 min |
+| Resumen | Jorge Cruz es supervisor de producción. La entrevista la realizó Zavaleta Gutierrez, Rodolfo Martin el 15/11/2026 por videollamada, con la Web Application en pantalla compartida; las cámaras de los participantes solo son visibles al inicio del video. Jorge ejecutó los flujos PR-2 y PR-4: en PR-2 consultó las órdenes de producción, revisó el estado de los lotes activos y la recepción de materias primas; en PR-4 revisó las incidencias registradas en los equipos de producción. Jorge consideró que DoofPlus es muy útil para su trabajo diario y manifestó intención de adoptarlo; sin embargo, señaló que la interfaz le resultó saturada, ya que cada pantalla concentra demasiada información simultánea, lo que dificulta identificar rápidamente los datos relevantes. |
 
 ### 5.3.3. Evaluaciones según heurísticas
 
-Para el AV2 el equipo hizo una primera evaluación heurística interna sobre los productos publicados, con el formato del curso (Anexo D). Las sesiones de validación con usuarios de los segmentos objetivo (5.3.1 y 5.3.2) se hacen en la TB2, y esta evaluación se repetirá sobre ellas.
+Para el AV2 el equipo hizo una primera evaluación heurística interna sobre los productos publicados, con el formato del curso (Anexo D). En la TB2 la evaluación se actualizó con los hallazgos de las seis sesiones de validación con usuarios de los segmentos objetivo (5.3.1 y 5.3.2). Cada problema indica la sesión de estudio de la que proviene, con el minuto del video de validación en que empieza esa sesión.
 
 **UX Heuristics & Principles Evaluation**
 **Usability – Inclusive Design – Information Architecture**
 
-| | |
+| |     |
 |---|---|
 | **CARRERA** | Ingeniería de Software |
 | **CURSO** | Desarrollo de Aplicaciones Open Source |
@@ -1999,13 +2143,15 @@ El alcance de esta evaluación incluye la revisión de la usabilidad de las sigu
 2. Pasar del Website a la Web Application.
 3. Elegir el entorno de trabajo (QA/QC, Producción o Administración).
 4. Iniciar sesión y corregir los datos del formulario.
+5. Consultar los documentos de calidad, las desviaciones y los planes CAPA (QA/QC).
+6. Consultar las órdenes de producción, los productos, las fórmulas maestras y los lotes (Producción).
+7. Revisar las materias primas, el resumen IoT y los equipos y sensores (QA/QC y Producción).
+8. Recibir materias primas y monitorear los equipos de la planta (Producción).
+9. Liberar un lote con firma electrónica.
 
-No están incluidas en esta versión de la evaluación las siguientes tareas, porque requieren una sesión con usuarios reales de cada rol:
+No están incluidas en esta versión de la evaluación las siguientes tareas, porque ninguna sesión de validación llegó a ejecutarlas:
 
-1. Liberar un lote con firma electrónica.
-2. Registrar una desviación y su plan CAPA.
-3. Registrar una orden y un lote de producción.
-4. Invitar a un usuario y gestionar la suscripción.
+1. Invitar a un usuario y gestionar la suscripción.
 
 **ESCALA DE SEVERIDAD:**
 
@@ -2022,7 +2168,18 @@ No están incluidas en esta versión de la evaluación las siguientes tareas, po
 |---|---|:---:|---|
 | 1 | La primera petición al API, después de un rato sin uso, puede tardar hasta un minuto | 3 | Usability: Visibilidad del estado del sistema |
 | 2 | El Website y la Web Application se abren en inglés aunque el navegador esté en español | 2 | Inclusive Design: Considera la situación |
-| 3 | Mientras carga la fuente de íconos, se ven nombres como «science» o «check_circle» en lugar de los íconos | 1 | Usability: Consistencia y estándares |
+| 3 | La documentación en Swagger UI indica el servidor `http://localhost:8080` y la versión 1.3.0 | 2 | Usability: Consistencia y estándares |
+| 4 | Las pantallas del entorno de Producción se perciben saturadas de información | 2 | Usability: Estética y diseño minimalista |
+| 5 | El detalle del lote no muestra la información clave de su avance en producción | 2 | Information Architecture: Is it findable? |
+| 6 | Los datos que resultan de cada acción no están bien agrupados | 2 | Information Architecture: Is it usable? |
+| 7 | Al reportar o generar documentos no se especifican sus límites | 2 | Usability: Prevención de errores |
+| 8 | Los proveedores no quedan bien marcados después de registrarse | 2 | Usability: Visibilidad del estado del sistema |
+| 9 | La cola de prioridades y las decisiones no se diferencian claramente | 2 | Usability: Reconocimiento antes que recuerdo |
+| 10 | El proceso para registrar acciones preventivas no es intuitivo | 2 | Usability: Correspondencia entre el sistema y el mundo real |
+| 11 | El proceso de liberación de lotes requiere mayor orientación para usuarios nuevos | 2 | Usability: Ayuda y documentación |
+| 12 | No existe una guía rápida para comprender los flujos de calidad más complejos | 2 | Usability: Ayuda y documentación |
+| 13 | No existe un mecanismo de notificación para aprobaciones o firmas urgentes | 2 | Usability: Visibilidad del estado del sistema |
+| 14 | No es posible exportar fácilmente el historial completo de un lote | 2 | Usability: Flexibilidad y eficiencia de uso |
 
 **DESCRIPCIÓN DE PROBLEMAS:**
 
@@ -2031,7 +2188,9 @@ No están incluidas en esta versión de la evaluación las siguientes tareas, po
 Severidad: 3
 Heurística violada: Usability - Visibilidad del estado del sistema
 
-Problema: los RESTful Web Services están en el plan gratuito de Render, que suspende el servicio cuando no recibe peticiones. La primera acción contra el API después de ese tiempo (por ejemplo, iniciar sesión) puede tardar cerca de un minuto, y el usuario no sabe si el sistema está procesando o si falló.
+Sesión de estudio: evaluación heurística interna del equipo (AV2), sobre los productos publicados; no proviene de una entrevista.
+
+Problema: los RESTful Web Services están en el plan gratuito de Render, que suspende el servicio cuando no recibe peticiones. La primera acción contra el API después de ese tiempo (por ejemplo, iniciar sesión) puede tardar cerca de un minuto. El botón muestra que está cargando, pero no dice por qué tarda, y el usuario no sabe si el sistema sigue procesando o si falló.
 
 Recomendación: mostrar un mensaje de espera («Conectando con DoofPlus…») cuando una petición tarda más de unos segundos y, para producción, usar un plan que no suspenda el servicio.
 
@@ -2040,20 +2199,147 @@ Recomendación: mostrar un mensaje de espera («Conectando con DoofPlus…») cu
 Severidad: 2
 Heurística violada: Inclusive Design - Considera la situación
 
+Sesión de estudio: evaluación heurística interna del equipo (AV2), con el navegador configurado en español; no proviene de una entrevista.
+
 Problema: con el navegador en español (`es-US`, `es-419`) y sin una preferencia guardada, el Website y la Web Application se muestran en inglés. Los segmentos objetivo trabajan en laboratorios de Lima, por lo que la mayoría tendrá que buscar el selector EN/ES antes de empezar.
 
 Recomendación: elegir el idioma inicial según el idioma del navegador y guardar la elección del usuario.
 
-**PROBLEMA #3: Mientras carga la fuente de íconos, se ven nombres como «science» o «check_circle» en lugar de los íconos**
+**PROBLEMA #3: La documentación en Swagger UI indica el servidor `http://localhost:8080` y la versión 1.3.0**
 
-Severidad: 1
+Severidad: 2
 Heurística violada: Usability - Consistencia y estándares
 
-Problema: en la primera visita a la pantalla de inicio de sesión de la Web Application, los íconos de Material se muestran por un momento como texto («science», «check_circle», «mail») hasta que termina de cargar su fuente.
+Sesión de estudio: evaluación heurística interna del equipo (AV2), sobre la documentación publicada del API; no proviene de una entrevista.
 
-Recomendación: ocultar los íconos hasta que la fuente esté lista (`font-display: block`) o incluir la fuente de íconos con la aplicación.
+Problema: la especificación OpenAPI publicada (https://doofplus-platform.onrender.com/swagger-ui/index.html) declara como servidor `http://localhost:8080` y la versión `1.3.0`, aunque el API se publica en Render con HTTPS y el proyecto ya va en una versión posterior. Desde la documentación publicada, «Try it out» envía las peticiones a `localhost` y fallan, y quien integra el API no puede saber por la documentación qué versión está usando.
 
-**Aspectos que cumplen las heurísticas:** el formulario de inicio de sesión marca cada campo obligatorio vacío con un mensaje claro («Enter a valid work email.», «Enter your password.»), permite mostrar la contraseña y explica antes de empezar que se pedirá un código de dos pasos; las imágenes del Website tienen texto alternativo y las dos aplicaciones tienen enlaces a los términos y la privacidad en el pie de página.
+Recomendación: no fijar el servidor en la configuración, tomar el esquema y el host de la petición detrás del proxy de Render y leer la versión del documento OpenAPI desde la versión del proyecto.
+
+Estado en la TB2: corregido en `develop` de los RESTful Web Services. El documento OpenAPI toma la versión del proyecto (`pom.xml`) y respeta las cabeceras `X-Forwarded-*` del proxy de Render, así que el servidor es la dirección HTTPS publicada; se publica con el release del Sprint 4.
+
+**PROBLEMA #4: Las pantallas del entorno de Producción se perciben saturadas de información**
+
+Severidad: 2
+Heurística violada: Usability - Estética y diseño minimalista
+
+Sesión de estudio: entrevista 3 del segmento Producción (Jorge Cruz, desde el minuto 24:58 del video de validación) y entrevista 1 del segmento QA/QC (Julia Collasos, desde el minuto 00:00).
+
+Problema: en la entrevista de validación (5.3.2), el supervisor de producción consideró útil la Web Application, pero sintió la interfaz saturada, con mucha información a la vez en cada pantalla. En la TB2, la especialista de Aseguramiento de la Calidad también pidió mejorar la forma en que se muestra la información.
+
+Recomendación: dejar en cada pantalla solo lo que el rol necesita para su tarea principal y agrupar el resto en secciones plegables o pestañas.
+
+**PROBLEMA #5: El detalle del lote no muestra la información clave de su avance en producción**
+
+Severidad: 2
+Heurística violada: Information Architecture - Is it findable?
+
+Sesión de estudio: entrevista 1 del segmento Producción (Alberto Valle, desde el minuto 14:58 del video de validación).
+
+Problema: en su sesión (5.3.2), el químico farmacéutico de producción recorrió las órdenes, los productos y las fórmulas, y al ver los lotes señaló que falta información clave del desarrollo de cada lote.
+
+Recomendación: mostrar en el detalle del lote, en un solo lugar, la orden y la fórmula de origen, la operación en curso, el avance, los materiales consumidos y las incidencias, con la línea de tiempo de sus eventos.
+
+**PROBLEMA #6: Los datos que resultan de cada acción no están bien agrupados**
+
+Severidad: 2
+Heurística violada: Information Architecture - Is it usable?
+
+Sesión de estudio: entrevista 2 del segmento Producción (Mariela Alanya, desde el minuto 19:58 del video de validación).
+
+Problema: la responsable del laboratorio de Control de Calidad revisó las materias primas, el resumen IoT y los equipos y sensores (5.3.2). Valoró el formato de la información, pero indicó que, al ejecutar las acciones de la plataforma, los datos que resultan deberían estar mejor agrupados.
+
+Recomendación: mostrar los resultados de cada acción dentro del registro al que pertenecen (por ejemplo, las lecturas y alertas dentro del equipo y su sensor, o la inspección dentro del lote de materia prima) y agrupar las listas por ese registro.
+
+**PROBLEMA #7: Al reportar o generar documentos no se especifican sus límites**
+
+Severidad: 2
+Heurística violada: Usability - Prevención de errores
+
+Sesión de estudio: entrevista 1 del segmento QA/QC (Julia Collasos, desde el minuto 00:00 del video de validación).
+
+Problema: la especialista de Aseguramiento de la Calidad recorrió los documentos, las desviaciones y los planes CAPA (5.3.2) y señaló que, al reportar o generar documentos, la aplicación no especifica sus límites.
+
+Recomendación: indicar en cada formulario de Quality, antes de enviarlo, qué campos son obligatorios, sus rangos o formatos permitidos y su largo máximo, y validar cada campo al completarlo.
+
+**PROBLEMA #8: Los proveedores no quedan bien marcados después de registrarse**
+
+Severidad: 2
+Heurística violada: Usability - Visibilidad del estado del sistema
+
+Sesión de estudio: entrevista 1 del segmento QA/QC (Julia Collasos, desde el minuto 00:00 del video de validación).
+
+Problema: en la misma sesión, la especialista de Aseguramiento de la Calidad indicó que los proveedores deberían quedar mejor marcados después de registrarse.
+
+Recomendación: confirmar el registro con un mensaje y resaltar el proveedor nuevo en la lista (o abrir su detalle) justo después de guardarlo.
+
+**PROBLEMA #9: La cola de prioridades y las decisiones no se diferencian claramente**
+
+Severidad: 2
+Heurística violada: Usability - Reconocimiento antes que recuerdo
+
+Sesión de estudio: entrevista 2 del segmento QA/QC (Mariana Morocho, desde el minuto 05:00 del video de validación).
+
+Problema: durante la validación del entorno QA/QC, la especialista identificó dificultades para distinguir visualmente la cola de prioridades de las decisiones pendientes dentro del resumen de calidad. Ambos elementos presentan una apariencia similar, lo que obliga al usuario a revisar el contenido detalladamente para entender su propósito.
+
+Recomendación: diferenciar ambos elementos mediante etiquetas, iconografía, colores o encabezados específicos que permitan reconocer rápidamente si se trata de una prioridad operativa o de una decisión pendiente.
+
+**PROBLEMA #10: El proceso para registrar acciones preventivas no es intuitivo**
+
+Severidad: 2
+Heurística violada: Usability - Correspondencia entre el sistema y el mundo real
+
+Sesión de estudio: entrevista 2 del segmento QA/QC (Mariana Morocho, desde el minuto 05:00 del video de validación), en el flujo QA-3.
+
+Problema: al intentar registrar una acción preventiva dentro del flujo CAPA, la entrevistada esperaba encontrar un formulario estructurado. Sin embargo, el sistema presenta inicialmente un campo de entrada directa, generando incertidumbre sobre el procedimiento correcto para registrar la acción.
+
+Recomendación: mostrar un formulario guiado para la creación de acciones preventivas o incorporar indicaciones visuales que expliquen claramente los pasos necesarios para completar el registro.
+
+**PROBLEMA #11: El proceso de liberación de lotes requiere mayor orientación para usuarios nuevos**
+
+Severidad: 2
+Heurística violada: Usability - Ayuda y documentación
+
+Sesión de estudio: entrevistas 2 y 3 del segmento QA/QC (Mariana Morocho, desde el minuto 05:00, y Domingo Guillermo Aguirre, desde el minuto 10:00 del video de validación), en el flujo QA-6.
+
+Problema: durante la ejecución de la tarea de liberación de lotes (QA-6), los usuarios comprendieron el flujo, pero indicaron que el proceso incorpora múltiples validaciones, revisiones y pasos previos que pueden resultar complejos para personas que utilizan el sistema por primera vez.
+
+Recomendación: incorporar ayudas contextuales, mensajes explicativos y guías paso a paso durante el proceso de revisión y liberación de lotes para facilitar su ejecución y reducir la curva de aprendizaje.
+
+**PROBLEMA #12: No existe una guía rápida para comprender los flujos de calidad más complejos**
+
+Severidad: 2
+Heurística violada: Usability - Ayuda y documentación
+
+Sesión de estudio: entrevistas 1, 2 y 3 del segmento QA/QC (Julia Collasos, Mariana Morocho y Domingo Guillermo Aguirre, desde los minutos 00:00, 05:00 y 10:00 del video de validación).
+
+Problema: los entrevistados del segmento QA/QC valoraron las funcionalidades del sistema, pero señalaron que algunos procesos, especialmente los relacionados con desviaciones, CAPA y liberación de lotes, requieren un nivel de conocimiento previo que podría dificultar la adopción inicial de la plataforma.
+
+Recomendación: incorporar tutoriales interactivos, recorridos guiados o documentación contextual dentro de la aplicación que expliquen los principales flujos operativos y regulatorios del sistema.
+
+**PROBLEMA #13: No existe un mecanismo de notificación para aprobaciones o firmas urgentes**
+
+Severidad: 2
+Heurística violada: Usability - Visibilidad del estado del sistema
+
+Sesión de estudio: entrevista 3 del segmento QA/QC (Domingo Guillermo Aguirre, desde el minuto 10:00 del video de validación).
+
+Problema: durante la validación se identificó la necesidad de alertar oportunamente a los responsables cuando existen aprobaciones, firmas electrónicas o revisiones pendientes. Actualmente el sistema no comunica de forma proactiva estas actividades críticas.
+
+Recomendación: implementar notificaciones automáticas por correo electrónico y dentro de la aplicación para recordar tareas pendientes relacionadas con aprobaciones, firmas y procesos de calidad.
+
+**PROBLEMA #14: No es posible exportar fácilmente el historial completo de un lote**
+
+Severidad: 2
+Heurística violada: Usability - Flexibilidad y eficiencia de uso
+
+Sesión de estudio: entrevista 3 del segmento QA/QC (Domingo Guillermo Aguirre, desde el minuto 10:00 del video de validación), en el flujo QA-6.
+
+Problema: durante la revisión de la trazabilidad y liberación de lotes, el entrevistado indicó que sería útil disponer de un único documento consolidado con toda la información histórica del lote para auditorías, revisiones regulatorias y consultas posteriores.
+
+Recomendación: incorporar una función de exportación que permita generar un PDF único con la trazabilidad completa del lote, incluyendo registros de producción, desviaciones, CAPA, aprobaciones y firmas electrónicas correspondientes.
+
+**Aspectos que cumplen las heurísticas:** los usuarios de los dos segmentos valoraron el chat entre equipos en la misma página y el formato con que se presenta la información; cada entorno de la pantalla de inicio de sesión explica qué módulos tiene antes de elegirlo; el formulario marca cada campo obligatorio vacío con un mensaje claro («Enter a valid work email.», «Enter your password.»), permite mostrar la contraseña, explica antes de empezar que se pedirá un código de dos pasos y desactiva «Verify» hasta que el código tiene 6 dígitos; las dos aplicaciones tienen enlaces a los términos y la privacidad en el pie de página.
 
 ## 5.4. Video About-the-Product
 

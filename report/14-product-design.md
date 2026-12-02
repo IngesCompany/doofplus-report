@@ -1152,11 +1152,13 @@ Sistemas externos:
 
 - **ThingsBoard:** plataforma IoT que recibe las lecturas de los sensores de planta y las reenvía a DoofPlus.
 - **Niubiz:** pasarela de pagos que autoriza los cobros de las suscripciones.
-- **SendGrid:** servicio de correo para invitaciones, alertas y notificaciones.
+- **SendGrid:** servicio de correo para las invitaciones, los avisos de Contact us al equipo de DoofPlus y, en la evolución del producto, las alertas y notificaciones.
 - **RFID Reader:** lector del almacén con el que el Jefe de Producción escanea la etiqueta RFID de cada lote de insumo recibido; envía ese código a DoofPlus.
-- **Authenticator App (TOTP):** aplicación móvil del usuario que genera los códigos del segundo factor. No se integra por API con DoofPlus, por eso su relación se dibuja con línea punteada.
+- **Authenticator App (TOTP):** aplicación móvil del usuario que genera los códigos del segundo factor. No se integra por API con DoofPlus, por eso su relación se dibuja con línea punteada. En la versión entregada, el segundo factor es un código de verificación personal; la Authenticator App forma parte de la evolución del producto.
 
 En el diagrama se observa que las cuatro personas usan DoofPlus mediante HTTPS, que ThingsBoard envía la telemetría al sistema mediante un webhook y que DoofPlus se integra con Niubiz y SendGrid a través de sus API REST. DIGEMID, identificada en el EventStorming, no forma parte del diagrama porque inspecciona al laboratorio sin intercambiar datos con DoofPlus: el modelo C4 solo incluye a las personas y los sistemas conectados directamente con el sistema.
+
+> **Alcance implementado (TB2).** Los RESTful Web Services se integran con Niubiz, que opera en modo de pruebas porque las credenciales de comercio solo se entregan a comercios afiliados; con SendGrid, que envía las invitaciones a los nuevos integrantes y avisa al equipo de DoofPlus de cada consulta de Contact us; y con ThingsBoard, que envía la telemetría con su API key. Las alertas de IoT Monitoring se registran y se consultan en la Web Application, y el segundo factor de autenticación es un código de verificación personal que el usuario define al crear su cuenta. El envío de alertas en tiempo real por WebSocket y por correo, y el segundo factor con una Authenticator App (TOTP), están contemplados en esta arquitectura y forman parte de la evolución del producto (ver Conclusiones).
 
 ![Context Level Diagram](assets/img/chapter4/software-architecture/c4/c4-01-context.png)
 
@@ -1180,7 +1182,7 @@ En el diagrama se observa que:
 
 - El visitante ingresa al **Website**, cuyo call to action lo lleva a la URL de la Web Application.
 - Los tres usuarios de la plataforma visitan la URL de DoofPlus; la **Web Application** entrega la **Single-Page Application** a su navegador, y desde ese momento trabajan con la SPA.
-- La **Single-Page Application** se comunica solo con el **RESTful API**: realiza peticiones JSON/HTTPS con un token JWT y recibe las alertas en tiempo real por WebSocket.
+- La **Single-Page Application** se comunica solo con el **RESTful API**: realiza peticiones JSON/HTTPS con un token JWT. La recepción de las alertas en tiempo real por WebSocket forma parte de la evolución del producto.
 - El **RESTful API** lee y escribe en la **Database** mediante Spring Data JPA, recibe la telemetría de **ThingsBoard** sin pasar por la SPA y se integra con **Niubiz** y **SendGrid**.
 - El **RFID Reader** se conecta al equipo del almacén y escribe el código de la etiqueta en la Single-Page Application como entrada de teclado (USB HID), por lo que no requiere integración con el RESTful API.
 
@@ -1213,16 +1215,16 @@ En el diagrama se observa que los usuarios trabajan en el shell de `Shared`, que
 El RESTful API es un monolito modular: cada bounded context es un paquete de Spring Boot independiente, y los paquetes solo se comunican mediante fachadas ACL (`<Context>ContextFacade`) y eventos de dominio.
 
 - **Shared:** clase base de los aggregates auditables, estrategia de nombres en snake_case, el tipo `Result` y la configuración común.
-- **Identity & Access Management:** registro e inicio de sesión con JWT y TOTP, usuarios, roles, bloqueo de cuentas tras cinco intentos fallidos y firmas electrónicas. Envía las invitaciones por SendGrid.
+- **Identity & Access Management:** registro e inicio de sesión con JWT y un código de verificación personal como segundo factor, usuarios, roles, bloqueo de cuentas tras cinco intentos fallidos y firmas electrónicas. Envía las invitaciones por SendGrid.
 - **Organizations & Profiles:** organizaciones (con RUC único), plantas, perfiles y consultas de contacto. Al registrar una organización pide a IAM crear su usuario administrador y avisa de cada consulta por SendGrid.
 - **Subscriptions & Payments:** planes, suscripciones, pagos, renovaciones y cancelaciones. Autoriza los cobros con Niubiz.
 - **Manufacturing & Batch Management:** productos, fórmulas maestras, lotes de insumos, órdenes de producción, lotes e incidencias.
-- **IoT Monitoring:** equipos, calibraciones, sensores, lecturas de telemetría y alertas. Recibe la telemetría de ThingsBoard y envía las alertas por WebSocket y por SendGrid.
+- **IoT Monitoring:** equipos, calibraciones, sensores, lecturas de telemetría y alertas. Recibe la telemetría de ThingsBoard y registra las alertas, que se consultan en la Web Application; su envío por WebSocket y por SendGrid forma parte de la evolución del producto.
 - **Quality & Compliance:** documentos de calidad, dictamen de insumos, revisión y liberación de lotes, desviaciones, CAPA, auditorías, audit trail y reportes regulatorios.
 
 En el diagrama se observa que:
 
-- La Single-Page Application llama a cada bounded context mediante sus endpoints REST; con IoT Monitoring, además, recibe las alertas en tiempo real por WebSocket.
+- La Single-Page Application llama a cada bounded context mediante sus endpoints REST, también para consultar las alertas de IoT Monitoring.
 - Organizations & Profiles crea el administrador de la organización mediante la fachada de IAM, y Quality & Compliance le pide a IAM la firma electrónica de documentos y liberaciones.
 - Manufacturing & Batch Management solicita a Quality & Compliance la aprobación de insumos y la cuarentena de los lotes; Quality & Compliance le devuelve su veredicto mediante los eventos `MaterialApprovalDecided` y `BatchReleaseDecided`.
 - Manufacturing & Batch Management pide a IoT Monitoring asignar sensores a cada lote, e IoT Monitoring consulta a Manufacturing el lote en curso al registrar cada lectura y a Subscriptions & Payments el límite de sensores del plan.
@@ -1244,7 +1246,7 @@ El diseño orientado a objetos traduce los aggregates del Design-Level EventStor
 
 ### 4.7.1. Class Diagrams
 
-**Identity & Access Management.** `User` es el aggregate root de la identidad: controla su estado (`INVITED`, `ACTIVE`, `LOCKED`, `DISABLED`), su planta, sus roles y los intentos fallidos de inicio de sesión. `Invitation` registra la invitación de un nuevo usuario con su rol y su planta hasta que la acepta o vence. `ElectronicSignature` registra quién firmó qué registro y con qué significado. Los servicios de tokens (JWT), hashing (BCrypt) y TOTP se definen como interfaces implementadas en la capa de infraestructura.
+**Identity & Access Management.** `User` es el aggregate root de la identidad: controla su estado (`INVITED`, `ACTIVE`, `LOCKED`, `DISABLED`), su planta, sus roles y los intentos fallidos de inicio de sesión. `Invitation` registra la invitación de un nuevo usuario con su rol y su planta hasta que la acepta o vence. `ElectronicSignature` registra quién firmó qué registro y con qué significado. Los servicios de tokens (JWT) y hashing (BCrypt) se definen como interfaces implementadas en la capa de infraestructura; el código de verificación personal del segundo factor se guarda con BCrypt, igual que la contraseña.
 
 ![Class Diagram - IAM](assets/img/chapter4/diagram-class/class-01-iam.png)
 

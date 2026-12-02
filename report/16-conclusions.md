@@ -13,6 +13,16 @@
 1. **Para la siguiente entrega (AV2):** implementar los RESTful Web Services en Spring Boot y conectar la Web Application, que hoy consume una Fake API, empezando por Identity & Access Management, del que dependen el inicio de sesión con 2FA y las firmas electrónicas.
 2. **Para la validación:** realizar las Validation Interviews con especialistas QA/QC y jefes de producción sobre la versión publicada de la Web Application, midiendo el tiempo necesario para reconstruir el historial de un lote y para preparar una auditoría, que son los criterios de éxito del Problem Statement.
 
+### Evolución del producto
+
+La versión entregada en la TB2 cubre el ciclo de calidad de un lote, el acceso por invitación y la suscripción de cada laboratorio. A partir de ella, el producto puede evolucionar en estas líneas:
+
+1. **Alertas en tiempo real:** publicar las alertas de IoT Monitoring y las desviaciones críticas por WebSocket, para que lleguen a la Web Application sin recargar la página, y enviarlas también por correo con SendGrid según las preferencias de cada usuario.
+2. **Segundo factor con Authenticator App:** reemplazar el código de verificación personal por códigos TOTP generados por una aplicación como Google Authenticator, o enviados por correo en cada inicio de sesión.
+3. **Límites del plan por dispositivo:** asociar cada sensor y equipo a su laboratorio y a su planta, para aplicar el límite de dispositivos IoT del plan Standard Lab de la misma forma que hoy se aplica el límite de usuarios.
+4. **Renovación automática:** guardar de forma segura el medio de pago en Niubiz y cobrar cada periodo en la fecha de renovación, en lugar de que el administrador pague cada periodo.
+5. **Pagos reales con Niubiz:** al afiliar DoofPlus como comercio, configurar sus credenciales para que la integración, hoy en modo de pruebas, cobre en producción sin cambiar el código.
+
 ## Video About-The-Team
 
 ### Resumen del video
@@ -25,7 +35,7 @@ Además, el video incluye el testimonio ante cámara de cada participante, quien
 
 ### Cuadro de video representativo
 
-[![About-The-Team](https://img.youtube.com/vi/pE0AvoDX4XY/maxresdefault.jpg)](https://www.youtube.com/watch?v=pE0AvoDX4XY)
+[![About-The-Team](https://img.youtube.com/vi/U-Wlk2l3wbA/maxresdefault.jpg)](https://www.youtube.com/watch?v=U-Wlk2l3wbA)
 
 *Cuadro representativo del video About-The-Team.*
 
@@ -33,7 +43,7 @@ Además, el video incluye el testimonio ante cámara de cada participante, quien
 
 | N.º | Sección / Secuencia                        | Tiempo de inicio (hh:mm:ss) | Descripción breve                                                                                                                                                                                                      |
 |:---:|--------------------------------------------|:---------------------------:|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|  1  | Introducción / Presentación del equipo     |          00:00:00           | Startup IngesCompanyCC, desarrolladora de Doofplus, empezamos escuchando a los usuarios, haciendo entrevistas, oyendo sus problemas, gracias a esto se pudo hacer el needfinding, para luego pasar a DDD               |
+|  1  | Introducción / Presentación del equipo     |          00:00:00           | Startup IngesCompany, desarrolladora de Doofplus, empezamos escuchando a los usuarios, haciendo entrevistas, oyendo sus problemas, gracias a esto se pudo hacer el needfinding, para luego pasar a DDD               |
 |  2  | Proceso de trabajo del equipo (voz en off) |          00:00:19           | Una explicación del trabajo realizado a lo largo del curso, se menciona lo desarrollado en el sprint 1, sprint 2 y el sprint 3. Además, de mencionar brevemente de lo que desarrollará en el sprint 4                  |
 |  3  | Testimonio de Marcelo Angulo               |          00:04:15           | Trabajó en las entrevistas con los segmentos objetivos. Además, se encargó de la programación del bounded context Monitoring. <br> Para el outcome: trabajó comunicandose de forma clara tanto en oral como en escrito |
 |  4  | Testimonio de Yhoshua Cobades              |          00:05:13           | Trabajó en los aspectos de Domain Driven Design (Lenguaje Ubicuo), se encargó de los bounded context Quality y Manufacturing. <br> Para el outcome: expuso en el diseño del dominio                                    |
