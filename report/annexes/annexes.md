@@ -36,5 +36,5 @@ En este anexo se reúnen los repositorios de la organización IngesCompany en Gi
 |---|---|---|
 | Project Report | https://github.com/IngesCompany/doofplus-report | – |
 | Website (Landing Page) | https://github.com/IngesCompany/doofplus-website | https://ingescompany.github.io/doofplus-website/ |
-| Web Application | https://github.com/IngesCompany/doofplus-web-application | https://doofplus-webapp.web.app |
-| RESTful Web Services | https://github.com/IngesCompany/doofplus-platform | https://doofplus-platform.onrender.com/swagger-ui.html |
+| Web Application | https://github.com/IngesCompany/doofplus-web-application | https://doofplus-webapp-open.web.app |
+| RESTful Web Services | https://github.com/IngesCompany/doofplus-platform | https://doofplus-platform-api.onrender.com (Swagger UI) |
