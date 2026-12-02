@@ -116,5 +116,6 @@
 | 3.6.19 | 02/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint Backlog 4: T225 (pruebas de integración de Manufacturing) y T242 (liberación bloqueada con desviaciones sin disponer) pasan a *Done*, unidas a `develop` del API. |
 | 3.6.20 | 02/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint Backlog 4: la introducción resume el objetivo del Sprint, como pide el enunciado; T266 (release 3.0.0 y despliegue de la Web Application) pasa a *Done*. El Sprint 4 de Jira tiene las mismas 43 tareas y 251 horas. |
 | 3.6.21 | 02/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint 4 (5.2.4.4 a 5.2.4.8), con la estructura del enunciado: commits de `develop` de los tres productos con su rama, evidencia de ejecución con capturas de las vistas nuevas, endpoints nuevos o cambiados con su sintaxis, parámetros, respuestas, capturas de Swagger UI con datos de muestra y commits de documentación, despliegue en GitHub Container Registry, Render, Aiven, Firebase Hosting y GitHub Pages con capturas, y commits por integrante. Quedan pendientes el video de navegación del Sprint 4, las capturas de Render y Aiven y las de Insights. |
+| 3.6.22 | 02/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Carátula: Cobades Zamora, Yhoshua Hebert y Torres Juárez, Alisee Muriel se mantienen entre los integrantes con la indicación «(ya no participa)», como indicó el docente. |
 
 ---
