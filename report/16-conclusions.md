@@ -13,6 +13,16 @@
 1. **Para la siguiente entrega (AV2):** implementar los RESTful Web Services en Spring Boot y conectar la Web Application, que hoy consume una Fake API, empezando por Identity & Access Management, del que dependen el inicio de sesión con 2FA y las firmas electrónicas.
 2. **Para la validación:** realizar las Validation Interviews con especialistas QA/QC y jefes de producción sobre la versión publicada de la Web Application, midiendo el tiempo necesario para reconstruir el historial de un lote y para preparar una auditoría, que son los criterios de éxito del Problem Statement.
 
+### Evolución del producto
+
+La versión entregada en la TB2 cubre el ciclo de calidad de un lote, el acceso por invitación y la suscripción de cada laboratorio. A partir de ella, el producto puede evolucionar en estas líneas:
+
+1. **Alertas en tiempo real:** publicar las alertas de IoT Monitoring y las desviaciones críticas por WebSocket, para que lleguen a la Web Application sin recargar la página, y enviarlas también por correo con SendGrid según las preferencias de cada usuario.
+2. **Segundo factor con Authenticator App:** reemplazar el código de verificación personal por códigos TOTP generados por una aplicación como Google Authenticator, o enviados por correo en cada inicio de sesión.
+3. **Límites del plan por dispositivo:** asociar cada sensor y equipo a su laboratorio y a su planta, para aplicar el límite de dispositivos IoT del plan Standard Lab de la misma forma que hoy se aplica el límite de usuarios.
+4. **Renovación automática:** guardar de forma segura el medio de pago en Niubiz y cobrar cada periodo en la fecha de renovación, en lugar de que el administrador pague cada periodo.
+5. **Pagos reales con Niubiz:** al afiliar DoofPlus como comercio, configurar sus credenciales para que la integración, hoy en modo de pruebas, cobre en producción sin cambiar el código.
+
 ## Video About-The-Team
 
 ### Resumen del video
