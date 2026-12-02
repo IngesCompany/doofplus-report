@@ -1817,6 +1817,116 @@ En este Sprint se incorporó Alisee Torres al equipo, por lo que participaron se
 - **Web Application:** https://github.com/IngesCompany/doofplus-web-application/graphs/contributors y https://github.com/IngesCompany/doofplus-web-application/network
 - **RESTful Web Services:** https://github.com/IngesCompany/doofplus-platform/graphs/contributors y https://github.com/IngesCompany/doofplus-platform/network
 
+### 5.2.4. Sprint 4
+
+En esta sección se registra y explica el avance en términos de producto y trabajo colaborativo para el **Sprint 4** (del 16/11/2026 al 13/12/2026), cuyo enfoque es cerrar el ciclo de calidad de un lote en los RESTful Web Services (incidencia, desviación y liberación), completar el acceso y la facturación de cada laboratorio, terminar las tareas del Sprint 3 que quedaron pendientes, publicar las nuevas versiones con GitFlow y registrar las Validation Interviews de la TB2.
+
+#### 5.2.4.1. Sprint Planning 4
+
+| Sprint # | Sprint 4 |
+|----------|----------|
+| **Sprint Planning Background** | |
+| **Date** | 2026-11-16 |
+| **Time** | 10:00 AM |
+| **Location** | Reunión virtual vía Discord |
+| **Prepared By** | Zavaleta Gutierrez, Rodolfo Martin  |
+| **Attendees (to planning meeting)** | Angulo Ramírez, Marcelo Martín / Quispe Almonacid, Andre Sebastian / Flores Martinez, Ricardo Andres / Rojas Ambicho, Nestor Daniel / Zavaleta Gutierrez, Rodolfo Martin |
+| **Sprint 3 Review Summary** | Se entregó la primera versión desplegada de los RESTful Web Services (`v1.3.0`) con los seis bounded contexts, documentada con OpenAPI, y la Web Application `v1.4.0`, que ya no usa la Fake API. Como feedback, quedaron pendientes las fachadas ACL (T140 y T156), la policy que abre una desviación desde una incidencia (T163), el escalamiento de incidencias (T155) y los endpoints de calibraciones y mantenimientos (T149). |
+| **Sprint 3 Retrospective Summary** | Como acierto, el equipo publicó varias versiones del API y de la Web Application en pocos días siguiendo GitFlow. Como oportunidades de mejora, se acordó unir las feature branches a `develop` al terminar cada bounded context (las ramas `feature/quality` y `feature/monitoring` acumularon más de cien commits antes de unirse), repartir los commits a lo largo del sprint y actualizar el estado de cada tarea en Jira al terminar. |
+| **Sprint Goal & User Stories** | |
+| **Sprint 4 Goal** | **Our focus is on** closing the quality loop of a batch and completing the access and billing of each laboratory: an incident registered in production opens a deviation for quality, a deviation is closed only with its root cause (and its CAPA when it is major or critical), a batch with deviations that quality has not dispositioned cannot be released, a planned production order can be rejected with its reason, and each piece of equipment keeps its calibration and maintenance history. In addition, an invited member receives the invitation by email and creates the password of their own account in the Web Application, the plan limits the number of users of the laboratory, and only the administrator of the laboratory manages its subscription, which is activated only by a payment approved by Niubiz.<br>**We believe it delivers** faster containment of production incidents, deviations that are closed with evidence and audit-ready equipment records **to** QA/QC specialists and production supervisors of small and medium-sized pharmaceutical laboratories, and control over who accesses the laboratory and what it pays **to** the administrator of each organization.<br>**This will be confirmed when** an incident registered on a batch appears as an open deviation in the quality environment without being entered twice; a deviation without root cause cannot be closed and its batch cannot be released until quality dispositions it; a supervisor rejects a planned order and the team sees its reason; the history of a piece of equipment shows its calibrations and whether its maintenance is overdue; an invited QA/QC specialist receives the email, creates her password in the invitation screen and signs in to her environment, while a sign-up to an existing laboratory without an invitation is rejected; and the subscription of a laboratory becomes active only after an approved payment and can only be managed by its administrator. |
+| **Sprint 4 Velocity** | 34 Story Points |
+| **Sum of Story Points** | 20 Story Points (US57: 3, US56: 3, US54: 5, US55: 3, US51: 3, US31: 3). Estas User Stories ya se construyeron en la Web Application en el Sprint 2; en este Sprint se completan sus escenarios con el API. Las Technical Stories TS02, TS03, TS07, TS09, TS11 y TS12 continúan del Sprint 3, conservan sus Story Points y no suman nuevos, igual que las tareas pendientes de ese Sprint (T140, T149, T155, T156 y T163). |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+En el Sprint 4 se consideraron el Website, la Web Application y, en los RESTful Web Services, Manufacturing, IoT Monitoring, Quality & Compliance, IAM & Organizations y Subscriptions, además de las releases y el despliegue, y la documentación. El líder (L) de cada aspecto es el integrante con más horas asignadas en él.
+
+| Team Member (Last Name, First Name) | GitHub Username | Website | Web Application | Manufacturing | IoT Monitoring | Quality & Compliance | IAM & Organizations | Subscriptions | Releases & Deployment | Documentation |
+|-------------------------------------|-----------------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Angulo Ramírez, Marcelo Martín | Zock2005 |  | C |  | L |  |  |  |  | C |
+| Quispe Almonacid, Andre Sebastian | Seb2920 |  | C |  |  |  | L |  |  |  |
+| Flores Martinez, Ricardo Andres | Nitoryu2801 |  |  |  |  | L |  |  |  | C |
+| Rojas Ambicho, Nestor Daniel | danRO-20 |  | C |  |  |  |  | L | C | C |
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | L | L | L |  |  | C |  | L | L |
+
+#### 5.2.4.3. Sprint Backlog 4
+
+El Sprint Backlog 4 reúne las tareas con las que se completan, en los RESTful Web Services y en la Web Application, los escenarios de las User Stories del Sprint, las tareas pendientes del Sprint 3 con su ID original y las tareas técnicas de versiones, despliegue y documentación. Cada tarea se estima entre 4 y 8 horas y su estado sale de los commits de `develop` de cada repositorio. Al 01/12/2026 hay 34 tareas en *Done*, 2 en *In-Process* y 7 en *To-do*, con 251 horas estimadas en total.
+
+![Sprint Backlog 4 en Jira](assets/img/chapter5/evidencia/jira-sprint4.png)
+
+**Enlace al board en Jira:** https://doofplus.atlassian.net/jira/software/projects/UPC/boards/3
+
+| Sprint # | Sprint 4 | | | | | | |
+|----------|----------|---|---|---|---|---|---|
+| **User Story** | | **Work-Item / Task** | | | | | |
+| **Id** | **Title** | **Id** | **Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status (To-do / In-Process / To-Review / Done)** |
+| TS02 | Autenticación JWT en el RESTful API | T233 | IAM: JWT en cada endpoint privado | Exigir el JWT en todo endpoint fuera de la zona pública, exigir JWT_SECRET en el perfil de producción y probar la configuración de seguridad (hotfix 2.0.1). | 6 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| TS02 | Autenticación JWT en el RESTful API | T234 | IAM: sign-up sin rol ni laboratorio del cliente | Tomar el rol y el laboratorio del sign-up de la invitación y no del cliente, y aceptar en CORS solo los orígenes del producto (hotfix 2.0.1). | 5 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| TS03 | API de trazabilidad de lotes | T235 | API: sub-recursos con sustantivos en plural | Pasar las transiciones de lotes, liberaciones, renovaciones y eventos a sub-recursos con sustantivos en plural (versión 2.0.0). | 8 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| TS03 | API de trazabilidad de lotes | T236 | API: 404 y 409 con problem detail | Responder 404 con problem detail en cada búsqueda por id y en rutas inexistentes, y 409 cuando el estado de un recurso bloquea la operación. | 5 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| TS03 | API de trazabilidad de lotes | T156 | Manufacturing: fachada ACL (pendiente del Sprint 3) | Implementar ManufacturingContextFacade para que Quality consulte un lote por su número, su estado y el código de su orden. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| TS03 | API de trazabilidad de lotes | T237 | API: ejemplos de request en OpenAPI | Documentar un ejemplo en cada campo de los 61 requests con body, tomado de los datos de demostración y probado contra el API. | 8 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| TS03 | API de trazabilidad de lotes | T225 | Pruebas de integración de Manufacturing | Probar los endpoints de productos, órdenes, lotes y materias primas. | 8 | Zavaleta Gutierrez, Rodolfo Martin | To-do |
+| US57 | Gestión de órdenes de producción | T238 | Manufacturing: rechazo de una orden planificada | Rechazar una orden PLANNED con su motivo (POST /production-orders/{id}/rejections), guardar el motivo y responder 400 sin motivo y 409 si la orden no está planificada. | 6 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| US57 | Gestión de órdenes de producción | T239 | Web App: rechazo de una orden con su motivo | Diálogo para rechazar una orden planificada desde la lista y el detalle, con el motivo obligatorio y el error del API, y mostrar el motivo en la orden. | 6 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| US56 | Registro y escalamiento de incidencias | T155 | Manufacturing: evento de incidencia registrada (pendiente del Sprint 3) | Publicar IncidentRegisteredEvent con el lote, el código de la orden, la descripción y la severidad al registrar una incidencia. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| US56 | Registro y escalamiento de incidencias | T163 | Quality: desviación desde incidencia (pendiente del Sprint 3) | IncidentRegisteredEventHandler abre una desviación vinculada al lote cuando Manufacturing registra una incidencia, con sus pruebas. | 6 | Flores Martinez, Ricardo Andres | Done |
+| TS11 | API de desviaciones y CAPA | T240 | Quality: reglas de cierre de una desviación | Cerrar una desviación solo con causa raíz y, si es mayor o crítica, con su CAPA (422), sin reabrir una desviación cerrada. | 6 | Flores Martinez, Ricardo Andres | Done |
+| TS11 | API de desviaciones y CAPA | T241 | Quality: fachada ACL con las desviaciones de un lote | Implementar QualityContextFacade.hasUnresolvedDeviationsByBatchCode para que Manufacturing sepa si un lote tiene desviaciones sin disponer. | 4 | Flores Martinez, Ricardo Andres | Done |
+| US54 | Revisión y liberación de lotes | T242 | Manufacturing: liberación bloqueada con desviaciones sin disponer | Responder 422 al liberar un lote con alguna desviación OPEN o SUBMITTED, consultando a Quality por su fachada. | 6 | Zavaleta Gutierrez, Rodolfo Martin | To-do |
+| TS07 | API de operaciones de laboratorio | T149 | IoT Monitoring: calibraciones y mantenimientos (pendiente del Sprint 3) | Registrar y consultar las calibraciones y los mantenimientos de cada equipo, e indicar maintenanceOverdue en el equipo. | 8 | Angulo Ramírez, Marcelo Martín | Done |
+| TS07 | API de operaciones de laboratorio | T243 | IoT Monitoring: pruebas del historial de equipos | Pruebas unitarias e de integración del historial de calibraciones y mantenimientos y de sus value objects. | 6 | Angulo Ramírez, Marcelo Martín | Done |
+| TS07 | API de operaciones de laboratorio | T244 | Web App: historial de calibraciones y mantenimientos | Mostrar y registrar desde la ficha del equipo sus calibraciones y mantenimientos con los campos del API. | 8 | Angulo Ramírez, Marcelo Martín | Done |
+| TS12 | API de organizaciones y consultas de contacto | T140 | Organizations: fachada ACL (pendiente del Sprint 3) | Implementar OrganizationsContextFacade para que Subscriptions consulte la organización sin acceder a su modelo. | 4 | Quispe Almonacid, Andre Sebastian | Done |
+| TS12 | API de organizaciones y consultas de contacto | T245 | Organizations: Contact us al correo del equipo | Enviar cada consulta al correo del equipo de DoofPlus y leer las consultas solo con la clave interna (401 sin ella). | 6 | Quispe Almonacid, Andre Sebastian | To-do |
+| US55 | Alta de usuarios del equipo | T246 | Shared: servicio de correo con SendGrid | EmailService con SendGrid para las invitaciones y las consultas; sin clave solo registra el correo en el log. | 6 | Rojas Ambicho, Nestor Daniel | Done |
+| US55 | Alta de usuarios del equipo | T247 | IAM: invitación por correo y pantalla «Aceptar invitación» | Enviar la invitación por correo con el enlace a la Web Application, donde el invitado solo crea su contraseña. | 8 | Quispe Almonacid, Andre Sebastian | To-do |
+| US55 | Alta de usuarios del equipo | T248 | Subscriptions: límite de usuarios del plan | SubscriptionsContextFacade informa el límite de usuarios del plan de una organización, con sus pruebas. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| US55 | Alta de usuarios del equipo | T249 | IAM: invitación bloqueada al llegar al límite | Responder 422 al invitar cuando el laboratorio llegó al límite de usuarios de su plan y sugerir Enterprise. | 4 | Quispe Almonacid, Andre Sebastian | To-do |
+| TS09 | API de suscripciones y pagos | T250 | Subscriptions: solo el administrador y solo el pago | Solo el administrador de su laboratorio gestiona la suscripción, que se activa o renueva solo con un pago aprobado. | 8 | Rojas Ambicho, Nestor Daniel | Done |
+| TS09 | API de suscripciones y pagos | T251 | Subscriptions: catálogo de planes y reglas | Cargar los planes al arrancar (sin POST /plans), responder 404 a una organización inexistente y renovar solo con un periodo pagado. | 6 | Rojas Ambicho, Nestor Daniel | Done |
+| TS09 | API de suscripciones y pagos | T252 | Subscriptions: modo de pruebas de Niubiz | Aprobar la tarjeta de prueba cuando no hay credenciales del comercio, con sus pruebas. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| US51 | Selección de plan | T253 | Website: botones de los planes | Cada plan abre el registro de la Web Application con el plan y el ciclo de facturación elegidos en el toggle. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| US51 | Selección de plan | T254 | Web App: registro con el plan elegido | Iniciar el registro del laboratorio con el plan y el ciclo que llegan del Website. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| US31 | Panel de indicadores de calidad | T255 | Web App: indicadores de calidad de 12 meses | Calcular la completitud de los lotes cerrados y las desviaciones por causa raíz de los últimos 12 meses con los datos del API, sin valores fijos. | 6 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| — | Tareas técnicas | T256 | Web App: retiro de la Fake API | Quitar la Fake API y json-server y describir en el README la Web Application contra la DoofPlus Platform. | 6 | Quispe Almonacid, Andre Sebastian | Done |
+| — | Tareas técnicas | T257 | Web App: sub-recursos en plural del API | Llamar a los sub-recursos en plural del API 2.0.0, como distribution-releases de los lotes. | 4 | Rojas Ambicho, Nestor Daniel | Done |
+| — | Tareas técnicas | T258 | Footer con la columna para desarrolladores | Usar en la Web Application el footer del Website, con el enlace a la documentación del API para desarrolladores. | 5 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| — | Tareas técnicas | T259 | Web App: textos sin promesas de correos | Quitar de los textos de la Web Application los correos que el producto no envía (los de Subscriptions ya están corregidos). | 4 | Quispe Almonacid, Andre Sebastian | In-Process |
+| — | Tareas técnicas | T226 | Validation Interviews: diseño | Redactar las preguntas y las tareas de validación para cada segmento (5.3.1). | 6 | Angulo Ramírez, Marcelo Martín | Done |
+| — | Tareas técnicas | T227 | Validation Interviews: registro y análisis | Registrar las sesiones con usuarios de ambos segmentos y la evaluación heurística (5.3.2 y 5.3.3). | 8 | Angulo Ramírez, Marcelo Martín | Done |
+| — | Tareas técnicas | T260 | Informe: entrevistados y user personas | Actualizar en el capítulo 2 los datos de los entrevistados y las imágenes de las user personas. | 6 | Flores Martinez, Ricardo Andres | Done |
+| — | Tareas técnicas | T261 | Informe: historias y arquitectura alineadas con el producto | Alinear las historias, la arquitectura, las tablas de endpoints y las conclusiones con el producto entregado. | 8 | Rojas Ambicho, Nestor Daniel | Done |
+| — | Tareas técnicas | T262 | Informe: correcciones del AV2 | Bibliografía en APA 7, tareas de 4 a 8 horas, Sprint Goals con la plantilla del enunciado y Student Outcome con la línea del AV1. | 8 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| — | Tareas técnicas | T263 | Releases del Website 2.4.0 y del API 3.0.0 | Publicar las releases con GitFlow (rama release, tag y unión a main y develop) y la imagen del API en GitHub Container Registry. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| — | Tareas técnicas | T264 | Despliegue del API 3.0.0 | Desplegar la imagen del API en Render con su base de datos MySQL administrada y las variables de producción. | 8 | Zavaleta Gutierrez, Rodolfo Martin | Done |
+| — | Tareas técnicas | T265 | Correo del equipo y variables de SendGrid | Crear el remitente verificado y la API key de SendGrid y configurar sus variables en Render. | 4 | Zavaleta Gutierrez, Rodolfo Martin | To-do |
+| — | Tareas técnicas | T266 | Release y despliegue de la Web Application | Publicar la release de la Web Application apuntando al API 3.0.0 y desplegarla en Firebase Hosting. | 4 | Rojas Ambicho, Nestor Daniel | To-do |
+| — | Tareas técnicas | T230 | Informe: actualización del Sprint 4 | Actualizar 5.2.4, el Registro de Versiones, los insights y el Student Outcome. | 8 | Zavaleta Gutierrez, Rodolfo Martin | In-Process |
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+*(Pendiente: al cerrar el Sprint, copiar desde `main` y `develop` de cada repositorio los commits desde el 16/11/2026, con las columnas Repository, Branch, Commit Id, Commit Message, Commit Message Body y Committed on (Date), como en 5.2.3.4.)*
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+*(Pendiente: capturas del rechazo de una orden con su motivo, de la desviación abierta desde una incidencia, del historial de calibraciones y mantenimientos, de los indicadores de calidad de los últimos 12 meses y de la selección del plan desde el Website, y los enlaces a la Web Application y al Swagger UI.)*
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+*(Pendiente: tabla de los endpoints nuevos o cambiados, con la sintaxis, los parámetros, los códigos de respuesta y el enlace a Swagger UI, como en 5.2.3.6: `POST /production-orders/{id}/rejections`, las calibraciones y los mantenimientos de `/equipment/{id}`, las reglas de cierre de `PUT /deviations/{id}`, la liberación de `POST /production-batches/{id}/distribution-releases` y los endpoints de Subscriptions sin `POST /plans`, `/activations` ni `/renewals`.)*
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+*(Pendiente: versiones publicadas del Website, de la Web Application y de los RESTful Web Services en este Sprint, con su tag y su fecha.)*
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+*(Pendiente: tabla de commits por integrante desde el 16/11/2026, sin contar los commits de merge, y enlaces a Insights › Contributors e Insights › Network de cada repositorio, como en 5.2.3.8.)*
+
+
 ## 5.3. Validation Interviews
 
 ### 5.3.1. Diseño de Entrevistas
