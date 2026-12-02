@@ -114,5 +114,6 @@
 | 3.6.17 | 01/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint 4 (5.2.4): el Sprint Backlog 4, la suma de Story Points y los Aspect Leaders muestran el trabajo real del Sprint según los commits de `develop` del API, la Web Application, el Website y el informe (43 tareas de 4 a 8 horas); se quitan las tareas planificadas que no se programaron (notificaciones por WebSocket y correo, audit events por rango, KPIs, reporte en PDF y modo auditor). |
 | 3.6.18 | 01/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo V y Anexo C: los productos desplegados del Sprint 4 (Web Application en https://doofplus-webapp-open.web.app y API en https://doofplus-platform-api.onrender.com, con su base MySQL en Aiven y la imagen en GitHub Container Registry); los enlaces a Swagger UI de la tabla de endpoints apuntan al API actual. |
 | 3.6.19 | 02/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint Backlog 4: T225 (pruebas de integración de Manufacturing) y T242 (liberación bloqueada con desviaciones sin disponer) pasan a *Done*, unidas a `develop` del API. |
+| 3.6.20 | 02/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint Backlog 4: la introducción resume el objetivo del Sprint, como pide el enunciado; T266 (release 3.0.0 y despliegue de la Web Application) pasa a *Done*. El Sprint 4 de Jira tiene las mismas 43 tareas y 251 horas. |
 
 ---
