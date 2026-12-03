@@ -130,5 +130,6 @@
 | 3.6.32 | 02/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulo IV (4.7.1): el diagrama de clases y la descripción de Subscriptions & Payments incluyen el vencimiento de la suscripción al terminar el periodo pagado (`expireIfPeriodEnded` y `SubscriptionExpirationScheduler`). |
 | 3.6.33 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint 4: releases `v3.4.0` de los RESTful Web Services (correos de invitación y de Contact us con SendGrid, límite de usuarios del plan, clave interna para leer las consultas y bloqueo tras 5 intentos fallidos) y `v3.2.0` de la Web Application (aceptar una invitación y aviso de cuenta bloqueada) en 5.2.4.4, 5.2.4.6 y 5.2.4.7, con la captura de Render en la imagen `3.4.0`; tablas de commits y de colaboración actualizadas al 03/12/2026. |
 | 3.6.34 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint 4 (5.2.4.5): captura del correo de invitación enviado por el API `v3.4.0` desplegado con SendGrid, con la dirección del destinatario tapada y la razón por la que Gmail lo clasificó como spam. |
+| 3.6.35 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint 4 (5.2.4.5): captura de la pantalla para aceptar una invitación en la Web Application `v3.2.0` desplegada, abierta desde el enlace del correo, con el correo del invitado tapado. |
 
 ---

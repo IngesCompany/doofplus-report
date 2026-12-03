@@ -2268,6 +2268,10 @@ En este Sprint el ciclo de calidad de un lote funciona de punta a punta entre la
 
 *Figura: el administrador de Laboratorios Andinos S.A.C. invitó a un usuario con el rol `qa-specialist` y el API `v3.4.0` desplegado en Render le envió el correo con SendGrid, con el enlace para aceptar la invitación en la Web Application (se tapó la dirección del destinatario). Gmail lo clasificó como spam porque el remitente es una dirección de Gmail enviada a través de SendGrid, sin un dominio propio autenticado; con un dominio de la empresa autenticado en SendGrid (SPF y DKIM) el correo llegaría a la bandeja de entrada.*
 
+![Web Application: aceptar una invitación](assets/img/chapter5/sprint4/sprint4-accept-invitation.jpg)
+
+*Figura: el enlace del correo abre `/sign-in/accept-invitation` en la Web Application `v3.2.0` con el nombre, el correo y el perfil de la invitación ya cargados; el invitado solo define su contraseña para crear su cuenta en el laboratorio (se tapó el correo).*
+
 Video de navegación del producto: *(pendiente: lo graba Marcelo Angulo el 04/12/2026 con el nombre `upc-pre-202620-1asi0729-7742-IngesCompany-productnavigation-sprint-4`, recorriendo el Website, la Web Application y el Swagger UI en ese orden; se agrega aquí su enlace y los minutos de cada producto).*
 
 
