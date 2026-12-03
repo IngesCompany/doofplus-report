@@ -126,5 +126,6 @@
 | 3.6.29 | 02/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulo III (3.1): el escenario 1 de US55 describe la invitación como la registra el código (invitación Pending y correo para que el nuevo usuario cree su cuenta). |
 | 3.6.30 | 02/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulo IV (4.4.3): las descripciones de los mock-ups de IoT overview, Users & profiles y Subscriptions & payments coinciden con la Web Application (lecturas de ThingsBoard, estados Invited o Active, renovación con el pago del siguiente periodo). |
 | 3.6.31 | 02/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulo IV (4.6.2): la nota de alcance describe el código de verificación personal como lo maneja el código (se guarda con la cuenta; el registro desde la Web Application aún no lo pide). |
+| 3.6.32 | 02/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulo IV (4.7.1): el diagrama de clases y la descripción de Subscriptions & Payments incluyen el vencimiento de la suscripción al terminar el periodo pagado (`expireIfPeriodEnded` y `SubscriptionExpirationScheduler`). |
 
 ---
