@@ -11,7 +11,7 @@ workspace "DoofPlus" "C4 model of DoofPlus (IngesCompany). Structurizr DSL sourc
         admin = person "Laboratory Administrator" "Registers the organization, users, roles, sensors and the subscription."
         tb = softwareSystem "ThingsBoard" "IoT platform that receives the plant sensor readings and forwards them." "External"
         niubiz = softwareSystem "Niubiz" "Payment gateway that charges the subscriptions." "External"
-        mail = softwareSystem "SendGrid" "Email service for invitations, alerts and notifications." "External"
+        mail = softwareSystem "SendGrid" "Email service for user invitations and contact inquiry notices." "External"
         ga = softwareSystem "Authenticator App (TOTP)" "User's mobile app (e.g., Google Authenticator) that generates the 2FA codes." "External"
         rfid = softwareSystem "RFID Reader" "Warehouse RFID tag reader; types the code it reads into the Single-Page Application as keyboard input (USB HID), without an API of its own." "External"
 
@@ -28,16 +28,16 @@ workspace "DoofPlus" "C4 model of DoofPlus (IngesCompany). Structurizr DSL sourc
                 spa_qa = component "Quality & Compliance" "Documents, deviations, CAPA, batch release, analytical results, audits, audit trail and regulatory reports." "Angular module"
             }
 
-            api = container "RESTful API" "Modular monolith with the six bounded contexts; Spring Security (JWT + TOTP), OpenAPI (springdoc) and WebSocket notifications (STOMP)." "Spring Boot, Java, Spring Data JPA (Render)" "Server-side Application" {
+            api = container "RESTful API" "Modular monolith with the six bounded contexts; Spring Security (JWT and personal 2FA code) and OpenAPI (springdoc)." "Spring Boot, Java, Spring Data JPA (Render)" "Server-side Application" {
                 api_shared = component "Shared" "Base auditable aggregate, snake case naming strategy, Result type and common configuration reused by every bounded context." "Spring Boot package"
-                api_iam = component "Identity & Access Management" "Sign-up, sign-in with JWT and TOTP, users, roles, account locking and electronic signatures." "Spring Boot package"
+                api_iam = component "Identity & Access Management" "Sign-up, sign-in with JWT and 2FA code, users, roles, invitations and account locking." "Spring Boot package"
                 api_org = component "Organizations & Profiles" "Organizations (unique RUC), facilities, profiles and contact inquiries." "Spring Boot package"
-                api_sub = component "Subscriptions & Payments" "Plans, subscriptions, payments, renewals and cancellations." "Spring Boot package"
+                api_sub = component "Subscriptions & Payments" "Plans, subscriptions, payments (each approved payment activates or renews the subscription) and cancellations." "Spring Boot package"
                 api_mfg = component "Manufacturing & Batch Management" "Products, master formulas, raw material lots, production orders, batches and incidents." "Spring Boot package"
                 api_iot = component "IoT Monitoring" "Equipment, calibrations, IoT devices, telemetry readings and alerts." "Spring Boot package"
                 api_qa = component "Quality & Compliance" "Quality documents, raw material approval, batch review and release, deviations, CAPA, audits, audit trail and regulatory reports." "Spring Boot package"
             }
-            db = container "Database" "Tables grouped by bounded context." "MySQL 8 (Railway)" "Database"
+            db = container "Database" "Tables grouped by bounded context." "MySQL 8 (Aiven)" "Database"
         }
 
         # System context
@@ -63,7 +63,7 @@ workspace "DoofPlus" "C4 model of DoofPlus (IngesCompany). Structurizr DSL sourc
         qa -> spa "Uses"
         prod -> spa "Uses"
         admin -> spa "Uses"
-        spa -> api "Makes API calls to and receives real-time alerts from" "JSON/HTTPS with Bearer JWT, WebSocket (STOMP)"
+        spa -> api "Makes API calls to" "JSON/HTTPS with Bearer JWT"
         api -> db "Reads from and writes to" "JDBC, Spring Data JPA/Hibernate"
         tb -> api "Sends telemetry" "Webhook JSON/HTTPS"
         api -> niubiz "Authorizes charges" "REST JSON/HTTPS"
@@ -93,19 +93,15 @@ workspace "DoofPlus" "C4 model of DoofPlus (IngesCompany). Structurizr DSL sourc
         spa -> api_org "Makes API calls to" "JSON/HTTPS"
         spa -> api_sub "Makes API calls to" "JSON/HTTPS"
         spa -> api_mfg "Makes API calls to" "JSON/HTTPS"
-        spa -> api_iot "Makes API calls to and receives alerts from" "JSON/HTTPS, WebSocket"
+        spa -> api_iot "Makes API calls to" "JSON/HTTPS"
         spa -> api_qa "Makes API calls to" "JSON/HTTPS"
         tb -> api_iot "Sends telemetry" "Webhook JSON/HTTPS"
-        api_org -> api_iam "Creates the administrator through" "IamContextFacade"
-        api_qa -> api_iam "Requests electronic signatures from" "IamContextFacade"
-        api_mfg -> api_qa "Requests material approval and batch quarantine from" "QualityContextFacade"
-        api_qa -> api_mfg "Publishes release and approval verdicts to" "Domain events"
-        api_mfg -> api_iot "Assigns sensors to batches through" "IotMonitoringContextFacade"
-        api_iot -> api_mfg "Checks the batch in progress through" "ManufacturingContextFacade"
-        api_iot -> api_sub "Checks the plan device limit through" "SubscriptionsContextFacade"
+        api_sub -> api_org "Checks that the organization exists through" "OrganizationsContextFacade"
+        api_sub -> api_iam "Reads the organization of the administrator through" "IamContextFacade"
+        api_iam -> api_sub "Checks the plan user limit through" "SubscriptionsContextFacade"
+        api_mfg -> api_qa "Checks unresolved deviations before a batch release and publishes incidents to" "QualityContextFacade, IncidentRegisteredEvent"
         api_iam -> mail "Sends invitations through" "REST/HTTPS"
         api_org -> mail "Notifies contact inquiries through" "REST/HTTPS"
-        api_iot -> mail "Sends alerts through" "REST/HTTPS"
         api_sub -> niubiz "Authorizes charges with" "REST/HTTPS"
         api_iam -> db "Persists data in" "JDBC"
         api_org -> db "Persists data in" "JDBC"
