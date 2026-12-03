@@ -673,7 +673,7 @@ Los mock-ups aplican el Design System de la sección 4.1 sobre los wireframes y 
 
 ![Mock-up · Equipment & IoT devices](assets/img/chapter4/web-application/mockups/desktop-segment-2-production-supervisor/production-equipment-iot-devices.png)
 
-**IoT overview y Equipment & sensor detail:** monitoreo en tiempo real de los sensores de planta y detalle de un equipo con sus lecturas, límites y alertas (US26).
+**IoT overview y Equipment & sensor detail:** monitoreo de los sensores de planta con las lecturas que envía ThingsBoard y detalle de un equipo con sus lecturas, límites y alertas (US26).
 
 | IoT overview | Equipment & sensor detail |
 | :---: | :---: |
@@ -691,13 +691,13 @@ Los mock-ups aplican el Design System de la sección 4.1 sobre los wireframes y 
 
 ![Mock-up · Administration overview](assets/img/chapter4/web-application/mockups/desktop-laboratory-administrator/administration-administration-overview.png)
 
-**Users & profiles e Invite user:** lista de usuarios con su rol y estado (Invited, Active, Locked, Disabled) y el diálogo para invitar a un nuevo integrante con su rol (US07, US55).
+**Users & profiles e Invite user:** lista de usuarios con su rol y estado (Invited o Active) y el diálogo para invitar a un nuevo integrante con su rol (US07, US55).
 
 | Users & profiles | Invite user |
 | :---: | :---: |
 | ![Users & profiles](assets/img/chapter4/web-application/mockups/desktop-laboratory-administrator/administration-users-profiles.png) | ![Invite user](assets/img/chapter4/web-application/mockups/desktop-laboratory-administrator/administration-invite-user.png) |
 
-**Subscriptions & payments:** plan vigente, modalidad mensual o anual, historial de pagos con Niubiz y su estado (Pending, Approved, Rejected), y las opciones de renovación y cancelación (US51, US52, US53).
+**Subscriptions & payments:** plan vigente, modalidad mensual o anual, historial de pagos con Niubiz y su estado (Pending, Approved, Rejected), la renovación con el pago del siguiente periodo y la cancelación (US51, US52, US53).
 
 ![Mock-up · Subscriptions & payments](assets/img/chapter4/web-application/mockups/desktop-laboratory-administrator/administration-subscriptions-payments.png)
 
