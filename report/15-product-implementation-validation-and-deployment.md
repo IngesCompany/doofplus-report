@@ -1939,7 +1939,7 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-website | feature/team-andre | `796e7ee` | docs(changelog): add the new team member | — | 03/12/2026 |
 | IngesCompany/doofplus-website | develop | `caaeb3a` | Merge branch 'feature/team-andre' into develop | — | 03/12/2026 |
 
-**Web Application** (90 commits)
+**Web Application** (98 commits)
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |------------|--------|-----------|----------------|---------------------|---------------------|
@@ -1947,6 +1947,7 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-web-application | develop | `af311c8` | Merge branch 'feature/restful-resource-naming' into develop | — | 24/11/2026 |
 | IngesCompany/doofplus-web-application | release/v1.4.1 | `b19fdf1` | chore(release): prepare version v1.4.1 | — | 24/11/2026 |
 | IngesCompany/doofplus-web-application | develop | `5d1fa3d` | Merge branch 'release/v1.4.1' into develop | — | 24/11/2026 |
+| IngesCompany/doofplus-web-application | hotfix/3.3.1 | `12c435e` | Merge branch 'release/v1.4.1' into main | — | 24/11/2026 |
 | IngesCompany/doofplus-web-application | feature/plural-sub-resources | `ca97246` | refactor(manufacturing): call the plural sub-resources of the api | — | 26/11/2026 |
 | IngesCompany/doofplus-web-application | develop | `4ddb683` | Merge branch 'feature/plural-sub-resources' into develop | — | 26/11/2026 |
 | IngesCompany/doofplus-web-application | feature/aws-amplify | `9776311` | build(deploy): write the API base URL from API_URL before the production build | — | 26/11/2026 |
@@ -1997,8 +1998,10 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-web-application | develop | `525ddd1` | Merge branch 'feature/platform-api-3' into develop | — | 01/12/2026 |
 | IngesCompany/doofplus-web-application | release/1.5.0 | `5c97702` | chore(release): prepare version 1.5.0 | — | 01/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `10faae1` | Merge branch 'release/1.5.0' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | hotfix/3.3.1 | `b2c5208` | Merge branch 'release/1.5.0' | — | 01/12/2026 |
 | IngesCompany/doofplus-web-application | release/3.0.0 | `554c44b` | chore(release): prepare version 3.0.0 | — | 01/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `3c2633f` | Merge branch 'release/3.0.0' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | hotfix/3.3.1 | `e568b42` | Merge branch 'release/3.0.0' | — | 01/12/2026 |
 | IngesCompany/doofplus-web-application | feature/readme-firebase-url | `b65c383` | docs(readme): publish the web application on the doofplus-webapp-open firebase project | — | 01/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `f5ddf6a` | Merge branch 'feature/readme-firebase-url' into develop | — | 01/12/2026 |
 | IngesCompany/doofplus-web-application | feature/subscription-renewal-texts | `45cbba3` | fix(subscriptions): say that the subscription renews with the payment of the next period | — | 02/12/2026 |
@@ -2016,6 +2019,7 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-web-application | develop | `9edb935` | Merge branch 'feature/honest-screens' into develop | — | 02/12/2026 |
 | IngesCompany/doofplus-web-application | release/3.1.0 | `b7f1e26` | chore(release): bump version to 3.1.0 | — | 02/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `3eaed59` | Merge branch 'release/3.1.0' into develop | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | hotfix/3.3.1 | `ac2ada8` | Merge branch 'release/3.1.0' into main | — | 02/12/2026 |
 | IngesCompany/doofplus-web-application | feature/administration-review | `83e0324` | fix(iam): fix selected profile panel and filter users by organization | — | 02/12/2026 |
 | IngesCompany/doofplus-web-application | feature/administration-review | `f398b97` | fix(organizations): use valid profile areas and align access review count | — | 02/12/2026 |
 | IngesCompany/doofplus-web-application | feature/accept-invitation | `6111b9a` | feat(iam): add the accept invitation view to create the account of an invited member | — | 03/12/2026 |
@@ -2029,10 +2033,14 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-web-application | develop | `d33115e` | Merge branch 'feature/invitation-limit-and-lockout' into develop | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | release/3.2.0 | `72a7a48` | chore(release): bump version to 3.2.0 | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `2688325` | Merge branch 'release/3.2.0' into develop | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | hotfix/3.3.1 | `0e099e1` | Merge branch 'release/3.2.0' into main | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | feature/two-factor-on-sign-up | `afb1b26` | feat(iam): ask the personal verification code when an account is created | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `f074764` | Merge branch 'feature/two-factor-on-sign-up' into develop | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | release/3.3.0 | `5dc4b54` | chore(release): bump version to 3.3.0 | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | hotfix/3.3.1 | `c7cc524` | Merge branch 'release/3.3.0' into main | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `e5b72a3` | Merge branch 'release/3.3.0' into develop | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | hotfix/3.3.1 | `3260123` | fix(hosting): revalidate the files on each visit so a release never mixes old translations | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `6746bf6` | Merge branch 'hotfix/3.3.1' into develop | — | 03/12/2026 |
 
 **RESTful Web Services** (184 commits)
 
@@ -2274,7 +2282,7 @@ En este Sprint el ciclo de calidad de un lote funciona de punta a punta entre la
 
 ![Web Application: aceptar una invitación](assets/img/chapter5/sprint4/sprint4-accept-invitation.jpg)
 
-*Figura: el enlace del correo abre `/sign-in/accept-invitation` en la Web Application `v3.2.0` con el nombre, el correo y el perfil de la invitación ya cargados; el invitado define su contraseña para crear su cuenta en el laboratorio y, desde `v3.3.0`, también su código de verificación personal de 6 dígitos (se tapó el correo).*
+*Figura: el enlace del correo abre `/sign-in/accept-invitation` en la Web Application `v3.3.0` desplegada, con el nombre, el correo y el perfil de la invitación ya cargados (aquí con los datos de ejemplo de una especialista QA de Laboratorios Andinos); el invitado define su contraseña y su código de verificación personal de 6 dígitos, que se pide en cada inicio de sesión (US06).*
 
 Video de navegación del producto: *(pendiente: lo graba Marcelo Angulo el 04/12/2026 con el nombre `upc-pre-202620-1asi0729-7742-IngesCompany-productnavigation-sprint-4`, recorriendo el Website, la Web Application y el Swagger UI en ese orden; se agrega aquí su enlace y los minutos de cada producto).*
 
@@ -2319,13 +2327,13 @@ En este Sprint se cambió la forma de desplegar los RESTful Web Services y la We
 1. **Imagen Docker del API en GitHub Container Registry.** Se agregó el workflow `docker-image.yml`, que en cada push a `develop` y en cada tag `v*` construye la imagen con el `Dockerfile` del proyecto y la publica como `ghcr.io/ingescompany/doofplus-platform:<versión>`. El paquete es público, así que Render la descarga sin credenciales.
 2. **Base de datos MySQL 8 en Aiven.** Se creó un servicio MySQL administrado con SSL obligatorio. Render se conecta con las variables `DATABASE_URL`, `DATABASE_PORT`, `DATABASE_NAME`, `DATABASE_USER` y `DATABASE_PASSWORD` del perfil `prod`, que no están en el repositorio.
 3. **Web Service en Render desde la imagen.** Se creó el servicio `doofplus-platform-api` (plan gratuito, región Oregón) a partir de la imagen de cada release, con las variables `JWT_SECRET`, la base de datos, `JAVA_TOOL_OPTIONS` y las del correo (`SENDGRID_API_KEY`, `SENDGRID_FROM_EMAIL` con un Single Sender verificado en SendGrid, `DOOFPLUS_TEAM_EMAIL` y `WEB_APPLICATION_URL`) y de la clave interna de Contact us (`DOOFPLUS_BACKOFFICE_KEY`). Se publicaron `v3.0.0`, `v3.1.0` (la raíz redirige a Swagger UI), `v3.1.1` (orígenes de CORS de la Web Application) `v3.2.0` (privilegio de la invitación), `v3.3.0` (liberación bloqueada con desviaciones sin disponer y pruebas de integración de Manufacturing) y `v3.4.0` (correos de invitación y de Contact us, límite de usuarios y bloqueo tras 5 intentos fallidos). Después se cargaron los datos de demostración y un año de historia con los scripts del equipo, para que las cuentas de prueba del README entren y vean datos.
-4. **Web Application en Firebase Hosting.** Se creó el proyecto `doofplus-webapp-open` y se publicaron las releases `v3.0.0`, `v3.1.0`, `v3.2.0` y `v3.3.0` con `npm run build` y `npx firebase-tools deploy --only hosting`; su `environment.ts` apunta al API 3.x.
+4. **Web Application en Firebase Hosting.** Se creó el proyecto `doofplus-webapp-open` y se publicaron las releases `v3.0.0`, `v3.1.0`, `v3.2.0`, `v3.3.0` y el hotfix `v3.3.1`, que hace que el navegador revalide cada archivo en cada visita para que una release nueva no se mezcle con las traducciones de la anterior guardadas en caché, con `npm run build` y `npx firebase-tools deploy --only hosting`; su `environment.ts` apunta al API 3.x.
 5. **Website en GitHub Pages.** El workflow `deploy.yml` publica `main` en cada push; se publicaron `v2.4.0`, `v2.4.1` y `v2.4.2`, que enlazan la Web Application y el Swagger UI nuevos.
 
 | Producto | Versión | Fecha | URL |
 |---|---|---|---|
 | Website | `v2.4.2` (antes `v2.4.0` y `v2.4.1`) | 01/12/2026 | https://ingescompany.github.io/doofplus-website/ |
-| Web Application | `v3.3.0` (antes `v1.4.1`, `v1.5.0`, `v3.0.0`, `v3.1.0` y `v3.2.0`) | 03/12/2026 | https://doofplus-webapp-open.web.app |
+| Web Application | `v3.3.1` (antes `v1.4.1`, `v1.5.0`, `v3.0.0`, `v3.1.0`, `v3.2.0` y `v3.3.0`) | 03/12/2026 | https://doofplus-webapp-open.web.app |
 | RESTful Web Services | `v3.4.0` (antes `v2.0.0`, `v2.0.1`, `v3.0.0`, `v3.1.0`, `v3.1.1`, `v3.2.0` y `v3.3.0`) | 03/12/2026 | https://doofplus-platform-api.onrender.com |
 
 ![GitHub Container Registry: imagen del API por versión](assets/img/chapter5/sprint4/sprint4-ghcr-image.jpg)
@@ -2359,7 +2367,7 @@ En el Sprint 4 participaron cinco integrantes, con la incorporación de Andre Qu
 
 | Team Member | GitHub Username | Website | Web Application | RESTful Web Services | Total |
 |---|---|:---:|:---:|:---:|:---:|
-| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 11 | 37 | 63 | 111 |
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 11 | 38 | 63 | 112 |
 | Rojas Ambicho, Nestor Daniel | danRO-20 | 0 | 7 | 23 | 30 |
 | Angulo Ramírez, Marcelo Martín | Zock2005 | 0 | 12 | 32 | 44 |
 | Flores Martinez, Ricardo Andres | Nitoryu2801 | 0 | 0 | 6 | 6 |
