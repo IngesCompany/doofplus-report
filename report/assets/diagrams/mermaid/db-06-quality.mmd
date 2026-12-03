@@ -15,7 +15,7 @@ erDiagram
     date changed_at
     text purpose
     text scope
-    text procedure
+    text procedure_text
     text revision_summary
     int review_cycle_months "12, 24"
   }
@@ -139,7 +139,7 @@ erDiagram
     varchar(10) status "DRAFT, BLOCKED, APPROVED"
     varchar(100) template
     varchar(100) format
-    date created_at
+    date created_on
   }
   collaboration_tasks {
     bigint id PK

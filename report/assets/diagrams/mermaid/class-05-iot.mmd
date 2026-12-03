@@ -11,46 +11,48 @@ classDiagram
     -String model
     -Facility location
     -CalibrationStatus calibrationStatus
-    -LocalDate calibrationDue
+    -String calibrationDue
     -String certificate
-    -LocalDate nextMaintenance
+    -String nextMaintenance
     -String maintenanceOwner
     -String workOrder
     -String healthNote
-    -List~CalibrationRecord~ calibrations
-    -List~MaintenanceRecord~ maintenances
     +Equipment(CreateEquipmentCommand command)
     +update(UpdateEquipmentCommand command) Equipment
-    +registerCalibration(LocalDate validUntil, String certificate) void
-    +registerMaintenance(String workOrder, LocalDate nextDueDate) void
+    +recordCalibration(String calibrationDue, String certificate) void
+    +recordMaintenance(String nextMaintenance, String maintenanceOwner, String workOrder) void
+    +isMaintenanceOverdue(LocalDate today) boolean
     +isFitForUse() boolean
   }
-  class CalibrationRecord {
+  class EquipmentCalibration {
     <<Entity>>
-    -Long id
-    -LocalDate calibratedAt
-    -LocalDate validUntil
-    -String certificate
+    +Long id
+    +Long equipmentId
+    +LocalDate calibrationDate
+    +String certificate
+    +String performedBy
+    +LocalDate calibrationDue
   }
-  class MaintenanceRecord {
+  class EquipmentMaintenance {
     <<Entity>>
-    -Long id
-    -LocalDate performedAt
-    -String workOrder
-    -String owner
-    -LocalDate nextDueDate
+    +Long id
+    +Long equipmentId
+    +LocalDate maintenanceDate
+    +String performedBy
+    +String workOrder
+    +LocalDate nextMaintenance
   }
   class Sensor {
     <<Aggregate Root>>
     -Long id
     -SensorCode code
     -DeviceId deviceId
-    -SensorType type
+    -String type
     -String unit
     -String equipmentCode
     -Double lowerLimit
     -Double upperLimit
-    -SensorStatus status
+    -String status
     -String assignedBatch
     +Sensor(CreateSensorCommand command)
     +update(UpdateSensorCommand command) Sensor
@@ -63,7 +65,7 @@ classDiagram
     -String sensorCode
     -String batchCode
     -Double value
-    -LocalDateTime recordedAt
+    -String recordedAt
     -String source
     +Reading(CreateReadingCommand command)
   }
@@ -74,18 +76,19 @@ classDiagram
     -String sensorCode
     -String equipmentCode
     -String batchCode
-    -AlertSeverity severity
-    -AlertStatus status
+    -String severity
+    -String status
     -String title
     -String detail
     -String acknowledgedBy
-    -LocalDateTime acknowledgedAt
+    -String acknowledgedAt
     -String responseNote
     -String linkedRecord
     +Alert(CreateAlertCommand command)
-    +acknowledge(String user, String responseNote) void
-    +linkRecord(String recordCode) void
-    +close() void
+    +fromOutOfRangeReading(Sensor sensor, Reading reading) Alert$
+    +update(UpdateAlertCommand command) Alert
+    +acknowledge(String acknowledgedBy, String responseNote) void
+    +linkRecord(String linkedRecord) void
   }
   class EquipmentCode {
     <<Value Object>>
@@ -105,7 +108,7 @@ classDiagram
   }
   class Facility {
     <<Value Object>>
-    +String value
+    +String location
   }
   class CalibrationStatus {
     <<enumeration>>
@@ -113,32 +116,18 @@ classDiagram
     DUE
     NOT_FIT
   }
-  class SensorType {
-    <<enumeration>>
-    TEMPERATURE
-    HUMIDITY
-    PRESSURE
-  }
-  class SensorStatus {
-    <<enumeration>>
-    ACTIVE
-    OFFLINE
-  }
-  class AlertSeverity {
-    <<enumeration>>
-    WARNING
-    CRITICAL
-  }
-  class AlertStatus {
-    <<enumeration>>
-    OPEN
-    ACKNOWLEDGED
-    UNDER_INVESTIGATION
-    CLOSED
+  class EquipmentCommandService {
+    <<interface>>
+    +handle(CreateEquipmentCommand command) Result~Equipment, ApplicationError~
+    +handle(UpdateEquipmentCommand command) Result~Equipment, ApplicationError~
+    +handle(RecordCalibrationCommand command) Result~EquipmentCalibration, ApplicationError~
+    +handle(RecordMaintenanceCommand command) Result~EquipmentMaintenance, ApplicationError~
+    +handle(DeleteEquipmentCommand command) Result~Equipment, ApplicationError~
   }
   class ReadingCommandService {
     <<interface>>
     +handle(CreateReadingCommand command) Result~Reading, ApplicationError~
+    +handle(RecordTelemetryCommand command) Result~Reading, ApplicationError~
   }
   class SensorCommandService {
     <<interface>>
@@ -150,35 +139,46 @@ classDiagram
     +handle(CreateAlertCommand command) Result~Alert, ApplicationError~
     +handle(UpdateAlertCommand command) Result~Alert, ApplicationError~
   }
+  class EquipmentRepository {
+    <<interface>>
+    +findByCode(EquipmentCode code) Optional~Equipment~
+    +existsByCode(EquipmentCode code) boolean
+  }
+  class EquipmentCalibrationRepository {
+    <<interface>>
+    +findAllByEquipmentId(Long equipmentId) List~EquipmentCalibration~
+  }
+  class EquipmentMaintenanceRepository {
+    <<interface>>
+    +findAllByEquipmentId(Long equipmentId) List~EquipmentMaintenance~
+  }
   class SensorRepository {
     <<interface>>
     +findByCode(SensorCode code) Optional~Sensor~
     +findByDeviceId(DeviceId deviceId) Optional~Sensor~
     +findAllByEquipmentCode(String equipmentCode) List~Sensor~
   }
-  class ExternalManufacturingService {
-    +isBatchInProgress(String batchCode) boolean
-  }
-  class NotificationService {
+  class AlertRepository {
     <<interface>>
-    +publishAlert(Alert alert) void
+    +findAllBySensorCode(String sensorCode) List~Alert~
+    +findAllByBatchCode(String batchCode) List~Alert~
   }
-  Equipment "1" *-- "0..*" CalibrationRecord : calibrations
-  Equipment "1" *-- "0..*" MaintenanceRecord : maintenances
+  Equipment "1" --> "0..*" EquipmentCalibration : history
+  Equipment "1" --> "0..*" EquipmentMaintenance : history
   Equipment *-- EquipmentCode : code
   Equipment *-- Facility : location
   Equipment --> CalibrationStatus : calibrationStatus
   Sensor "0..*" --> "1" Equipment : installedOn
   Sensor *-- SensorCode : code
   Sensor *-- DeviceId : deviceId
-  Sensor --> SensorType : type
-  Sensor --> SensorStatus : status
   Reading "0..*" --> "1" Sensor : emittedBy
   Alert "0..*" --> "1" Sensor : raisedBy
   Alert *-- AlertCode : code
-  Alert --> AlertSeverity : severity
-  Alert --> AlertStatus : status
-  ReadingCommandService ..> AlertCommandService : raisesAlert
-  ReadingCommandService ..> ExternalManufacturingService : uses
-  AlertCommandService ..> NotificationService : uses
+  ReadingCommandService ..> Alert : raises when out of range
+  EquipmentCommandService ..> EquipmentCalibrationRepository : records the history
+  EquipmentCommandService ..> EquipmentMaintenanceRepository : records the history
+  EquipmentRepository ..> Equipment : persists
+  EquipmentCalibrationRepository ..> EquipmentCalibration : persists
+  EquipmentMaintenanceRepository ..> EquipmentMaintenance : persists
   SensorRepository ..> Sensor : persists
+  AlertRepository ..> Alert : persists
