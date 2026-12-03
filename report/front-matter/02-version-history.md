@@ -128,5 +128,6 @@
 | 3.6.30 | 02/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulo IV (4.4.3): las descripciones de los mock-ups de IoT overview, Users & profiles y Subscriptions & payments coinciden con la Web Application (lecturas de ThingsBoard, estados Invited o Active, renovación con el pago del siguiente periodo). |
 | 3.6.31 | 02/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulo IV (4.6.2): la nota de alcance describe el código de verificación personal como lo maneja el código (se guarda con la cuenta; el registro desde la Web Application aún no lo pide). |
 | 3.6.32 | 02/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulo IV (4.7.1): el diagrama de clases y la descripción de Subscriptions & Payments incluyen el vencimiento de la suscripción al terminar el periodo pagado (`expireIfPeriodEnded` y `SubscriptionExpirationScheduler`). |
+| 3.6.33 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint 4: releases `v3.4.0` de los RESTful Web Services (correos de invitación y de Contact us con SendGrid, límite de usuarios del plan, clave interna para leer las consultas y bloqueo tras 5 intentos fallidos) y `v3.2.0` de la Web Application (aceptar una invitación y aviso de cuenta bloqueada) en 5.2.4.4, 5.2.4.6 y 5.2.4.7, con la captura de Render en la imagen `3.4.0`; tablas de commits y de colaboración actualizadas al 03/12/2026. |
 
 ---

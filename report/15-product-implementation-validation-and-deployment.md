@@ -1910,13 +1910,13 @@ El objetivo principal del Sprint 4 es cerrar el ciclo de calidad de un lote en l
 
 En el Sprint 4 se trabajó en los tres productos siguiendo GitFlow: una rama `feature/` por cambio, unida a `develop` con `--no-ff`, y ramas `release/` y `hotfix/` unidas a `main` y a `develop` con su tag. Los principales avances fueron:
 
-- **RESTful Web Services:** rutas con sustantivos en plural (`v2.0.0`), seguridad del sign-up y del JWT (`v2.0.1`), el rechazo de una orden de producción, el evento de incidencia y la desviación que abre en Quality, las reglas de cierre de una desviación, las fachadas ACL de Manufacturing, Organizations, Subscriptions y Quality, el historial de calibraciones y mantenimientos, las reglas de Subscriptions con el modo de pruebas de Niubiz, el servicio de correo con SendGrid, los ejemplos de request en OpenAPI (`v3.0.0` y `v3.1.0`), el privilegio de la invitación (`v3.2.0`) y, en `develop`, la liberación bloqueada con desviaciones sin disponer y las pruebas de integración de Manufacturing.
-- **Web Application:** el retiro de la Fake API, el rechazo de órdenes, el historial de equipos, los indicadores de calidad de los últimos 12 meses, el registro con el plan elegido en el Website y el footer con la columna para desarrolladores (`v1.5.0` y `v3.0.0`), y en `v3.1.0` el reintento de los planes mientras el API inicia, la liberación registrada en la auditoría solo cuando el API la acepta y los textos sin correos que el producto no envía.
+- **RESTful Web Services:** rutas con sustantivos en plural (`v2.0.0`), seguridad del sign-up y del JWT (`v2.0.1`), el rechazo de una orden de producción, el evento de incidencia y la desviación que abre en Quality, las reglas de cierre de una desviación, las fachadas ACL de Manufacturing, Organizations, Subscriptions y Quality, el historial de calibraciones y mantenimientos, las reglas de Subscriptions con el modo de pruebas de Niubiz, el servicio de correo con SendGrid, los ejemplos de request en OpenAPI (`v3.0.0` y `v3.1.0`), el privilegio de la invitación (`v3.2.0`), la liberación bloqueada con desviaciones sin disponer y las pruebas de integración de Manufacturing (`v3.3.0`), y en `v3.4.0` el correo de invitación con SendGrid, el límite de usuarios del plan, el correo al equipo por cada consulta de Contact us, la clave interna para leer esas consultas y el bloqueo de la cuenta tras 5 intentos fallidos.
+- **Web Application:** el retiro de la Fake API, el rechazo de órdenes, el historial de equipos, los indicadores de calidad de los últimos 12 meses, el registro con el plan elegido en el Website y el footer con la columna para desarrolladores (`v1.5.0` y `v3.0.0`), y en `v3.1.0` el reintento de los planes mientras el API inicia, la liberación registrada en la auditoría solo cuando el API la acepta y los textos sin correos que el producto no envía, y en `v3.2.0` la pantalla para aceptar una invitación, el límite de usuarios del plan en el formulario de invitación y el aviso de cuenta bloqueada al iniciar sesión.
 - **Website:** los botones de cada plan, que abren el registro con el plan y el ciclo elegidos, y la columna para desarrolladores con el Swagger UI del API (`v2.4.0`, `v2.4.1` y `v2.4.2`).
 
 Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/2026, en orden cronológico; la columna Branch indica la rama `feature/`, `release/` o `hotfix/` que llevó cada commit a `develop`.
 
-**Website** (15 commits)
+**Website** (18 commits)
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |------------|--------|-----------|----------------|---------------------|---------------------|
@@ -1935,8 +1935,11 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-website | hotfix/v2.4.2 | `7894498` | fix(config): open the web application deployed on firebase hosting at its new url | — | 01/12/2026 |
 | IngesCompany/doofplus-website | hotfix/v2.4.2 | `6554fef` | chore(release): prepare version 2.4.2 | — | 01/12/2026 |
 | IngesCompany/doofplus-website | develop | `45c7694` | Merge branch 'hotfix/v2.4.2' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-website | feature/team-andre | `eb01d12` | feat(team): add andre quispe to the team section | — | 03/12/2026 |
+| IngesCompany/doofplus-website | feature/team-andre | `796e7ee` | docs(changelog): add the new team member | — | 03/12/2026 |
+| IngesCompany/doofplus-website | develop | `caaeb3a` | Merge branch 'feature/team-andre' into develop | — | 03/12/2026 |
 
-**Web Application** (73 commits)
+**Web Application** (86 commits)
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |------------|--------|-----------|----------------|---------------------|---------------------|
@@ -2013,8 +2016,21 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-web-application | develop | `9edb935` | Merge branch 'feature/honest-screens' into develop | — | 02/12/2026 |
 | IngesCompany/doofplus-web-application | release/3.1.0 | `b7f1e26` | chore(release): bump version to 3.1.0 | — | 02/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `3eaed59` | Merge branch 'release/3.1.0' into develop | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | feature/administration-review | `83e0324` | fix(iam): fix selected profile panel and filter users by organization | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | feature/administration-review | `f398b97` | fix(organizations): use valid profile areas and align access review count | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | feature/accept-invitation | `6111b9a` | feat(iam): add the accept invitation view to create the account of an invited member | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | feature/accept-invitation | `b4f4003` | fix(i18n): stop promising emails that the platform does not send | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | feature/accept-invitation | `b7ed22d` | docs(changelog): add the accept invitation view | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `121feb0` | Merge branch 'feature/accept-invitation' into develop | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `c05c7f5` | Merge branch 'feature/administration-review' into develop | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | feature/invitation-limit-and-lockout | `bddc52c` | feat(iam): show that the account is locked after five failed sign-in attempts | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | feature/invitation-limit-and-lockout | `9167cdb` | fix(iam): show the user limit of the plan and drop the fixed invitation expiry | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | feature/invitation-limit-and-lockout | `d11796d` | docs(changelog): note the accept invitation, account lock and administration changes | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `d33115e` | Merge branch 'feature/invitation-limit-and-lockout' into develop | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | release/3.2.0 | `72a7a48` | chore(release): bump version to 3.2.0 | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `2688325` | Merge branch 'release/3.2.0' into develop | — | 03/12/2026 |
 
-**RESTful Web Services** (170 commits)
+**RESTful Web Services** (184 commits)
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |------------|--------|-----------|----------------|---------------------|---------------------|
@@ -2188,6 +2204,20 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-platform | develop | `4d8e615` | Merge branch 'feature/subscription-expiration' into develop | — | 02/12/2026 |
 | IngesCompany/doofplus-platform | feature/remove-empty-facade-test | `0919a35` | chore(organizations): remove the empty facade test file from the main sources | — | 02/12/2026 |
 | IngesCompany/doofplus-platform | develop | `72c61d4` | Merge branch 'feature/remove-empty-facade-test' into develop | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | feature/invitation-and-contact-emails | `6059fbe` | feat(iam): email the invitation link to the invited member | — | 03/12/2026 |
+| IngesCompany/doofplus-platform | feature/invitation-and-contact-emails | `cecb69b` | feat(iam): stop inviting members beyond the user limit of the plan | — | 03/12/2026 |
+| IngesCompany/doofplus-platform | feature/invitation-and-contact-emails | `fdfb230` | feat(organizations): email new contact inquiries to the doofplus team | — | 03/12/2026 |
+| IngesCompany/doofplus-platform | feature/invitation-and-contact-emails | `a7f2035` | feat(organizations): read the contact inquiries only with the internal api key | — | 03/12/2026 |
+| IngesCompany/doofplus-platform | feature/invitation-and-contact-emails | `00eaec9` | test(iam): cover the invitation email | — | 03/12/2026 |
+| IngesCompany/doofplus-platform | feature/invitation-and-contact-emails | `f578f2b` | test(organizations): cover the contact inquiry email and the internal api key | — | 03/12/2026 |
+| IngesCompany/doofplus-platform | feature/invitation-and-contact-emails | `f8c2bff` | docs(changelog): add the invitation and contact inquiry emails | — | 03/12/2026 |
+| IngesCompany/doofplus-platform | develop | `d9d5f8c` | Merge branch 'feature/invitation-and-contact-emails' into develop | — | 03/12/2026 |
+| IngesCompany/doofplus-platform | feature/sign-in-lockout | `47c69cb` | feat(iam): lock an account for 15 minutes after five failed sign-in attempts | — | 03/12/2026 |
+| IngesCompany/doofplus-platform | feature/sign-in-lockout | `0a74f0a` | test(iam): cover the lock of an account after failed sign-in attempts | — | 03/12/2026 |
+| IngesCompany/doofplus-platform | feature/sign-in-lockout | `38ef720` | docs(changelog): add the lock of an account after failed sign-in attempts | — | 03/12/2026 |
+| IngesCompany/doofplus-platform | develop | `c87f65d` | Merge branch 'feature/sign-in-lockout' into develop | — | 03/12/2026 |
+| IngesCompany/doofplus-platform | release/3.4.0 | `16641a6` | chore(release): bump version to 3.4.0 | — | 03/12/2026 |
+| IngesCompany/doofplus-platform | develop | `fee40f4` | Merge branch 'release/3.4.0' into develop | — | 03/12/2026 |
 
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
@@ -2239,7 +2269,7 @@ Video de navegación del producto: *(pendiente: lo graba Marcelo Angulo el 04/12
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
-En este Sprint la documentación de los RESTful Web Services quedó completa en OpenAPI (springdoc-openapi) y Swagger UI: cada uno de los 61 requests con body documenta un ejemplo en cada campo, tomado de los datos de demostración y probado contra el API, para que Swagger UI llene un request válido; la raíz del API redirige a Swagger UI y el servidor de la especificación usa HTTPS detrás del proxy de Render. La versión desplegada es la `v3.2.0`, en https://doofplus-platform-api.onrender.com (especificación en `/v3/api-docs`), con 90 rutas y 134 operaciones; las rutas de una suscripción responden 403 si quien llama no es el administrador de su laboratorio. La siguiente tabla documenta los endpoints nuevos o cambiados en este Sprint; el resto se mantiene como en 5.2.3.6, sin `POST /plans` ni las rutas `/activations` y `/renewals` de Subscriptions, que se retiraron porque solo el pago activa o renueva una suscripción.
+En este Sprint la documentación de los RESTful Web Services quedó completa en OpenAPI (springdoc-openapi) y Swagger UI: cada uno de los 61 requests con body documenta un ejemplo en cada campo, tomado de los datos de demostración y probado contra el API, para que Swagger UI llene un request válido; la raíz del API redirige a Swagger UI y el servidor de la especificación usa HTTPS detrás del proxy de Render. La versión desplegada es la `v3.4.0`, en https://doofplus-platform-api.onrender.com (especificación en `/v3/api-docs`), con 90 rutas y 134 operaciones; las rutas de una suscripción responden 403 si quien llama no es el administrador de su laboratorio. La siguiente tabla documenta los endpoints nuevos o cambiados en este Sprint; el resto se mantiene como en 5.2.3.6, sin `POST /plans` ni las rutas `/activations` y `/renewals` de Subscriptions, que se retiraron porque solo el pago activa o renueva una suscripción.
 
 | Endpoint | Verbo HTTP | Sintaxis | Parámetros | Response | URL documentación |
 |---|---|---|---|---|---|
@@ -2248,9 +2278,12 @@ En este Sprint la documentación de los RESTful Web Services quedó completa en 
 | `/equipment` | POST | `/api/v1/equipment/{equipmentId}/calibrations` | `equipmentId` (path); body con `calibrationDate`, `certificate`, `performedBy` y `calibrationDue` | 201: la calibración registrada. 400 si faltan datos; 404 si el equipo no existe. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Equipment/recordCalibration |
 | `/equipment` | GET | `/api/v1/equipment/{equipmentId}/maintenances` | `equipmentId` (path) | 200: lista de mantenimientos (`maintenanceDate`, `workOrder`, `performedBy`, `nextMaintenance`). 404 si el equipo no existe. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Equipment/getMaintenances |
 | `/equipment` | POST | `/api/v1/equipment/{equipmentId}/maintenances` | `equipmentId` (path); body con `maintenanceDate`, `performedBy`, `workOrder` y `nextMaintenance` | 201: el mantenimiento registrado; el equipo recalcula `maintenanceOverdue`. 400 si faltan datos; 404 si el equipo no existe. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Equipment/recordMaintenance |
-| `/production-batches` | POST | `/api/v1/production-batches/{batchId}/distribution-releases` | `batchId` (path); body `{"releasedBy": "Lucía Paredes"}` | 200: el lote `RELEASED`. 409 si la liberación no fue solicitada; 422 «A batch with deviations that Quality has not dispositioned cannot be released» si tiene una desviación `OPEN` o `SUBMITTED` (en `develop`, próxima versión). | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Production%20Batches/releaseBatch |
+| `/production-batches` | POST | `/api/v1/production-batches/{batchId}/distribution-releases` | `batchId` (path); body `{"releasedBy": "Lucía Paredes"}` | 200: el lote `RELEASED`. 409 si la liberación no fue solicitada; 422 «A batch with deviations that Quality has not dispositioned cannot be released» si tiene una desviación `OPEN` o `SUBMITTED` (desde `v3.3.0`). | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Production%20Batches/releaseBatch |
 | `/deviations` | PUT | `/api/v1/deviations/{deviationId}` | `deviationId` (path); body de la desviación con `status` `CLOSED`, `rootCause` y `capaCode` | 200: la desviación cerrada. 422 si se cierra sin causa raíz, o si es mayor o crítica y no tiene CAPA; 409 si se intenta reabrir una desviación cerrada. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Deviations/updateDeviation |
-| `/invitations` | POST | `/api/v1/invitations` | body con `organizationId`, `fullName`, `email`, `role`, `facility`, `note` y `privilege` (opcional) | 201: la invitación `PENDING` con su privilegio. 400 si el privilegio no existe o es `qa-release` para un rol que no es de Calidad; 403 si no es el administrador; 409 si el correo ya tiene cuenta o invitación. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Invitations/sendInvitation |
+| `/invitations` | POST | `/api/v1/invitations` | body con `organizationId`, `fullName`, `email`, `role`, `facility`, `note` y `privilege` (opcional) | 201: la invitación `PENDING` con su privilegio; el invitado recibe un correo con el enlace a `/sign-in/accept-invitation`. 400 si el privilegio no existe o es `qa-release` para un rol que no es de Calidad; 403 si no es el administrador; 409 si el correo ya tiene cuenta o invitación; 422 `iam.invitation.error.userLimitReached` si el laboratorio llegó al límite de usuarios de su plan. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Invitations/sendInvitation |
+| `/authentication` | POST | `/api/v1/authentication/sign-in` | body `{"email": "...", "password": "...", "twoFactorCode": "..."}` | 200: el usuario y su token. 401 con `details` `invalid-credentials`, `two-factor-required`, `invalid-two-factor-code` o `account-locked`: cinco contraseñas o códigos errados seguidos bloquean la cuenta 15 minutos (US06). | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Authentication/signIn |
+| `/contact-inquiries` | POST | `/api/v1/contact-inquiries` | body con `fullName`, `email` y `message` (formulario Contact us del Website) | 201: la consulta registrada; se envía un correo al equipo de DoofPlus con sus datos. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Contact%20Inquiries/sendContactInquiry |
+| `/contact-inquiries` | GET | `/api/v1/contact-inquiries` | header `X-Api-Key` con la clave interna del equipo | 200: las consultas recibidas. 401 si falta la clave o no es válida; sin clave configurada en el servidor siempre responde 401. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Contact%20Inquiries/getAllContactInquiries |
 | `/subscriptions` | POST | `/api/v1/subscriptions/{id}/payments` | `id` (path); body `{"cardToken": "..."}` | 200: el pago aprobado y la suscripción `ACTIVE` (en modo de pruebas, sin credenciales del comercio). 403 si no es el administrador de su laboratorio; 422 si el pago es rechazado. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Subscriptions/paySubscription |
 | `/plans` | GET | `/api/v1/plans` | — | 200: el catálogo fijo de planes (Standard Lab y Enterprise), que la plataforma carga al arrancar; ya no existe `POST /plans`. | https://doofplus-platform-api.onrender.com/swagger-ui/index.html#/Plans/getAllPlans |
 
@@ -2273,15 +2306,15 @@ En este Sprint se cambió la forma de desplegar los RESTful Web Services y la We
 
 1. **Imagen Docker del API en GitHub Container Registry.** Se agregó el workflow `docker-image.yml`, que en cada push a `develop` y en cada tag `v*` construye la imagen con el `Dockerfile` del proyecto y la publica como `ghcr.io/ingescompany/doofplus-platform:<versión>`. El paquete es público, así que Render la descarga sin credenciales.
 2. **Base de datos MySQL 8 en Aiven.** Se creó un servicio MySQL administrado con SSL obligatorio. Render se conecta con las variables `DATABASE_URL`, `DATABASE_PORT`, `DATABASE_NAME`, `DATABASE_USER` y `DATABASE_PASSWORD` del perfil `prod`, que no están en el repositorio.
-3. **Web Service en Render desde la imagen.** Se creó el servicio `doofplus-platform-api` (plan gratuito, región Oregón) a partir de la imagen de cada release, con las variables `JWT_SECRET`, la base de datos y `JAVA_TOOL_OPTIONS`. Se publicaron `v3.0.0`, `v3.1.0` (la raíz redirige a Swagger UI), `v3.1.1` (orígenes de CORS de la Web Application) `v3.2.0` (privilegio de la invitación) y `v3.3.0` (liberación bloqueada con desviaciones sin disponer y pruebas de integración de Manufacturing). Después se cargaron los datos de demostración y un año de historia con los scripts del equipo, para que las cuentas de prueba del README entren y vean datos.
-4. **Web Application en Firebase Hosting.** Se creó el proyecto `doofplus-webapp-open` y se publicaron las releases `v3.0.0` y `v3.1.0` con `npm run build` y `npx firebase-tools deploy --only hosting`; su `environment.ts` apunta al API 3.x.
+3. **Web Service en Render desde la imagen.** Se creó el servicio `doofplus-platform-api` (plan gratuito, región Oregón) a partir de la imagen de cada release, con las variables `JWT_SECRET`, la base de datos, `JAVA_TOOL_OPTIONS` y las del correo (`SENDGRID_API_KEY`, `SENDGRID_FROM_EMAIL` con un Single Sender verificado en SendGrid, `DOOFPLUS_TEAM_EMAIL` y `WEB_APPLICATION_URL`) y de la clave interna de Contact us (`DOOFPLUS_BACKOFFICE_KEY`). Se publicaron `v3.0.0`, `v3.1.0` (la raíz redirige a Swagger UI), `v3.1.1` (orígenes de CORS de la Web Application) `v3.2.0` (privilegio de la invitación), `v3.3.0` (liberación bloqueada con desviaciones sin disponer y pruebas de integración de Manufacturing) y `v3.4.0` (correos de invitación y de Contact us, límite de usuarios y bloqueo tras 5 intentos fallidos). Después se cargaron los datos de demostración y un año de historia con los scripts del equipo, para que las cuentas de prueba del README entren y vean datos.
+4. **Web Application en Firebase Hosting.** Se creó el proyecto `doofplus-webapp-open` y se publicaron las releases `v3.0.0`, `v3.1.0` y `v3.2.0` con `npm run build` y `npx firebase-tools deploy --only hosting`; su `environment.ts` apunta al API 3.x.
 5. **Website en GitHub Pages.** El workflow `deploy.yml` publica `main` en cada push; se publicaron `v2.4.0`, `v2.4.1` y `v2.4.2`, que enlazan la Web Application y el Swagger UI nuevos.
 
 | Producto | Versión | Fecha | URL |
 |---|---|---|---|
 | Website | `v2.4.2` (antes `v2.4.0` y `v2.4.1`) | 01/12/2026 | https://ingescompany.github.io/doofplus-website/ |
-| Web Application | `v3.1.0` (antes `v1.4.1`, `v1.5.0` y `v3.0.0`) | 02/12/2026 | https://doofplus-webapp-open.web.app |
-| RESTful Web Services | `v3.3.0` (antes `v2.0.0`, `v2.0.1`, `v3.0.0`, `v3.1.0`, `v3.1.1` y `v3.2.0`) | 02/12/2026 | https://doofplus-platform-api.onrender.com |
+| Web Application | `v3.2.0` (antes `v1.4.1`, `v1.5.0`, `v3.0.0` y `v3.1.0`) | 03/12/2026 | https://doofplus-webapp-open.web.app |
+| RESTful Web Services | `v3.4.0` (antes `v2.0.0`, `v2.0.1`, `v3.0.0`, `v3.1.0`, `v3.1.1`, `v3.2.0` y `v3.3.0`) | 03/12/2026 | https://doofplus-platform-api.onrender.com |
 
 ![GitHub Container Registry: imagen del API por versión](assets/img/chapter5/sprint4/sprint4-ghcr-image.jpg)
 
@@ -2299,9 +2332,9 @@ En este Sprint se cambió la forma de desplegar los RESTful Web Services y la We
 
 *Figura: la Web Application publicada en https://doofplus-webapp-open.web.app.*
 
-![Render: Web Service del API desde la imagen 3.3.0](assets/img/chapter5/sprint4/sprint4-render-service.jpg)
+![Render: Web Service del API desde la imagen 3.4.0](assets/img/chapter5/sprint4/sprint4-render-service.jpg)
 
-*Figura: el Web Service `doofplus-platform-api` en Render, en estado Live con la imagen `3.3.0`; cada deploy se dispara al cambiar el tag de la imagen o una variable de entorno.*
+*Figura: el Web Service `doofplus-platform-api` en Render, en estado Live con la imagen `3.4.0` (deploy «Image updated»); cada deploy se dispara al cambiar el tag de la imagen o una variable de entorno.*
 
 ![Aiven: base de datos MySQL del API](assets/img/chapter5/sprint4/sprint4-aiven-mysql.jpg)
 
@@ -2314,11 +2347,11 @@ En el Sprint 4 participaron cinco integrantes, con la incorporación de Andre Qu
 
 | Team Member | GitHub Username | Website | Web Application | RESTful Web Services | Total |
 |---|---|:---:|:---:|:---:|:---:|
-| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 9 | 31 | 59 | 99 |
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 11 | 35 | 63 | 109 |
 | Rojas Ambicho, Nestor Daniel | danRO-20 | 0 | 7 | 23 | 30 |
 | Angulo Ramírez, Marcelo Martín | Zock2005 | 0 | 12 | 32 | 44 |
 | Flores Martinez, Ricardo Andres | Nitoryu2801 | 0 | 0 | 6 | 6 |
-| Quispe Almonacid, Andre Sebastian | Seb2920 | 0 | 3 | 2 | 5 |
+| Quispe Almonacid, Andre Sebastian | Seb2920 | 0 | 8 | 9 | 17 |
 
 - **Website:** https://github.com/IngesCompany/doofplus-website/graphs/contributors y https://github.com/IngesCompany/doofplus-website/network
 - **Web Application:** https://github.com/IngesCompany/doofplus-web-application/graphs/contributors y https://github.com/IngesCompany/doofplus-web-application/network
