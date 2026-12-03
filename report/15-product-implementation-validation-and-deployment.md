@@ -1911,7 +1911,7 @@ El objetivo principal del Sprint 4 es cerrar el ciclo de calidad de un lote en l
 En el Sprint 4 se trabajó en los tres productos siguiendo GitFlow: una rama `feature/` por cambio, unida a `develop` con `--no-ff`, y ramas `release/` y `hotfix/` unidas a `main` y a `develop` con su tag. Los principales avances fueron:
 
 - **RESTful Web Services:** rutas con sustantivos en plural (`v2.0.0`), seguridad del sign-up y del JWT (`v2.0.1`), el rechazo de una orden de producción, el evento de incidencia y la desviación que abre en Quality, las reglas de cierre de una desviación, las fachadas ACL de Manufacturing, Organizations, Subscriptions y Quality, el historial de calibraciones y mantenimientos, las reglas de Subscriptions con el modo de pruebas de Niubiz, el servicio de correo con SendGrid, los ejemplos de request en OpenAPI (`v3.0.0` y `v3.1.0`), el privilegio de la invitación (`v3.2.0`) y, en `develop`, la liberación bloqueada con desviaciones sin disponer y las pruebas de integración de Manufacturing.
-- **Web Application:** el retiro de la Fake API, el rechazo de órdenes, el historial de equipos, los indicadores de calidad de los últimos 12 meses, el registro con el plan elegido en el Website y el footer con la columna para desarrolladores (`v1.5.0` y `v3.0.0`).
+- **Web Application:** el retiro de la Fake API, el rechazo de órdenes, el historial de equipos, los indicadores de calidad de los últimos 12 meses, el registro con el plan elegido en el Website y el footer con la columna para desarrolladores (`v1.5.0` y `v3.0.0`), y en `v3.1.0` el reintento de los planes mientras el API inicia, la liberación registrada en la auditoría solo cuando el API la acepta y los textos sin correos que el producto no envía.
 - **Website:** los botones de cada plan, que abren el registro con el plan y el ciclo elegidos, y la columna para desarrolladores con el Swagger UI del API (`v2.4.0`, `v2.4.1` y `v2.4.2`).
 
 Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/2026, en orden cronológico; la columna Branch indica la rama `feature/`, `release/` o `hotfix/` que llevó cada commit a `develop`.
@@ -1936,7 +1936,7 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-website | hotfix/v2.4.2 | `6554fef` | chore(release): prepare version 2.4.2 | — | 01/12/2026 |
 | IngesCompany/doofplus-website | develop | `45c7694` | Merge branch 'hotfix/v2.4.2' into develop | — | 01/12/2026 |
 
-**Web Application** (58 commits)
+**Web Application** (73 commits)
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |------------|--------|-----------|----------------|---------------------|---------------------|
@@ -1998,8 +1998,23 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-web-application | develop | `3c2633f` | Merge branch 'release/3.0.0' into develop | — | 01/12/2026 |
 | IngesCompany/doofplus-web-application | feature/readme-firebase-url | `b65c383` | docs(readme): publish the web application on the doofplus-webapp-open firebase project | — | 01/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `f5ddf6a` | Merge branch 'feature/readme-firebase-url' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | feature/subscription-renewal-texts | `45cbba3` | fix(subscriptions): say that the subscription renews with the payment of the next period | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | feature/subscription-renewal-texts | `d45a6d2` | docs(changelog): note the renewal texts of the subscription | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `13ae413` | Merge branch 'feature/subscription-renewal-texts' into develop | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | feature/two-factor-texts | `ca28838` | fix(iam): describe the personal verification code in the sign-in and users texts | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `2caf1f8` | Merge branch 'feature/two-factor-texts' into develop | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | feature/two-factor-titles | `d762410` | fix(iam): describe the personal verification code in the users and overview cards | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `e32f691` | Merge branch 'feature/two-factor-titles' into develop | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | feature/honest-screens | `fe6a53f` | fix(i18n): describe activation by payment and the personal verification code without promised emails | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | feature/honest-screens | `36e03a5` | fix(organizations): retry loading the plans while the platform starts in the registration | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | feature/honest-screens | `9383c08` | fix(quality): log the batch release only after the platform releases the batch | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | feature/honest-screens | `98ea9d8` | fix(overview): remove the fixed shift handover and access review counts | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | feature/honest-screens | `c1f665d` | docs(changelog): note the registration, release and overview fixes | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `9edb935` | Merge branch 'feature/honest-screens' into develop | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | release/3.1.0 | `b7f1e26` | chore(release): bump version to 3.1.0 | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `3eaed59` | Merge branch 'release/3.1.0' into develop | — | 02/12/2026 |
 
-**RESTful Web Services** (164 commits)
+**RESTful Web Services** (170 commits)
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |------------|--------|-----------|----------------|---------------------|---------------------|
@@ -2167,6 +2182,12 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-platform | feature/manufacturing-integration-tests | `2f33220` | test(manufacturing): cover the endpoints of products, formulas, orders, batches and lots with integration tests | — | 02/12/2026 |
 | IngesCompany/doofplus-platform | feature/manufacturing-integration-tests | `282915a` | docs(changelog): add the integration tests of manufacturing | — | 02/12/2026 |
 | IngesCompany/doofplus-platform | develop | `c083aee` | Merge branch 'feature/manufacturing-integration-tests' into develop | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | release/3.3.0 | `2ad0d14` | chore(release): bump version to 3.3.0 | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | develop | `95eb213` | Merge branch 'release/3.3.0' into develop | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | feature/subscription-expiration | `9a0b4b1` | feat(subscriptions): expire subscriptions when the paid period ends | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | develop | `4d8e615` | Merge branch 'feature/subscription-expiration' into develop | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | feature/remove-empty-facade-test | `0919a35` | chore(organizations): remove the empty facade test file from the main sources | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | develop | `72c61d4` | Merge branch 'feature/remove-empty-facade-test' into develop | — | 02/12/2026 |
 
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
@@ -2252,15 +2273,15 @@ En este Sprint se cambió la forma de desplegar los RESTful Web Services y la We
 
 1. **Imagen Docker del API en GitHub Container Registry.** Se agregó el workflow `docker-image.yml`, que en cada push a `develop` y en cada tag `v*` construye la imagen con el `Dockerfile` del proyecto y la publica como `ghcr.io/ingescompany/doofplus-platform:<versión>`. El paquete es público, así que Render la descarga sin credenciales.
 2. **Base de datos MySQL 8 en Aiven.** Se creó un servicio MySQL administrado con SSL obligatorio. Render se conecta con las variables `DATABASE_URL`, `DATABASE_PORT`, `DATABASE_NAME`, `DATABASE_USER` y `DATABASE_PASSWORD` del perfil `prod`, que no están en el repositorio.
-3. **Web Service en Render desde la imagen.** Se creó el servicio `doofplus-platform-api` (plan gratuito, región Oregón) a partir de la imagen de cada release, con las variables `JWT_SECRET`, la base de datos y `JAVA_TOOL_OPTIONS`. Se publicaron `v3.0.0`, `v3.1.0` (la raíz redirige a Swagger UI), `v3.1.1` (orígenes de CORS de la Web Application) y `v3.2.0` (privilegio de la invitación). Después se cargaron los datos de demostración y un año de historia con los scripts del equipo, para que las cuentas de prueba del README entren y vean datos.
-4. **Web Application en Firebase Hosting.** Se creó el proyecto `doofplus-webapp-open` y se publicó la release `v3.0.0` con `npm run build` y `npx firebase-tools deploy --only hosting`; su `environment.ts` apunta al API 3.x.
+3. **Web Service en Render desde la imagen.** Se creó el servicio `doofplus-platform-api` (plan gratuito, región Oregón) a partir de la imagen de cada release, con las variables `JWT_SECRET`, la base de datos y `JAVA_TOOL_OPTIONS`. Se publicaron `v3.0.0`, `v3.1.0` (la raíz redirige a Swagger UI), `v3.1.1` (orígenes de CORS de la Web Application) `v3.2.0` (privilegio de la invitación) y `v3.3.0` (liberación bloqueada con desviaciones sin disponer y pruebas de integración de Manufacturing). Después se cargaron los datos de demostración y un año de historia con los scripts del equipo, para que las cuentas de prueba del README entren y vean datos.
+4. **Web Application en Firebase Hosting.** Se creó el proyecto `doofplus-webapp-open` y se publicaron las releases `v3.0.0` y `v3.1.0` con `npm run build` y `npx firebase-tools deploy --only hosting`; su `environment.ts` apunta al API 3.x.
 5. **Website en GitHub Pages.** El workflow `deploy.yml` publica `main` en cada push; se publicaron `v2.4.0`, `v2.4.1` y `v2.4.2`, que enlazan la Web Application y el Swagger UI nuevos.
 
 | Producto | Versión | Fecha | URL |
 |---|---|---|---|
 | Website | `v2.4.2` (antes `v2.4.0` y `v2.4.1`) | 01/12/2026 | https://ingescompany.github.io/doofplus-website/ |
-| Web Application | `v3.0.0` (antes `v1.4.1` y `v1.5.0`) | 01/12/2026 | https://doofplus-webapp-open.web.app |
-| RESTful Web Services | `v3.2.0` (antes `v2.0.0`, `v2.0.1`, `v3.0.0`, `v3.1.0` y `v3.1.1`) | 02/12/2026 | https://doofplus-platform-api.onrender.com |
+| Web Application | `v3.1.0` (antes `v1.4.1`, `v1.5.0` y `v3.0.0`) | 02/12/2026 | https://doofplus-webapp-open.web.app |
+| RESTful Web Services | `v3.3.0` (antes `v2.0.0`, `v2.0.1`, `v3.0.0`, `v3.1.0`, `v3.1.1` y `v3.2.0`) | 02/12/2026 | https://doofplus-platform-api.onrender.com |
 
 ![GitHub Container Registry: imagen del API por versión](assets/img/chapter5/sprint4/sprint4-ghcr-image.jpg)
 
@@ -2268,7 +2289,7 @@ En este Sprint se cambió la forma de desplegar los RESTful Web Services y la We
 
 ![GitHub Actions: construcción de la imagen del API](assets/img/chapter5/sprint4/sprint4-actions-docker-image.jpg)
 
-*Figura: ejecuciones del workflow «Docker image» para `develop` y para los tags `v3.1.1` y `v3.2.0`.*
+*Figura: ejecuciones del workflow «Docker image» para `develop` y para los tags de release del API.*
 
 ![GitHub Actions: despliegue del Website en GitHub Pages](assets/img/chapter5/sprint4/sprint4-actions-website-pages.jpg)
 
@@ -2276,9 +2297,15 @@ En este Sprint se cambió la forma de desplegar los RESTful Web Services y la We
 
 ![Firebase Hosting: Web Application desplegada](assets/img/chapter5/sprint4/sprint4-webapp-firebase.jpg)
 
-*Figura: la Web Application `v3.0.0` publicada en https://doofplus-webapp-open.web.app.*
+*Figura: la Web Application publicada en https://doofplus-webapp-open.web.app.*
 
-*(Pendiente: capturas del servicio en Render y de la base en Aiven, tomadas por Rodolfo Zavaleta desde su cuenta, sin mostrar credenciales.)*
+![Render: Web Service del API desde la imagen 3.3.0](assets/img/chapter5/sprint4/sprint4-render-service.jpg)
+
+*Figura: el Web Service `doofplus-platform-api` en Render, en estado Live con la imagen `3.3.0`; cada deploy se dispara al cambiar el tag de la imagen o una variable de entorno.*
+
+![Aiven: base de datos MySQL del API](assets/img/chapter5/sprint4/sprint4-aiven-mysql.jpg)
+
+*Figura: el servicio `doofplus-mysql` (MySQL, plan Developer-1) en Aiven, en estado Running, al que se conecta el API desplegado en Render.*
 
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
@@ -2287,8 +2314,8 @@ En el Sprint 4 participaron cinco integrantes, con la incorporación de Andre Qu
 
 | Team Member | GitHub Username | Website | Web Application | RESTful Web Services | Total |
 |---|---|:---:|:---:|:---:|:---:|
-| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 9 | 25 | 58 | 92 |
-| Rojas Ambicho, Nestor Daniel | danRO-20 | 0 | 3 | 21 | 24 |
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 9 | 31 | 59 | 99 |
+| Rojas Ambicho, Nestor Daniel | danRO-20 | 0 | 7 | 23 | 30 |
 | Angulo Ramírez, Marcelo Martín | Zock2005 | 0 | 12 | 32 | 44 |
 | Flores Martinez, Ricardo Andres | Nitoryu2801 | 0 | 0 | 6 | 6 |
 | Quispe Almonacid, Andre Sebastian | Seb2920 | 0 | 3 | 2 | 5 |
