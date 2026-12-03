@@ -159,7 +159,6 @@ workspace "DoofPlus" "C4 model of DoofPlus (IngesCompany). Structurizr DSL sourc
             }
             element "Server-side Application" {
                 shape Shell
-                stroke #FFFFFF
             }
             element "Component" {
                 background #85BBF0
