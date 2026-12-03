@@ -49,7 +49,7 @@ classDiagram
     -String quantity
     -String storageLocation
     -String certificate
-    -MaterialLotStatus status
+    -RawMaterialLotStatus status
     -SamplingStatus samplingStatus
     -boolean packagingVerified
     -boolean identityVerified
@@ -73,9 +73,11 @@ classDiagram
     -ProductionOrderStatus status
     -LocalDateTime plannedStart
     -LocalDateTime plannedEnd
+    -String rejectionReason
     -List~Operation~ operations
     +ProductionOrder(CreateProductionOrderCommand command, String productCode)
     +changeStatus(ProductionOrderStatus status) void
+    +reject(RejectProductionOrderCommand command) void
     +updateOperation(UpdateOperationCommand command) boolean
   }
   class Operation {
@@ -164,6 +166,7 @@ classDiagram
     IN_PROGRESS
     ON_HOLD
     COMPLETED
+    REJECTED
   }
   class OperationStatus {
     <<enumeration>>
@@ -172,7 +175,7 @@ classDiagram
     ON_HOLD
     COMPLETE
   }
-  class MaterialLotStatus {
+  class RawMaterialLotStatus {
     <<enumeration>>
     QUARANTINE
     SAMPLING
@@ -245,8 +248,22 @@ classDiagram
     +handle(ReleaseBatchCommand command) Result~ProductionBatch, ApplicationError~
   }
   class ExternalQualityService {
-    +requestMaterialSampling(Long rawMaterialLotId) Long
-    +requestBatchRelease(Long batchId) Long
+    <<ACL>>
+    +hasUnresolvedDeviations(String batchNumber) boolean
+  }
+  class IncidentRegisteredEvent {
+    <<Domain Event>>
+    +String batchNumber
+    +String productionOrderCode
+    +String description
+    +String severity
+    +LocalDateTime recordedAt
+  }
+  class ManufacturingContextFacade {
+    <<Facade>>
+    +existsBatchByNumber(String batchNumber) boolean
+    +fetchBatchStatusByNumber(String batchNumber) String
+    +fetchProductionOrderCodeByBatchNumber(String batchNumber) String
   }
   MasterFormula "0..*" --> "1" Product : defines
   MasterFormula "1" *-- "1..*" FormulaItem : contains
@@ -261,7 +278,7 @@ classDiagram
   ProductionBatch --> BatchStatus : status
   ProductionOrder --> ProductionOrderStatus : status
   Operation --> OperationStatus : status
-  RawMaterialLot --> MaterialLotStatus : status
+  RawMaterialLot --> RawMaterialLotStatus : status
   RawMaterialLot --> SamplingStatus : samplingStatus
   RawMaterialLot --> MaterialCategory : category
   Product --> DosageForm : dosageForm
@@ -271,4 +288,6 @@ classDiagram
   Incident --> IncidentStatus : status
   BatchEvent --> EventTone : tone
   ProductionBatchRepository ..> ProductionBatch : persists
-  ProductionBatchCommandService ..> ExternalQualityService : uses
+  ProductionBatchCommandService ..> ExternalQualityService : blocks the release with unresolved deviations
+  ProductionBatch ..> IncidentRegisteredEvent : publishes when an incident is registered
+  ManufacturingContextFacade ..> ProductionBatch : reads

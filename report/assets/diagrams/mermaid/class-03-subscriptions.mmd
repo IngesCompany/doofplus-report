@@ -30,9 +30,13 @@ classDiagram
     -BillingEmail billingEmail
     -List~Payment~ payments
     +Subscription(CreateSubscriptionCommand command)
+    +recordPayment(Payment payment) void
+    +applyApprovedPayment() void
     +activate() void
     +renew() void
+    +changePlan(Long planId, BillingCycle billingCycle) void
     +cancel() void
+    +nextInvoiceNumber() String
     +isCurrent() boolean
   }
   class Payment {
@@ -45,6 +49,7 @@ classDiagram
     -LocalDateTime processedAt
     +approve(String transactionId) void
     +reject(String reason) void
+    +isApproved() boolean
   }
   class Money {
     <<Value Object>>
@@ -91,8 +96,15 @@ classDiagram
     <<interface>>
     +authorize(Money amount, String cardToken) PaymentResult
   }
+  class PaymentResult {
+    <<Value Object>>
+    +Outcome outcome
+    +String transactionId
+    +String message
+  }
   class NiubizPaymentGateway {
     -RestClient restClient
+    -boolean testMode
     +authorize(Money amount, String cardToken) PaymentResult
   }
   class PlanRepository {
@@ -112,9 +124,24 @@ classDiagram
     <<interface>>
     +handle(CreateSubscriptionCommand command) Result~Subscription, ApplicationError~
     +handle(PaySubscriptionCommand command) Result~Subscription, ApplicationError~
-    +handle(ActivateSubscriptionCommand command) Result~Subscription, ApplicationError~
-    +handle(RenewSubscriptionCommand command) Result~Subscription, ApplicationError~
+    +handle(ChangeSubscriptionPlanCommand command) Result~Subscription, ApplicationError~
     +handle(CancelSubscriptionCommand command) Result~Subscription, ApplicationError~
+  }
+  class PlanCatalogSeeder {
+    <<Event Handler>>
+    +on(ApplicationReadyEvent event) void
+  }
+  class SubscriptionsContextFacade {
+    <<Facade>>
+    +fetchUserLimitByOrganizationId(Long organizationId) int
+  }
+  class ExternalOrganizationService {
+    <<ACL>>
+    +existsOrganization(OrganizationId organizationId) boolean
+  }
+  class ExternalIamService {
+    <<ACL>>
+    +fetchOrganizationIdByEmail(String email) Long
   }
   Subscription "0..*" --> "1" Plan : subscribesTo
   Subscription "1" *-- "0..*" Payment : records
@@ -133,3 +160,8 @@ classDiagram
   SubscriptionCommandService ..> SubscriptionRepository : uses
   PlanRepository ..> Plan : persists
   SubscriptionRepository ..> Subscription : persists
+  PaymentGateway ..> PaymentResult : returns
+  PlanCatalogSeeder ..> PlanCommandService : loads the catalog
+  SubscriptionsContextFacade ..> Subscription : reads the current one
+  SubscriptionsContextFacade ..> Plan : reads userLimit
+  SubscriptionCommandService ..> ExternalOrganizationService : checks the organization

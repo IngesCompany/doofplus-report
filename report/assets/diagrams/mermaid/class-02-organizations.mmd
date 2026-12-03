@@ -118,14 +118,21 @@ classDiagram
   }
   class UserProfileCommandService {
     <<interface>>
+    +handle(CreateUserProfileCommand command) Result~UserProfile, ApplicationError~
     +handle(UpdateUserProfilePreferencesCommand command) Result~UserProfile, ApplicationError~
   }
   class ContactInquiryCommandService {
     <<interface>>
     +handle(SendContactInquiryCommand command) Result~ContactInquiry, ApplicationError~
   }
-  class ExternalIamService {
-    +createAdministrator(Long organizationId, String fullName, String email, String password) Optional~Long~
+  class ContactInquiryRepository {
+    <<interface>>
+    +findAll() List~ContactInquiry~
+  }
+  class OrganizationsContextFacade {
+    <<Facade>>
+    +existsOrganizationById(Long organizationId) boolean
+    +fetchOrganizationNameById(Long organizationId) String
   }
   Organization "1" *-- "1..*" Facility : operates
   Organization *-- Ruc : ruc
@@ -140,5 +147,8 @@ classDiagram
   ContactInquiry --> InquiryStatus : status
   OrganizationRepository ..> Organization : persists
   UserProfileRepository ..> UserProfile : persists
-  OrganizationCommandService ..> ExternalIamService : uses
+  OrganizationCommandService ..> OrganizationRepository : uses
+  ContactInquiryCommandService ..> ContactInquiryRepository : uses
+  ContactInquiryRepository ..> ContactInquiry : persists
+  OrganizationsContextFacade ..> Organization : reads
   UserProfileCommandService ..> UserProfileRepository : uses

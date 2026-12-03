@@ -14,19 +14,13 @@ classDiagram
     -String technicalReviewer
     -String approver
     -LocalDate changedAt
-    -DocumentContent content
-    -int reviewCycleMonths
-    +submitForReview() void
-    +approve(String signedBy) void
-    +publishNewVersion(String version, DocumentContent content) QualityDocument
-    +markAsObsolete() void
-  }
-  class DocumentContent {
-    <<Value Object>>
-    +String purpose
-    +String scope
-    +String procedure
-    +String revisionSummary
+    -String purpose
+    -String scope
+    -String procedure
+    -String revisionSummary
+    -Integer reviewCycleMonths
+    +QualityDocument(CreateQualityDocumentCommand command)
+    +update(UpdateQualityDocumentCommand command) void
   }
   class AnalyticalResult {
     <<Aggregate Root>>
@@ -34,15 +28,15 @@ classDiagram
     -String batchCode
     -String sampleCode
     -String reportCode
-    -String testName
+    -String test
     -String protocol
     -String result
     -String specification
     -String analyst
     -ResultStatus status
     -ApprovalState approval
-    +evaluate() void
-    +approve() void
+    +AnalyticalResult(CreateAnalyticalResultCommand command)
+    +update(UpdateAnalyticalResultCommand command) void
   }
   class BatchRelease {
     <<Aggregate Root>>
@@ -50,13 +44,16 @@ classDiagram
     -Long batchId
     -String batchCode
     -String requestedBy
-    -ReleaseStatus status
+    -BatchReleaseStatus status
     -String decision
     -String signatureReference
     -String signedBy
     -LocalDateTime signedAt
-    +release(String signedBy) void
-    +reject(String decision) void
+    -LocalDateTime createdAt
+    +BatchRelease(Long batchId, String batchCode, String requestedBy)
+    +approve(String decision, String signatureReference, String signedBy) void
+    +reject(String decision, String signedBy) void
+    +release() void
   }
   class Evidence {
     <<Aggregate Root>>
@@ -65,7 +62,9 @@ classDiagram
     -String fileName
     -String detail
     -EvidenceStatus status
-    +markAsReviewed() void
+    +Evidence(CreateEvidenceCommand command)
+    +update(UpdateEvidenceCommand command) void
+    +canBeRemoved() boolean
   }
   class Deviation {
     <<Aggregate Root>>
@@ -77,7 +76,9 @@ classDiagram
     -String summary
     -Classification classification
     -String containment
-    -RiskScore risk
+    -Integer severity
+    -Integer likelihood
+    -Integer detectability
     -DeviationStatus status
     -String rootCause
     -String capaCode
@@ -85,32 +86,23 @@ classDiagram
     -LocalDateTime reportedAt
     -String owner
     -LocalDateTime dueAt
-    +classify(Classification classification, RiskScore risk) void
-    +registerRootCause(String rootCause) void
-    +submit() void
-    +disposition() void
-    +close() void
-  }
-  class RiskScore {
-    <<Value Object>>
-    +int severity
-    +int likelihood
-    +int detectability
+    +Deviation(CreateDeviationCommand command)
+    +update(UpdateDeviationCommand command) void
   }
   class CapaPlan {
     <<Aggregate Root>>
     -Long id
     -String code
-    -String sourceDeviation
     -String title
+    -String sourceDeviation
     -String owner
     -String reviewer
     -String rootCause
     -String acceptanceCriterion
     -LocalDate effectivenessCheckAt
     -CapaStatus status
-    +submitForApproval() void
-    +close() void
+    +CapaPlan(CreateCapaPlanCommand command)
+    +update(UpdateCapaPlanCommand command) void
   }
   class CapaAction {
     <<Aggregate Root>>
@@ -123,9 +115,9 @@ classDiagram
     -LocalDate dueAt
     -ActionStatus status
     -String evidence
-    -boolean evidenceAttached
-    +attachEvidence() void
-    +complete() void
+    -Boolean evidenceAttached
+    +CapaAction(CreateCapaActionCommand command)
+    +update(UpdateCapaActionCommand command) void
   }
   class Audit {
     <<Aggregate Root>>
@@ -133,11 +125,10 @@ classDiagram
     -String code
     -String title
     -String period
-    -int areasReviewed
-    -int areasTotal
+    -Integer areasReviewed
+    -Integer areasTotal
     -AuditStatus status
-    +start() void
-    +close() void
+    +Audit(CreateAuditCommand command)
   }
   class AuditFinding {
     <<Aggregate Root>>
@@ -152,8 +143,7 @@ classDiagram
     -String observation
     -String response
     -String closureRequirement
-    +respond(String response) void
-    +close() void
+    +AuditFinding(CreateAuditFindingCommand command)
   }
   class AuditEvent {
     <<Aggregate Root>>
@@ -163,12 +153,13 @@ classDiagram
     -String actor
     -String actorRole
     -String event
-    -String recordCode
+    -String record
     -String result
     -String field
-    -String beforeValue
-    -String afterValue
+    -String before
+    -String after
     -String reason
+    +AuditEvent(CreateAuditEventCommand command)
   }
   class RegulatoryReport {
     <<Aggregate Root>>
@@ -181,7 +172,7 @@ classDiagram
     -String template
     -String format
     -LocalDate createdAt
-    +approve() void
+    +RegulatoryReport(CreateRegulatoryReportCommand command)
   }
   class CollaborationTask {
     <<Aggregate Root>>
@@ -192,7 +183,7 @@ classDiagram
     -String owner
     -LocalDateTime dueAt
     -TaskStatus status
-    +changeStatus(TaskStatus status) void
+    +CollaborationTask(CreateCollaborationTaskCommand command)
   }
   class TaskComment {
     <<Aggregate Root>>
@@ -202,6 +193,7 @@ classDiagram
     -String initials
     -LocalDateTime postedAt
     -String text
+    +TaskComment(CreateTaskCommentCommand command)
   }
   class TraceabilityGap {
     <<Aggregate Root>>
@@ -211,7 +203,7 @@ classDiagram
     -String missingRecord
     -String detail
     -GapStatus status
-    +resolve() void
+    +TraceabilityGap(CreateTraceabilityGapCommand command)
   }
   class DocumentStatus {
     <<enumeration>>
@@ -231,11 +223,12 @@ classDiagram
     REQUESTED
     APPROVED
   }
-  class ReleaseStatus {
+  class BatchReleaseStatus {
     <<enumeration>>
     PENDING
-    RELEASED
+    APPROVED
     REJECTED
+    RELEASED
   }
   class EvidenceStatus {
     <<enumeration>>
@@ -317,36 +310,57 @@ classDiagram
   }
   class DeviationCommandService {
     <<interface>>
-    +handle(RegisterDeviationCommand command) Result~Deviation, ApplicationError~
-    +handle(CloseDeviationCommand command) Result~Deviation, ApplicationError~
+    +handle(CreateDeviationCommand command) Result~Deviation, ApplicationError~
+    +handle(UpdateDeviationCommand command) Result~Deviation, ApplicationError~
   }
   class BatchReleaseCommandService {
     <<interface>>
     +handle(RequestBatchReleaseCommand command) Result~BatchRelease, ApplicationError~
-    +handle(ReleaseBatchCommand command) Result~BatchRelease, ApplicationError~
+    +handle(ApproveBatchReleaseCommand command) Result~BatchRelease, ApplicationError~
+    +handle(RejectBatchReleaseCommand command) Result~BatchRelease, ApplicationError~
   }
-  class ReportGenerationService {
-    <<interface>>
-    +generateReport(RegulatoryReport report) byte[]
+  class BatchReleaseRequestedEvent {
+    <<Domain Event>>
+    +Long releaseId
+    +Long batchId
+    +Long requestedBy
+    +LocalDateTime occurredAt
   }
-  class NotificationService {
-    <<interface>>
-    +notifyCriticalDeviation(Deviation deviation) void
+  class BatchReleaseApprovedEvent {
+    <<Domain Event>>
+    +Long releaseId
+    +Long batchId
+    +Long signedBy
+    +LocalDateTime occurredAt
   }
-  class ExternalIamService {
-    +signRecord(Long userId, String password, String entityType, Long entityId) Optional~Long~
+  class BatchReleaseRejectedEvent {
+    <<Domain Event>>
+    +Long releaseId
+    +Long batchId
+    +Long signedBy
+    +String decision
+    +LocalDateTime occurredAt
   }
-  class ExternalManufacturingService {
-    +fetchBatchStatus(String batchCode) Optional~String~
+  class DeviationTrend {
+    <<Value Object>>
+    +String month
+    +String rootCause
+    +int count
   }
-  QualityDocument *-- DocumentContent : content
+  class QualityContextFacade {
+    <<Facade>>
+    +hasUnresolvedDeviationsByBatchCode(String batchCode) boolean
+  }
+  class IncidentRegisteredEventHandler {
+    <<Event Handler>>
+    +on(IncidentRegisteredEvent event) void
+  }
   QualityDocument --> DocumentStatus : status
   AnalyticalResult --> ResultStatus : status
   AnalyticalResult --> ApprovalState : approval
   BatchRelease ..> AnalyticalResult : checks
-  BatchRelease --> ReleaseStatus : status
+  BatchRelease --> BatchReleaseStatus : status
   Evidence --> EvidenceStatus : status
-  Deviation *-- RiskScore : risk
   Deviation --> Classification : classification
   Deviation --> DeviationStatus : status
   CapaPlan "0..1" ..> "1" Deviation : sourceDeviation (code)
@@ -361,8 +375,9 @@ classDiagram
   RegulatoryReport --> ReportStatus : status
   CollaborationTask --> TaskStatus : status
   TraceabilityGap --> GapStatus : status
-  DeviationCommandService ..> NotificationService : uses
-  BatchReleaseCommandService ..> ExternalIamService : uses
-  BatchReleaseCommandService ..> ExternalManufacturingService : uses
-  ReportGenerationService ..> AuditEvent : reads
-  ReportGenerationService ..> RegulatoryReport : creates
+  BatchRelease ..> BatchReleaseRequestedEvent : publishes
+  BatchRelease ..> BatchReleaseApprovedEvent : publishes
+  BatchRelease ..> BatchReleaseRejectedEvent : publishes
+  IncidentRegisteredEventHandler ..> DeviationCommandService : opens a deviation for the incident
+  QualityContextFacade ..> Deviation : reads the unresolved ones of a batch
+  DeviationTrend ..> Deviation : counts by month and root cause
