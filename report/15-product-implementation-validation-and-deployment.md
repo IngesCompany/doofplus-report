@@ -1926,11 +1926,11 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-website | feature/plan-buttons-and-developers | `c1f9970` | docs(changelog): add the plan buttons and the developers column | — | 01/12/2026 |
 | IngesCompany/doofplus-website | develop | `0eedaa1` | Merge branch 'feature/plan-buttons-and-developers' into develop | — | 01/12/2026 |
 | IngesCompany/doofplus-website | release/v2.4.0 | `33f9de9` | chore(release): prepare version 2.4.0 | — | 01/12/2026 |
-| IngesCompany/doofplus-website | hotfix/v2.4.1 | `ceb2d36` | Merge branch 'release/v2.4.0' into main | — | 01/12/2026 |
+| IngesCompany/doofplus-website | main | `ceb2d36` | Merge branch 'release/v2.4.0' into main | — | 01/12/2026 |
 | IngesCompany/doofplus-website | develop | `58f0709` | Merge branch 'release/v2.4.0' into develop | — | 01/12/2026 |
 | IngesCompany/doofplus-website | hotfix/v2.4.1 | `8644ae0` | fix(footer): link the developers column to the documentation of the deployed restful api | — | 01/12/2026 |
 | IngesCompany/doofplus-website | hotfix/v2.4.1 | `6d8cd77` | chore(release): prepare version 2.4.1 | — | 01/12/2026 |
-| IngesCompany/doofplus-website | hotfix/v2.4.2 | `2c41de4` | Merge branch 'hotfix/v2.4.1' | — | 01/12/2026 |
+| IngesCompany/doofplus-website | main | `2c41de4` | Merge branch 'hotfix/v2.4.1' | — | 01/12/2026 |
 | IngesCompany/doofplus-website | develop | `7521ea1` | Merge branch 'hotfix/v2.4.1' into develop | — | 01/12/2026 |
 | IngesCompany/doofplus-website | hotfix/v2.4.2 | `7894498` | fix(config): open the web application deployed on firebase hosting at its new url | — | 01/12/2026 |
 | IngesCompany/doofplus-website | hotfix/v2.4.2 | `6554fef` | chore(release): prepare version 2.4.2 | — | 01/12/2026 |
@@ -1947,7 +1947,7 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-web-application | develop | `af311c8` | Merge branch 'feature/restful-resource-naming' into develop | — | 24/11/2026 |
 | IngesCompany/doofplus-web-application | release/v1.4.1 | `b19fdf1` | chore(release): prepare version v1.4.1 | — | 24/11/2026 |
 | IngesCompany/doofplus-web-application | develop | `5d1fa3d` | Merge branch 'release/v1.4.1' into develop | — | 24/11/2026 |
-| IngesCompany/doofplus-web-application | hotfix/3.3.1 | `12c435e` | Merge branch 'release/v1.4.1' into main | — | 24/11/2026 |
+| IngesCompany/doofplus-web-application | main | `12c435e` | Merge branch 'release/v1.4.1' into main | — | 24/11/2026 |
 | IngesCompany/doofplus-web-application | feature/plural-sub-resources | `ca97246` | refactor(manufacturing): call the plural sub-resources of the api | — | 26/11/2026 |
 | IngesCompany/doofplus-web-application | develop | `4ddb683` | Merge branch 'feature/plural-sub-resources' into develop | — | 26/11/2026 |
 | IngesCompany/doofplus-web-application | feature/aws-amplify | `9776311` | build(deploy): write the API base URL from API_URL before the production build | — | 26/11/2026 |
@@ -1998,10 +1998,10 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-web-application | develop | `525ddd1` | Merge branch 'feature/platform-api-3' into develop | — | 01/12/2026 |
 | IngesCompany/doofplus-web-application | release/1.5.0 | `5c97702` | chore(release): prepare version 1.5.0 | — | 01/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `10faae1` | Merge branch 'release/1.5.0' into develop | — | 01/12/2026 |
-| IngesCompany/doofplus-web-application | hotfix/3.3.1 | `b2c5208` | Merge branch 'release/1.5.0' | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | main | `b2c5208` | Merge branch 'release/1.5.0' | — | 01/12/2026 |
 | IngesCompany/doofplus-web-application | release/3.0.0 | `554c44b` | chore(release): prepare version 3.0.0 | — | 01/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `3c2633f` | Merge branch 'release/3.0.0' into develop | — | 01/12/2026 |
-| IngesCompany/doofplus-web-application | hotfix/3.3.1 | `e568b42` | Merge branch 'release/3.0.0' | — | 01/12/2026 |
+| IngesCompany/doofplus-web-application | main | `e568b42` | Merge branch 'release/3.0.0' | — | 01/12/2026 |
 | IngesCompany/doofplus-web-application | feature/readme-firebase-url | `b65c383` | docs(readme): publish the web application on the doofplus-webapp-open firebase project | — | 01/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `f5ddf6a` | Merge branch 'feature/readme-firebase-url' into develop | — | 01/12/2026 |
 | IngesCompany/doofplus-web-application | feature/subscription-renewal-texts | `45cbba3` | fix(subscriptions): say that the subscription renews with the payment of the next period | — | 02/12/2026 |
@@ -2019,7 +2019,7 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-web-application | develop | `9edb935` | Merge branch 'feature/honest-screens' into develop | — | 02/12/2026 |
 | IngesCompany/doofplus-web-application | release/3.1.0 | `b7f1e26` | chore(release): bump version to 3.1.0 | — | 02/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `3eaed59` | Merge branch 'release/3.1.0' into develop | — | 02/12/2026 |
-| IngesCompany/doofplus-web-application | hotfix/3.3.1 | `ac2ada8` | Merge branch 'release/3.1.0' into main | — | 02/12/2026 |
+| IngesCompany/doofplus-web-application | main | `ac2ada8` | Merge branch 'release/3.1.0' into main | — | 02/12/2026 |
 | IngesCompany/doofplus-web-application | feature/administration-review | `83e0324` | fix(iam): fix selected profile panel and filter users by organization | — | 02/12/2026 |
 | IngesCompany/doofplus-web-application | feature/administration-review | `f398b97` | fix(organizations): use valid profile areas and align access review count | — | 02/12/2026 |
 | IngesCompany/doofplus-web-application | feature/accept-invitation | `6111b9a` | feat(iam): add the accept invitation view to create the account of an invited member | — | 03/12/2026 |
@@ -2033,11 +2033,11 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-web-application | develop | `d33115e` | Merge branch 'feature/invitation-limit-and-lockout' into develop | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | release/3.2.0 | `72a7a48` | chore(release): bump version to 3.2.0 | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `2688325` | Merge branch 'release/3.2.0' into develop | — | 03/12/2026 |
-| IngesCompany/doofplus-web-application | hotfix/3.3.1 | `0e099e1` | Merge branch 'release/3.2.0' into main | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | main | `0e099e1` | Merge branch 'release/3.2.0' into main | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | feature/two-factor-on-sign-up | `afb1b26` | feat(iam): ask the personal verification code when an account is created | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `f074764` | Merge branch 'feature/two-factor-on-sign-up' into develop | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | release/3.3.0 | `5dc4b54` | chore(release): bump version to 3.3.0 | — | 03/12/2026 |
-| IngesCompany/doofplus-web-application | hotfix/3.3.1 | `c7cc524` | Merge branch 'release/3.3.0' into main | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | main | `c7cc524` | Merge branch 'release/3.3.0' into main | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `e5b72a3` | Merge branch 'release/3.3.0' into develop | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | hotfix/3.3.1 | `3260123` | fix(hosting): revalidate the files on each visit so a release never mixes old translations | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `6746bf6` | Merge branch 'hotfix/3.3.1' into develop | — | 03/12/2026 |
@@ -2051,7 +2051,7 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-platform | feature/docs | `38a6140` | docs(contributing): add contributing guide with project setup and contribution process | — | 17/11/2026 |
 | IngesCompany/doofplus-platform | develop | `316f530` | Merge branch 'feature/docs' into develop | — | 17/11/2026 |
 | IngesCompany/doofplus-platform | release/1.3.1 | `66c0857` | docs(changelog): update CHANGELOG.md for version 1.3.1 with new contributions and changes | — | 17/11/2026 |
-| IngesCompany/doofplus-platform | hotfix/2.0.1 | `b8bd3d6` | Merge branch 'release/1.3.1' into main | — | 17/11/2026 |
+| IngesCompany/doofplus-platform | main | `b8bd3d6` | Merge branch 'release/1.3.1' into main | — | 17/11/2026 |
 | IngesCompany/doofplus-platform | develop | `341b2f8` | Merge branch 'release/1.3.1' into main | — | 17/11/2026 |
 | IngesCompany/doofplus-platform | feature/manufacturing-hardening | `9cda645` | fix(production-batch): update methods with IllegalStateException to advise the user if the batch is in a state not available | — | 18/11/2026 |
 | IngesCompany/doofplus-platform | feature/restful-resource-naming | `5d71e0b` | refactor(manufacturing): use noun sub-resources for production batch transitions | Rename start, resume, close and release to execution, resumption, closure and distribution-release. Remove GET /by-number/{batchNumber}: the collection is filtered with ?batchNumber= and always returns a list. | 24/11/2026 |
@@ -2061,7 +2061,7 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-platform | develop | `9408a65` | Merge branch 'feature/manufacturing-hardening' into develop | — | 24/11/2026 |
 | IngesCompany/doofplus-platform | develop | `ed9aab1` | Merge branch 'feature/restful-resource-naming' into develop | — | 24/11/2026 |
 | IngesCompany/doofplus-platform | release/2.0.0 | `cb7bb37` | chore(release): prepare version 2.0.0 | — | 24/11/2026 |
-| IngesCompany/doofplus-platform | hotfix/2.0.1 | `338eb36` | Merge branch 'release/2.0.0' into main | — | 24/11/2026 |
+| IngesCompany/doofplus-platform | main | `338eb36` | Merge branch 'release/2.0.0' into main | — | 24/11/2026 |
 | IngesCompany/doofplus-platform | develop | `dc756a6` | Merge branch 'release/2.0.0' into develop | — | 24/11/2026 |
 | IngesCompany/doofplus-platform | feature/api-security-hardening | `1adfaf7` | fix(shared): answer 409 when the status of a resource blocks an operation | Add a global handler for IllegalStateException, so the command services that do not catch it answer 409 with the localized message instead of 500. | 25/11/2026 |
 | IngesCompany/doofplus-platform | feature/api-security-hardening | `ece98b4` | fix(iam): require the JWT on every endpoint outside the public zone | The API stayed open while the Web Application adopted the token, although TS02 and the Swagger documentation require it for protected resources. Only the authentication, the Swagger UI, the contact form, the plans, the RUC lookup and the registration of a laboratory (organization, facility and subscription) stay public. The telemetry endpoint keeps its own API key. | 25/11/2026 |
@@ -2178,7 +2178,7 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-platform | develop | `995e28d` | Merge branch 'main' into develop | — | 01/12/2026 |
 | IngesCompany/doofplus-platform | release/3.0.0 | `68764e1` | chore(release): prepare version 3.0.0 | — | 01/12/2026 |
 | IngesCompany/doofplus-platform | develop | `1060a1c` | Merge branch 'release/3.0.0' into develop | — | 01/12/2026 |
-| IngesCompany/doofplus-platform | hotfix/3.1.1 | `3317658` | Merge branch 'release/3.0.0' into main | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | main | `3317658` | Merge branch 'release/3.0.0' into main | — | 01/12/2026 |
 | IngesCompany/doofplus-platform | feature/niubiz-test-mode | `536f5ab` | feat(subscriptions): approve the test card of the niubiz test mode when there are no merchant credentials | — | 01/12/2026 |
 | IngesCompany/doofplus-platform | feature/niubiz-test-mode | `e74a2d2` | test(subscriptions): cover the niubiz test mode | — | 01/12/2026 |
 | IngesCompany/doofplus-platform | feature/niubiz-test-mode | `edb7834` | docs(changelog): add the niubiz test mode | — | 01/12/2026 |
@@ -2189,7 +2189,7 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-platform | develop | `bbfa552` | Merge branch 'feature/root-redirect-to-swagger' into develop | — | 01/12/2026 |
 | IngesCompany/doofplus-platform | release/3.1.0 | `77fb232` | chore(release): prepare version 3.1.0 | — | 01/12/2026 |
 | IngesCompany/doofplus-platform | develop | `21455f7` | Merge branch 'release/3.1.0' into develop | — | 01/12/2026 |
-| IngesCompany/doofplus-platform | hotfix/3.1.1 | `e57a6a9` | Merge branch 'release/3.1.0' | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | main | `e57a6a9` | Merge branch 'release/3.1.0' | — | 01/12/2026 |
 | IngesCompany/doofplus-platform | feature/web-application-url | `029ec3c` | fix(iam): allow the web application deployed on the doofplus-webapp-open firebase project | — | 01/12/2026 |
 | IngesCompany/doofplus-platform | feature/web-application-url | `70321d8` | docs(changelog): add the new url of the web application | — | 01/12/2026 |
 | IngesCompany/doofplus-platform | develop | `a73782f` | Merge branch 'feature/web-application-url' into develop | — | 01/12/2026 |
