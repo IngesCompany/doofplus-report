@@ -1241,7 +1241,6 @@
           },
           {
             "shape": "Shell",
-            "stroke": "#ffffff",
             "tag": "Server-side Application"
           },
           {
