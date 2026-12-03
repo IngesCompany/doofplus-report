@@ -21,9 +21,15 @@ classDiagram
     -String organizationName
     -String plant
     -String twoFactorCode
+    -int failedSignInAttempts
+    -LocalDateTime lockedUntil
     -Set~Role~ roles
     +User(SignUpCommand command, String hashedPassword, String hashedTwoFactorCode, List~Role~ roles)
     +hasTwoFactor() boolean
+    +isLocked(LocalDateTime now) boolean
+    +registerFailedSignIn(LocalDateTime now) void
+    +registerSuccessfulSignIn() void
+    +hasSignInFailures() boolean
     +addRole(Role role) User
     +addRoles(List~Role~ roles) User
   }
@@ -70,6 +76,8 @@ classDiagram
     +findByEmail(String email) Optional~User~
     +existsByEmail(String email) boolean
     +existsByOrganizationId(Long organizationId) boolean
+    +countByOrganizationId(Long organizationId) long
+    +saveSignInState(User user) void
   }
   class RoleRepository {
     <<interface>>
@@ -109,6 +117,18 @@ classDiagram
     <<Event Handler>>
     +on(ApplicationReadyEvent event) void
   }
+  class ExternalSubscriptionService {
+    <<ACL>>
+    +fetchUserLimitByOrganizationId(Long organizationId) int
+  }
+  class ExternalOrganizationService {
+    <<ACL>>
+    +fetchOrganizationNameById(Long organizationId) String
+  }
+  class EmailService {
+    <<interface>>
+    +send(String to, String subject, String body) void
+  }
   class IamContextFacade {
     <<Facade>>
     +fetchUserIdByEmail(String email) Long
@@ -128,5 +148,9 @@ classDiagram
   UserCommandService ..> HashingService : checks password and 2FA code
   UserCommandService ..> InvitationRepository : takes role and laboratory of the invitation
   InvitationCommandService ..> InvitationRepository : uses
+  InvitationCommandService ..> ExternalSubscriptionService : checks the user limit of the plan
+  InvitationCommandService ..> ExternalOrganizationService : reads the laboratory name
+  InvitationCommandService ..> EmailService : emails the invitation link
+  UserCommandService ..> UserRepository : counts failed sign-ins and locks
   ApplicationReadyEventHandler ..> RoleCommandService : seeds the roles
   IamContextFacade ..> User : reads

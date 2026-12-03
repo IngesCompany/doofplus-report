@@ -10,10 +10,12 @@ erDiagram
     varchar(120) email UK
     varchar(120) password "BCrypt"
     varchar(120) two_factor_code "BCrypt, nullable"
+    int failed_sign_in_attempts "nullable, failed sign-ins in a row"
+    datetime locked_until "nullable, end of the 15-minute lock"
     varchar(20) environment "qa, production, administration"
     varchar(100) facility
     varchar(100) plant
-    varchar(30) privilege "none, qa-release, administrator"
+    varchar(30) privilege "administrator, none, qa-release, read-only, no-final-release"
     varchar(20) status "invited, active"
   }
   iam_roles {
@@ -29,7 +31,7 @@ erDiagram
     bigint organization_id "ref organizations.organizations"
     varchar(100) facility "facility name"
     varchar(40) role "ROLE_QA_SPECIALIST, ROLE_INTERNAL_AUDITOR, ..."
-    varchar(30) privilege "nullable"
+    varchar(30) privilege "none, qa-release, read-only, no-final-release"
     varchar(120) full_name
     varchar(120) email
     varchar(500) note
