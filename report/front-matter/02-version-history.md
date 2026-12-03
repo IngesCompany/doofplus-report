@@ -125,5 +125,6 @@
 | 3.6.28 | 02/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulo V (5.2.3.6 y 5.2.4.6): las tablas de endpoints coinciden con la especificación OpenAPI del API (90 rutas y 134 operaciones); las rutas de una suscripción documentan el 403 cuando quien llama no es el administrador de su laboratorio. |
 | 3.6.29 | 02/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulo III (3.1): el escenario 1 de US55 describe la invitación como la registra el código (invitación Pending y correo para que el nuevo usuario cree su cuenta). |
 | 3.6.30 | 02/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulo IV (4.4.3): las descripciones de los mock-ups de IoT overview, Users & profiles y Subscriptions & payments coinciden con la Web Application (lecturas de ThingsBoard, estados Invited o Active, renovación con el pago del siguiente periodo). |
+| 3.6.31 | 02/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulo IV (4.6.2): la nota de alcance describe el código de verificación personal como lo maneja el código (se guarda con la cuenta; el registro desde la Web Application aún no lo pide). |
 
 ---
