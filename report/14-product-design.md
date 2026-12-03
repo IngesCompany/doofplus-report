@@ -697,6 +697,10 @@ Los mock-ups aplican el Design System de la sección 4.1 sobre los wireframes y 
 | :---: | :---: |
 | ![Users & profiles](assets/img/chapter4/web-application/mockups/desktop-laboratory-administrator/administration-users-profiles.png) | ![Invite user](assets/img/chapter4/web-application/mockups/desktop-laboratory-administrator/administration-invite-user.png) |
 
+**Accept invitation:** el invitado abre el enlace del correo de la invitación y llega a esta pantalla, en el entorno de su rol, con su nombre, su correo y su perfil ya cargados desde la invitación. Define su contraseña (al menos 12 caracteres, con un número y un símbolo) y su código de verificación personal de 6 dígitos, que la plataforma le pide en cada inicio de sesión; al crear la cuenta toma el rol y el laboratorio de la invitación, que queda aceptada (US55, US06). La imagen corresponde a la pantalla implementada en la Web Application, con datos de ejemplo.
+
+![Mock-up · Accept invitation](assets/img/chapter4/web-application/mockups/desktop-laboratory-administrator/administration-accept-invitation.png)
+
 **Subscriptions & payments:** plan vigente, modalidad mensual o anual, historial de pagos con Niubiz y su estado (Pending, Approved, Rejected), la renovación con el pago del siguiente periodo y la cancelación (US51, US52, US53).
 
 ![Mock-up · Subscriptions & payments](assets/img/chapter4/web-application/mockups/desktop-laboratory-administrator/administration-subscriptions-payments.png)

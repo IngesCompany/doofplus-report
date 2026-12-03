@@ -135,6 +135,7 @@
 | 3.6.37 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint 4: captura de «Aceptar invitación» de la Web Application v3.3.0 desplegada con el código de verificación personal en 5.2.4.5, hotfix v3.3.1 en 5.2.4.7 y tablas actualizadas. |
 | 3.6.38 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint 4: columna Branch de 5.2.4.4 corregida; los merges de release y hotfix a main figuran en main y no en el hotfix que los llevó a develop. |
 | 3.6.39 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Student Outcome: línea TB2 de Rodolfo Zavaleta en comunicación oral y escrita, con el bloqueo tras cinco intentos fallidos, el código de verificación personal y el detalle de las correcciones del AV2. |
+| 3.6.40 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo 4: mock-up de «Accept invitation» en 4.4.3, con la pantalla implementada en la Web Application v3.3.0; revisión final de los diagramas de clases y de base de datos contra el API v3.4.0, sin diferencias. |
 | 3.6.39 | 03/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulo IV (4.6.2 y 4.7): diagramas de clases de IAM y Organizations y de base de datos de IAM iguales al API 3.4.0 (bloqueo tras cinco intentos, invitación por correo, límite de usuarios del plan, Contact us al correo del equipo y lectura con `X-Api-Key`, valores reales del privilegio) y el código de verificación personal que se elige al crear la cuenta. Capítulo V (5.2.4.3): estado final del Sprint Backlog 4 y las tareas T267 (bloqueo) y T268 (vencimiento de la suscripción). |
 
 ---
