@@ -1121,7 +1121,7 @@ Frames en Miro por bounded context. Debajo de los frames finales, el tablero tie
 
 Los aggregates se agruparon en seis bounded contexts, siguiendo los swimlanes del Big Picture y el lenguaje que comparten sus eventos, con nombres en inglés alineados al Ubiquitous Language y al código. Respecto del Design-Level original del equipo se mantuvieron los seis contextos y se refinaron sus aggregates: "Módulo de Credenciales y Sesión" pasó a User (la sesión se maneja con JWT y no se persiste), la matriz de roles pasó de Organizations a IAM, "Perfil Corporativo y Tenant" se dividió en Organization y Profile, "Inventario y Materia Prima" se separó en Product, MasterFormula y RawMaterialLot, "Lote de Producción" en ProductionOrder y ProductionBatch, "Registro de Maquinaria y Telemetría" en Equipment, IoTDevice, TelemetryReading y Alert, y "Expediente de Trazabilidad y Auditoría" en MaterialApproval, BatchReview, AnalyticalResult y Audit. Así cada aggregate protege un conjunto pequeño de reglas y se corresponde con una clase raíz y sus tablas.
 
-El context map muestra cómo se integran los contextos. Las consultas entre contextos pasan por un Anti-Corruption Layer (fachada `ContextFacade` del contexto proveedor y servicio `External…Service` del consumidor); las decisiones de Quality hacia Manufacturing se comunican con domain events.
+El context map muestra cómo se integran los contextos. Las consultas entre contextos pasan por un Anti-Corruption Layer (fachada `ContextFacade` del contexto proveedor y servicio `External…Service` del consumidor); las incidencias de Manufacturing llegan a Quality como domain events.
 
 Frame en Miro: https://miro.com/app/board/uXjVHkhKOXE=/?moveToWidget=3458764685756367552
 
@@ -1129,13 +1129,11 @@ Frame en Miro: https://miro.com/app/board/uXjVHkhKOXE=/?moveToWidget=34587646857
 
 | Contexto consumidor | Contexto proveedor | Integración | Motivo |
 | --- | --- | --- | --- |
-| Organizations & Profiles | IAM | ACL (`IamContextFacade`) | Crear la cuenta del administrador al registrar la organización. |
-| Quality & Compliance | IAM | ACL (`IamContextFacade`) | Registrar firmas electrónicas en aprobaciones y liberaciones. |
-| Subscriptions & Payments | Organizations & Profiles | ACL (`OrganizationsContextFacade`) | Validar la organización suscriptora. |
-| IoT Monitoring | Subscriptions & Payments | ACL (`SubscriptionsContextFacade`) | Respetar el límite de sensores del plan. |
-| Manufacturing | Quality & Compliance | ACL (`QualityContextFacade`) | Solicitar la aprobación de insumos y la cuarentena del lote. |
-| Manufacturing | Quality & Compliance | Domain events (`MaterialApprovalDecided`, `BatchReleaseDecided`) | Actualizar el estado del insumo y del lote con el dictamen de Calidad. |
-| Manufacturing e IoT Monitoring | Entre sí | ACL (`IotMonitoringContextFacade`, `ManufacturingContextFacade`) | Asignar sensores al lote y verificar que el lote esté en curso. |
+| Subscriptions & Payments | Organizations & Profiles | ACL (`OrganizationsContextFacade`) | Validar que la organización suscriptora existe. |
+| Subscriptions & Payments | IAM | ACL (`IamContextFacade`) | Identificar el laboratorio del administrador que gestiona la suscripción. |
+| IAM | Subscriptions & Payments | ACL (`SubscriptionsContextFacade`) | Respetar el límite de usuarios del plan al invitar a un integrante. |
+| Manufacturing | Quality & Compliance | ACL (`QualityContextFacade`) | Impedir la liberación de un lote con desviaciones sin disponer. |
+| Quality & Compliance | Manufacturing | Domain event (`IncidentRegisteredEvent`) | Abrir una desviación por cada incidencia registrada en un lote. |
 
 ### 4.6.2. Software Architecture Context Diagram
 
@@ -1171,8 +1169,8 @@ En el nivel de contenedores, la atención pasa de "quién usa el sistema" a "có
 | Website | HTML5, CSS3, JavaScript | GitHub Pages | Presentar la propuesta de valor, los planes y el equipo, y llevar a cada usuario, mediante el call to action, al inicio de sesión de su entorno o al registro de la organización. |
 | Web Application | Archivos estáticos generados por `ng build` | Firebase Hosting | Entregar al navegador del usuario el contenido estático y la Single-Page Application (`index.html` y los archivos JavaScript y CSS). No ejecuta lógica de negocio. |
 | Single-Page Application | Angular, Angular Material, TypeScript, ngx-translate | Navegador del usuario | Toda la interfaz de DoofPlus, con un módulo por bounded context; consume el RESTful API con un token JWT. |
-| RESTful API | Spring Boot, Java, Spring Data JPA, Spring Security, springdoc-openapi | Render | Monolito modular con los seis bounded contexts; expone endpoints REST documentados con OpenAPI (Swagger), recibe la telemetría de ThingsBoard y publica notificaciones por WebSocket (STOMP). |
-| Database | MySQL 8 | Railway | Persistencia relacional; las tablas se agrupan por bounded context. |
+| RESTful API | Spring Boot, Java, Spring Data JPA, Spring Security, springdoc-openapi | Render | Monolito modular con los seis bounded contexts; expone endpoints REST documentados con OpenAPI (Swagger), recibe la telemetría de ThingsBoard, autoriza los cobros con Niubiz y envía correos con SendGrid. |
+| Database | MySQL 8 | Aiven | Persistencia relacional; las tablas se agrupan por bounded context. |
 
 La aplicación web de DoofPlus se representa con dos contenedores, como indica el modelo C4 para una Single-Page Application. Al compilar el proyecto Angular se genera una carpeta con `index.html` y los archivos JavaScript y CSS; Firebase Hosting (Web Application) solo los entrega cuando el usuario ingresa a la URL de DoofPlus, y la aplicación se ejecuta en el navegador del usuario (Single-Page Application), por eso este contenedor se dibuja con la forma de un navegador. El Website es un contenedor aparte.
 
@@ -1215,9 +1213,9 @@ En el diagrama se observa que los usuarios trabajan en el shell de `Shared`, que
 El RESTful API es un monolito modular: cada bounded context es un paquete de Spring Boot independiente, y los paquetes solo se comunican mediante fachadas ACL (`<Context>ContextFacade`) y eventos de dominio.
 
 - **Shared:** clase base de los aggregates auditables, estrategia de nombres en snake_case, el tipo `Result` y la configuración común.
-- **Identity & Access Management:** registro e inicio de sesión con JWT y un código de verificación personal como segundo factor, usuarios, roles, bloqueo de cuentas tras cinco intentos fallidos y firmas electrónicas. Envía las invitaciones por SendGrid.
-- **Organizations & Profiles:** organizaciones (con RUC único), plantas, perfiles y consultas de contacto. Al registrar una organización pide a IAM crear su usuario administrador y avisa de cada consulta por SendGrid.
-- **Subscriptions & Payments:** planes, suscripciones, pagos, renovaciones y cancelaciones. Autoriza los cobros con Niubiz.
+- **Identity & Access Management:** registro e inicio de sesión con JWT y un código de verificación personal como segundo factor, usuarios, roles, invitaciones y bloqueo de cuentas tras cinco intentos fallidos. Envía las invitaciones por SendGrid y consulta a Subscriptions & Payments el límite de usuarios del plan.
+- **Organizations & Profiles:** organizaciones (con RUC único), plantas, perfiles y consultas de contacto. Avisa de cada consulta de contacto por SendGrid.
+- **Subscriptions & Payments:** planes, suscripciones, pagos y cancelaciones; cada pago aprobado activa o renueva la suscripción. Autoriza los cobros con Niubiz y consulta a Organizations & Profiles y a IAM la organización suscriptora.
 - **Manufacturing & Batch Management:** productos, fórmulas maestras, lotes de insumos, órdenes de producción, lotes e incidencias.
 - **IoT Monitoring:** equipos, calibraciones, sensores, lecturas de telemetría y alertas. Recibe la telemetría de ThingsBoard y registra las alertas, que se consultan en la Web Application; su envío por WebSocket y por SendGrid forma parte de la evolución del producto.
 - **Quality & Compliance:** documentos de calidad, dictamen de insumos, revisión y liberación de lotes, desviaciones, CAPA, auditorías, audit trail y reportes regulatorios.
@@ -1225,9 +1223,9 @@ El RESTful API es un monolito modular: cada bounded context es un paquete de Spr
 En el diagrama se observa que:
 
 - La Single-Page Application llama a cada bounded context mediante sus endpoints REST, también para consultar las alertas de IoT Monitoring.
-- Organizations & Profiles crea el administrador de la organización mediante la fachada de IAM, y Quality & Compliance le pide a IAM la firma electrónica de documentos y liberaciones.
-- Manufacturing & Batch Management solicita a Quality & Compliance la aprobación de insumos y la cuarentena de los lotes; Quality & Compliance le devuelve su veredicto mediante los eventos `MaterialApprovalDecided` y `BatchReleaseDecided`.
-- Manufacturing & Batch Management pide a IoT Monitoring asignar sensores a cada lote, e IoT Monitoring consulta a Manufacturing el lote en curso al registrar cada lectura y a Subscriptions & Payments el límite de sensores del plan.
+- Subscriptions & Payments comprueba con Organizations & Profiles que la organización existe y obtiene de IAM el laboratorio del administrador; IAM consulta a Subscriptions & Payments el límite de usuarios del plan al invitar a un integrante.
+- Manufacturing & Batch Management consulta a Quality & Compliance si un lote tiene desviaciones sin disponer antes de su liberación, y publica `IncidentRegisteredEvent` para que Quality & Compliance abra la desviación de cada incidencia.
+- La firma electrónica de la liberación se registra en Quality & Compliance (`BatchRelease`) y en el audit trail.
 - Cada bounded context persiste sus datos en sus propias tablas de la Database.
 
 ![Component Diagram - RESTful API](assets/img/chapter4/software-architecture/c4/c4-04-api-components.png)
