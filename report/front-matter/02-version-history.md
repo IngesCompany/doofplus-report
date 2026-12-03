@@ -132,5 +132,6 @@
 | 3.6.34 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint 4 (5.2.4.5): captura del correo de invitación enviado por el API `v3.4.0` desplegado con SendGrid, con la dirección del destinatario tapada y la razón por la que Gmail lo clasificó como spam. |
 | 3.6.35 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint 4 (5.2.4.5): captura de la pantalla para aceptar una invitación en la Web Application `v3.2.0` desplegada, abierta desde el enlace del correo, con el correo del invitado tapado. |
 | 3.6.36 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint 4: Web Application `v3.3.0` (código de verificación personal de cada cuenta nueva, US06) en 5.2.4.4, 5.2.4.5 y 5.2.4.7; tablas de commits y de colaboración actualizadas. |
+| 3.6.37 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint 4: captura de «Aceptar invitación» de la Web Application v3.3.0 desplegada con el código de verificación personal en 5.2.4.5, hotfix v3.3.1 en 5.2.4.7 y tablas actualizadas. |
 
 ---
