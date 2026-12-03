@@ -36,6 +36,7 @@ classDiagram
     +renew() void
     +changePlan(Long planId, BillingCycle billingCycle) void
     +cancel() void
+    +expireIfPeriodEnded(LocalDate today) boolean
     +nextInvoiceNumber() String
     +isCurrent() boolean
   }
@@ -115,6 +116,7 @@ classDiagram
     <<interface>>
     +findAllByOrganizationId(OrganizationId organizationId) List~Subscription~
     +existsByOrganizationIdAndStatusIn(OrganizationId organizationId, Collection~SubscriptionStatus~ statuses) boolean
+    +findAllByStatusInAndCurrentPeriodEndOnOrBefore(Collection~SubscriptionStatus~ statuses, LocalDate date) List~Subscription~
   }
   class PlanCommandService {
     <<interface>>
@@ -126,10 +128,16 @@ classDiagram
     +handle(PaySubscriptionCommand command) Result~Subscription, ApplicationError~
     +handle(ChangeSubscriptionPlanCommand command) Result~Subscription, ApplicationError~
     +handle(CancelSubscriptionCommand command) Result~Subscription, ApplicationError~
+    +handle(ExpireSubscriptionsCommand command) int
   }
   class PlanCatalogSeeder {
     <<Event Handler>>
     +on(ApplicationReadyEvent event) void
+  }
+  class SubscriptionExpirationScheduler {
+    <<Event Handler>>
+    +on(ApplicationReadyEvent event) void
+    +expireEndedSubscriptions() void
   }
   class SubscriptionsContextFacade {
     <<Facade>>
@@ -162,6 +170,7 @@ classDiagram
   SubscriptionRepository ..> Subscription : persists
   PaymentGateway ..> PaymentResult : returns
   PlanCatalogSeeder ..> PlanCommandService : loads the catalog
+  SubscriptionExpirationScheduler ..> SubscriptionCommandService : expires ended subscriptions
   SubscriptionsContextFacade ..> Subscription : reads the current one
   SubscriptionsContextFacade ..> Plan : reads userLimit
   SubscriptionCommandService ..> ExternalOrganizationService : checks the organization
