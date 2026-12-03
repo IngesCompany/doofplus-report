@@ -125,6 +125,16 @@ classDiagram
     <<interface>>
     +handle(SendContactInquiryCommand command) Result~ContactInquiry, ApplicationError~
   }
+  class ContactInquiriesController {
+    <<REST Controller>>
+    -String backofficeKey
+    +getAllContactInquiries(String apiKey) ResponseEntity
+    +getContactInquiryById(String apiKey, Long id) ResponseEntity
+  }
+  class EmailService {
+    <<interface>>
+    +send(String to, String subject, String body) void
+  }
   class ContactInquiryRepository {
     <<interface>>
     +findAll() List~ContactInquiry~
@@ -149,6 +159,9 @@ classDiagram
   UserProfileRepository ..> UserProfile : persists
   OrganizationCommandService ..> OrganizationRepository : uses
   ContactInquiryCommandService ..> ContactInquiryRepository : uses
+  ContactInquiryCommandService ..> EmailService : emails each new inquiry to the team
+  ContactInquiriesController ..> ContactInquiryCommandService : sends
+  ContactInquiriesController ..> ContactInquiry : lists them only with the X-Api-Key header
   ContactInquiryRepository ..> ContactInquiry : persists
   OrganizationsContextFacade ..> Organization : reads
   UserProfileCommandService ..> UserProfileRepository : uses
