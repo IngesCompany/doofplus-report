@@ -142,5 +142,6 @@
 | 3.6.44 | 04/12/2026 | Rojas Ambicho, Nestor Daniel | Sprint 4 (5.2.4.5 y Anexo B): video de navegación del producto grabado por Marcelo Angulo, con su enlace de Microsoft Stream y los minutos del Website, la Web Application y los RESTful Web Services. |
 | 3.6.45 | 04/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulo IV (4.2.5): módulos del entorno Administration iguales a la Web Application desplegada; la organización y sus plantas se muestran en el Administration overview, sin un módulo Organizations aparte. |
 | 3.6.46 | 04/12/2026 | Rojas Ambicho, Nestor Daniel | Sprint 2 (5.2.2.5): se retiraron del informe la contraseña y el código de verificación de las cuentas de prueba; se remite a la sección *Test accounts* del README de la Web Application. |
+| 3.6.47 | 04/12/2026 | Rojas Ambicho, Nestor Daniel | Student Outcome: comunicación escrita TB2 de Nestor Daniel Rojas Ambicho, sin la mención al CHANGELOG ni al tablero del equipo. |
 
 ---
