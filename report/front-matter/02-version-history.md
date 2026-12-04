@@ -140,5 +140,6 @@
 | 3.6.42 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Collaboration Insights: captura de *Insights › Contributors* del repositorio del informe en el periodo del AV1, con los commits de cada integrante. |
 | 3.6.43 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Collaboration Insights: commits del AV2 corregidos según *Insights › Contributors* del 10/10/2026 al 15/11/2026 y captura de ese periodo. |
 | 3.6.44 | 04/12/2026 | Rojas Ambicho, Nestor Daniel | Sprint 4 (5.2.4.5 y Anexo B): video de navegación del producto grabado por Marcelo Angulo, con su enlace de Microsoft Stream y los minutos del Website, la Web Application y los RESTful Web Services. |
+| 3.6.45 | 04/12/2026 | Rojas Ambicho, Nestor Daniel | Capítulo IV (4.2.5): módulos del entorno Administration iguales a la Web Application desplegada; la organización y sus plantas se muestran en el Administration overview, sin un módulo Organizations aparte. |
 
 ---
