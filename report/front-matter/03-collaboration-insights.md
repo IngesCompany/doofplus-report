@@ -63,15 +63,15 @@ Para la entrega TB2 (16/11/2026 al 04/12/2026) el equipo agregó la sección 5.2
 - Flores Martinez, Ricardo Andres abrió la sección 5.2.4 con el Sprint Planning, los Aspect Leaders y el Sprint Backlog, y actualizó los User Persona y los datos de los entrevistados del Capítulo II.
 - Quispe Almonacid, Andre Sebastian agregó su perfil a la carátula y al Capítulo I, y su participación en el Sprint 4.
 
-El trabajo siguió GitFlow: cada cambio en su rama `feature/`, integrada en `develop` con `--no-ff`, y la versión de la entrega se publica en `main` mediante su rama `release/`. La siguiente tabla resume los commits de cada integrante en `develop` del repositorio del informe en ese periodo (sin contar los commits de merge), según *Insights › Contributors* (https://github.com/IngesCompany/doofplus-report/graphs/contributors):
+El trabajo siguió GitFlow: cada cambio en su rama `feature/`, integrada en `develop` con `--no-ff`, con mensajes según Conventional Commits, y la versión de la entrega se publica en `main` mediante su rama `release/` y su tag. La siguiente tabla resume las secciones del informe que trabajó cada integrante en la TB2; su actividad en el repositorio se puede revisar en *Insights › Contributors* (https://github.com/IngesCompany/doofplus-report/graphs/contributors):
 
-| Team Member | GitHub Username | Commits |
-|---|---|:---:|
-| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 43 |
-| Rojas Ambicho, Nestor Daniel | danRO-20 | 27 |
-| Flores Martinez, Ricardo Andres | Nitoryu2801 | 9 |
-| Angulo Ramírez, Marcelo Martín | Zock2005 | 6 |
-| Quispe Almonacid, Andre Sebastian | Seb2920 | 5 |
+| Team Member | GitHub Username | Secciones del informe trabajadas en la TB2 |
+|---|---|---|
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | Technical Stories, Sprint Backlogs, Bibliografía, carátula, Student Outcome, anexos y evidencias de la sección 5.2.4 |
+| Rojas Ambicho, Nestor Daniel | danRO-20 | Diagramas de contexto, C4, de clases y de base de datos, tablas de endpoints, User Stories, User Flow Diagrams, Conclusiones y videos de navegación |
+| Flores Martinez, Ricardo Andres | Nitoryu2801 | Sprint Planning, Aspect Leaders y Sprint Backlog de la sección 5.2.4, User Persona y entrevistados del Capítulo II |
+| Angulo Ramírez, Marcelo Martín | Zock2005 | Sección 5.3 Validation Interviews: diseño, resúmenes de las sesiones y evaluación según heurísticas |
+| Quispe Almonacid, Andre Sebastian | Seb2920 | Carátula, Capítulo I y su participación en el Sprint 4 |
 
 ### Mejoras aplicadas según la retroalimentación del AV2
 
