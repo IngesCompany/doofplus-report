@@ -138,5 +138,6 @@
 | 3.6.40 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Student Outcome: línea TB2 de Rodolfo Zavaleta en comunicación oral y escrita, con el bloqueo tras cinco intentos fallidos, el código de verificación personal y el detalle de las correcciones del AV2. |
 | 3.6.41 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Capítulo 4: mock-up de «Accept invitation» en 4.4.3, con la pantalla implementada en la Web Application v3.3.0; revisión final de los diagramas de clases y de base de datos contra el API v3.4.0, sin diferencias. |
 | 3.6.42 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Collaboration Insights: captura de *Insights › Contributors* del repositorio del informe en el periodo del AV1, con los commits de cada integrante. |
+| 3.6.43 | 03/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Collaboration Insights: commits del AV2 corregidos según *Insights › Contributors* del 10/10/2026 al 15/11/2026 y captura de ese periodo. |
 
 ---
