@@ -147,5 +147,6 @@
 | 3.6.49 | 04/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint 4: release y despliegue del Website `v4.0.0` en 5.2.4.4 y 5.2.4.7. |
 | 3.6.50 | 04/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint 4: hotfix del Website `v4.0.1` (plan Enterprise sin las funciones que el producto no ofrece) en 5.2.4.4 y 5.2.4.7. |
 | 3.6.51 | 04/12/2026 | Rojas Ambicho, Nestor Daniel | Project Report Collaboration Insights: la tabla de la TB2 muestra las secciones que trabajó cada integrante. |
+| 3.6.52 | 04/12/2026 | Rojas Ambicho, Nestor Daniel | Sprint 4: en 5.2.4.8, lo que Flores Martinez integró en el Sprint 3 y en el Sprint 4. |
 
 ---
