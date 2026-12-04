@@ -750,7 +750,7 @@ La sección 5 de los Términos de Servicio, «Compromiso profesional y ético»,
 
 *Figura: Menú de navegación en mobile (US44).*
 
-**Web Application:** https://doofplus-webapp.web.app (cuentas de prueba en el README del repositorio; contraseña `DoofPlus2026!` y código 2FA `482106`).
+**Web Application:** https://doofplus-webapp.web.app (cuentas de prueba en la sección *Test accounts* del README del repositorio).
 
 ![Elección de entorno (US06)](assets/img/chapter5/sprint2/web-app/01-sign-in.png)
 
