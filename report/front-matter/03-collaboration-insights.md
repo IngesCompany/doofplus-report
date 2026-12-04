@@ -44,12 +44,14 @@ Para la entrega AV2 (10/10/2026 al 15/11/2026) se agregó la sección 5.2.3 Spri
 
 | Team Member | GitHub Username | Commits |
 |---|---|:---:|
-| Rojas Ambicho, Nestor Daniel | danRO-20 | 43 |
-| Cobades Zamora, Yhoshua Hebert | YhoshuaCZ | 24 |
+| Rojas Ambicho, Nestor Daniel | danRO-20 | 44 |
+| Cobades Zamora, Yhoshua Hebert | YhoshuaCZ | 28 |
 | Angulo Ramírez, Marcelo Martín | Zock2005 | 9 |
-| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 5 |
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 7 |
 | Flores Martinez, Ricardo Andres | Nitoryu2801 | 1 |
 | Torres Juárez, Alisee Muriel | lLisee1 | 1 |
+
+![Contributors del repositorio del informe - AV2](../assets/img/readme/insights/av2-contributors.png)
 
 ### Mejoras aplicadas según la retroalimentación del AV2
 
