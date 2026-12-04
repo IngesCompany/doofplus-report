@@ -67,8 +67,8 @@ El trabajo siguió GitFlow: cada cambio en su rama `feature/`, integrada en `dev
 
 | Team Member | GitHub Username | Commits |
 |---|---|:---:|
-| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 41 |
-| Rojas Ambicho, Nestor Daniel | danRO-20 | 26 |
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 43 |
+| Rojas Ambicho, Nestor Daniel | danRO-20 | 27 |
 | Flores Martinez, Ricardo Andres | Nitoryu2801 | 9 |
 | Angulo Ramírez, Marcelo Martín | Zock2005 | 6 |
 | Quispe Almonacid, Andre Sebastian | Seb2920 | 5 |
