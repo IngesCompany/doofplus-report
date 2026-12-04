@@ -144,5 +144,6 @@
 | 3.6.46 | 04/12/2026 | Rojas Ambicho, Nestor Daniel | Sprint 2 (5.2.2.5): se retiraron del informe la contraseña y el código de verificación de las cuentas de prueba; se remite a la sección *Test accounts* del README de la Web Application. |
 | 3.6.47 | 04/12/2026 | Rojas Ambicho, Nestor Daniel | Student Outcome: comunicación escrita TB2 de Nestor Daniel Rojas Ambicho, sin la mención al CHANGELOG ni al tablero del equipo. |
 | 3.6.48 | 04/12/2026 | Rojas Ambicho, Nestor Daniel | Project Report Collaboration Insights: entrega TB2, con el aporte de cada integrante y sus commits en el repositorio del informe desde el 16/11/2026. |
+| 3.6.49 | 04/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Sprint 4: release y despliegue del Website `v4.0.0` en 5.2.4.4 y 5.2.4.7. |
 
 ---
