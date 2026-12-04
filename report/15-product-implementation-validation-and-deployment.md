@@ -2379,11 +2379,11 @@ En este Sprint se cambió la forma de desplegar los RESTful Web Services y la We
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
-En el Sprint 4 participaron cinco integrantes, con la incorporación de Andre Quispe. Cada bounded context de los RESTful Web Services tuvo un responsable (Manufacturing, Rodolfo Zavaleta; IoT Monitoring, Marcelo Angulo; Quality & Compliance, Ricardo Flores; Subscriptions y la capa compartida, Daniel Rojas; Organizations, Andre Quispe), que trabajó en su propia rama `feature/` y la unió a `develop`; las releases y los despliegues los hizo Rodolfo Zavaleta. La siguiente tabla resume los commits de cada integrante desde el 16/11/2026 en `develop` de cada repositorio, sin contar los commits de merge. En el Website solo hubo cambios de Rodolfo Zavaleta en este Sprint; la release `4.0.0` del Website, con Daniel Rojas, se registra al cerrar el Sprint.
+En el Sprint 4 participaron cinco integrantes, con la incorporación de Andre Quispe. Cada bounded context de los RESTful Web Services tuvo un responsable (Manufacturing, Rodolfo Zavaleta; IoT Monitoring, Marcelo Angulo; Quality & Compliance, Ricardo Flores; Subscriptions y la capa compartida, Daniel Rojas; Organizations, Andre Quispe), que trabajó en su propia rama `feature/` y la unió a `develop`; las releases y los despliegues los hizo Rodolfo Zavaleta. La siguiente tabla resume los commits de cada integrante desde el 16/11/2026 en `develop` de cada repositorio, sin contar los commits de merge. En el Website solo hubo cambios de Rodolfo Zavaleta en este Sprint, incluidas las releases `4.0.0` y `4.0.1`.
 
 | Team Member | GitHub Username | Website | Web Application | RESTful Web Services | Total |
 |---|---|:---:|:---:|:---:|:---:|
-| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 11 | 38 | 63 | 112 |
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 13 | 38 | 63 | 114 |
 | Rojas Ambicho, Nestor Daniel | danRO-20 | 0 | 7 | 23 | 30 |
 | Angulo Ramírez, Marcelo Martín | Zock2005 | 0 | 12 | 32 | 44 |
 | Flores Martinez, Ricardo Andres | Nitoryu2801 | 0 | 0 | 6 | 6 |
@@ -2395,7 +2395,19 @@ Flores Martinez, Ricardo Andres lideró Quality & Compliance: la mayor parte de 
 - **Web Application:** https://github.com/IngesCompany/doofplus-web-application/graphs/contributors y https://github.com/IngesCompany/doofplus-web-application/network
 - **RESTful Web Services:** https://github.com/IngesCompany/doofplus-platform/graphs/contributors y https://github.com/IngesCompany/doofplus-platform/network
 
-*(Pendiente: capturas de Insights › Contributors e Insights › Network de cada repositorio con el rango del Sprint 4, al cerrar el Sprint.)*
+Las capturas usan el rango del 14/11/2026 al 04/12/2026, porque GitHub agrupa los commits en semanas que empiezan el domingo y con el 16/11 deja fuera la semana del 15 al 21/11. Por eso también aparecen los commits del 15/11/2026, del cierre del Sprint 3 (2 de Daniel Rojas en el Website y 5 y 4 de Yhoshua Cobades en la Web Application y en los RESTful Web Services), que la tabla no cuenta.
+
+![Insights › Contributors del Website en el Sprint 4](assets/img/chapter5/sprint4/sprint4-insights-website.png)
+
+*Figura: Insights › Contributors de `doofplus-website` del 14/11/2026 al 04/12/2026: 13 commits de Rodolfo Zavaleta, incluidas las releases 4.0.0 y 4.0.1.*
+
+![Insights › Contributors de la Web Application en el Sprint 4](assets/img/chapter5/sprint4/sprint4-insights-web-application.png)
+
+*Figura: Insights › Contributors de `doofplus-web-application` del 14/11/2026 al 04/12/2026.*
+
+![Insights › Contributors de los RESTful Web Services en el Sprint 4](assets/img/chapter5/sprint4/sprint4-insights-platform.png)
+
+*Figura: Insights › Contributors de `doofplus-platform` del 14/11/2026 al 04/12/2026.*
 
 
 ## 5.3. Validation Interviews
