@@ -26,6 +26,8 @@ La siguiente tabla resume los commits de cada integrante en el repositorio del i
 | Rojas Ambicho, Nestor Daniel | danRO-20 | 20 |
 | Flores Martinez, Ricardo Andres | Nitoryu2801 | 11 |
 
+![Contributors del repositorio del informe - AV1](../assets/img/readme/insights/av1-contributors.png)
+
 ### TB1
 
 Para la entrega TB1 (03/09/2026 al 09/10/2026) el equipo elaboró los capítulos I a V del informe. Cada capítulo se trabajó en su propia rama (`feature/chapter1` a `feature/chapter5`) y el registro de versiones en `feature/README`; las ramas se integraron en `develop` y la versión de la entrega se publicó en `main` mediante `release/v2.6.0` y `hotfix/v2.6.1`, siguiendo GitFlow. Los cinco integrantes participaron con commits en el repositorio durante todo el periodo.
