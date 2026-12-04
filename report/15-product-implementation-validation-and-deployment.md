@@ -2286,7 +2286,11 @@ En este Sprint el ciclo de calidad de un lote funciona de punta a punta entre la
 
 *Figura: el enlace del correo abre `/sign-in/accept-invitation` en la Web Application `v3.3.0` desplegada, con el nombre, el correo y el perfil de la invitación ya cargados (aquí con los datos de ejemplo de una especialista QA de Laboratorios Andinos); el invitado define su contraseña y su código de verificación personal de 6 dígitos, que se pide en cada inicio de sesión (US06).*
 
-Video de navegación del producto: *(pendiente: lo graba Marcelo Angulo el 04/12/2026 con el nombre `upc-pre-202620-1asi0729-7742-IngesCompany-productnavigation-sprint-4`, recorriendo el Website, la Web Application y el Swagger UI en ese orden; se agrega aquí su enlace y los minutos de cada producto).*
+Video de navegación del producto: upc-pre-202620-1asi0729-7742-IngesCompany-productnavigation-sprint-4 (duración: 17:14), ver en Microsoft Stream: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202321425_upc_edu_pe/IQC_THLBq_YGRYRH_32cIzQwAVqnKH23rfmiZkF5QJr05Z8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=hwd5hB. Muestra la navegación de los tres productos en este orden:
+
+- **Website:** 0:00 - 4:58.
+- **Web Application:** 4:59 - 13:40.
+- **RESTful Web Services (Swagger UI):** 13:41 - 17:14.
 
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
