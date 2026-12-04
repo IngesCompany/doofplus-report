@@ -2389,6 +2389,8 @@ En el Sprint 4 participaron cinco integrantes, con la incorporación de Andre Qu
 | Flores Martinez, Ricardo Andres | Nitoryu2801 | 0 | 0 | 6 | 6 |
 | Quispe Almonacid, Andre Sebastian | Seb2920 | 0 | 8 | 9 | 17 |
 
+Flores Martinez, Ricardo Andres lideró Quality & Compliance: la mayor parte de su código en los RESTful Web Services se integró en el Sprint 3 (120 commits entre el 03/11/2026 y el 10/11/2026), y en este Sprint completó la desviación que se abre sola a partir de una incidencia, las reglas de cierre de una desviación y la fachada de Quality que bloquea la liberación de un lote con desviaciones sin disponer.
+
 - **Website:** https://github.com/IngesCompany/doofplus-website/graphs/contributors y https://github.com/IngesCompany/doofplus-website/network
 - **Web Application:** https://github.com/IngesCompany/doofplus-web-application/graphs/contributors y https://github.com/IngesCompany/doofplus-web-application/network
 - **RESTful Web Services:** https://github.com/IngesCompany/doofplus-platform/graphs/contributors y https://github.com/IngesCompany/doofplus-platform/network
