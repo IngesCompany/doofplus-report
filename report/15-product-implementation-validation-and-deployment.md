@@ -2292,6 +2292,10 @@ Video de navegación del producto: upc-pre-202620-1asi0729-7742-IngesCompany-pro
 - **Web Application:** 4:59 - 13:40.
 - **RESTful Web Services (Swagger UI):** 13:41 - 17:14.
 
+[![Video de navegación del producto del Sprint 4](assets/img/chapter5/sprint4/product-navigation-video.jpg)](https://shorturl.at/Hh8nN)
+
+*Figura: Cuadro del video de navegación del producto del Sprint 4 (minuto 9:20, bandeja de tareas de QA/QC en Tasks & collaboration de la Web Application, con la discusión de la desviación DEV-26017).*
+
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
