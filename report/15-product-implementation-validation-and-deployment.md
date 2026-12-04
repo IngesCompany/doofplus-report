@@ -1914,11 +1914,11 @@ En el Sprint 4 se trabajó en los tres productos siguiendo GitFlow: una rama `fe
 
 - **RESTful Web Services:** rutas con sustantivos en plural (`v2.0.0`), seguridad del sign-up y del JWT (`v2.0.1`), el rechazo de una orden de producción, el evento de incidencia y la desviación que abre en Quality, las reglas de cierre de una desviación, las fachadas ACL de Manufacturing, Organizations, Subscriptions y Quality, el historial de calibraciones y mantenimientos, las reglas de Subscriptions con el modo de pruebas de Niubiz, el servicio de correo con SendGrid, los ejemplos de request en OpenAPI (`v3.0.0` y `v3.1.0`), el privilegio de la invitación (`v3.2.0`), la liberación bloqueada con desviaciones sin disponer y las pruebas de integración de Manufacturing (`v3.3.0`), y en `v3.4.0` el correo de invitación con SendGrid, el límite de usuarios del plan, el correo al equipo por cada consulta de Contact us, la clave interna para leer esas consultas y el bloqueo de la cuenta tras 5 intentos fallidos.
 - **Web Application:** el retiro de la Fake API, el rechazo de órdenes, el historial de equipos, los indicadores de calidad de los últimos 12 meses, el registro con el plan elegido en el Website y el footer con la columna para desarrolladores (`v1.5.0` y `v3.0.0`), y en `v3.1.0` el reintento de los planes mientras el API inicia, la liberación registrada en la auditoría solo cuando el API la acepta y los textos sin correos que el producto no envía, y en `v3.2.0` la pantalla para aceptar una invitación, el límite de usuarios del plan en el formulario de invitación y el aviso de cuenta bloqueada al iniciar sesión, y en `v3.3.0` el código de verificación personal de 6 dígitos que define cada cuenta nueva en el registro y al aceptar una invitación, y que se pide en cada inicio de sesión (US06).
-- **Website:** los botones de cada plan, que abren el registro con el plan y el ciclo elegidos, y la columna para desarrolladores con el Swagger UI del API (`v2.4.0`, `v2.4.1` y `v2.4.2`).
+- **Website:** los botones de cada plan, que abren el registro con el plan y el ciclo elegidos, y la columna para desarrolladores con el Swagger UI del API (`v2.4.0`, `v2.4.1` y `v2.4.2`), y en `v4.0.0`, la versión final del Website, a Andre Quispe en la sección del equipo.
 
 Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/2026, en orden cronológico; la columna Branch indica la rama `feature/`, `release/` o `hotfix/` que llevó cada commit a `develop`.
 
-**Website** (18 commits)
+**Website** (21 commits)
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |------------|--------|-----------|----------------|---------------------|---------------------|
@@ -1940,6 +1940,9 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-website | feature/team-andre | `eb01d12` | feat(team): add andre quispe to the team section | — | 03/12/2026 |
 | IngesCompany/doofplus-website | feature/team-andre | `796e7ee` | docs(changelog): add the new team member | — | 03/12/2026 |
 | IngesCompany/doofplus-website | develop | `caaeb3a` | Merge branch 'feature/team-andre' into develop | — | 03/12/2026 |
+| IngesCompany/doofplus-website | release/4.0.0 | `8430a59` | chore(release): prepare version 4.0.0 | — | 04/12/2026 |
+| IngesCompany/doofplus-website | main | `8c57029` | Merge branch 'release/4.0.0' | — | 04/12/2026 |
+| IngesCompany/doofplus-website | develop | `dc11265` | Merge branch 'release/4.0.0' into develop | — | 04/12/2026 |
 
 **Web Application** (98 commits)
 
@@ -2338,11 +2341,11 @@ En este Sprint se cambió la forma de desplegar los RESTful Web Services y la We
 2. **Base de datos MySQL 8 en Aiven.** Se creó un servicio MySQL administrado con SSL obligatorio. Render se conecta con las variables `DATABASE_URL`, `DATABASE_PORT`, `DATABASE_NAME`, `DATABASE_USER` y `DATABASE_PASSWORD` del perfil `prod`, que no están en el repositorio.
 3. **Web Service en Render desde la imagen.** Se creó el servicio `doofplus-platform-api` (plan gratuito, región Oregón) a partir de la imagen de cada release, con las variables `JWT_SECRET`, la base de datos, `JAVA_TOOL_OPTIONS` y las del correo (`SENDGRID_API_KEY`, `SENDGRID_FROM_EMAIL` con un Single Sender verificado en SendGrid, `DOOFPLUS_TEAM_EMAIL` y `WEB_APPLICATION_URL`) y de la clave interna de Contact us (`DOOFPLUS_BACKOFFICE_KEY`). Se publicaron `v3.0.0`, `v3.1.0` (la raíz redirige a Swagger UI), `v3.1.1` (orígenes de CORS de la Web Application) `v3.2.0` (privilegio de la invitación), `v3.3.0` (liberación bloqueada con desviaciones sin disponer y pruebas de integración de Manufacturing) y `v3.4.0` (correos de invitación y de Contact us, límite de usuarios y bloqueo tras 5 intentos fallidos). Después se cargaron los datos de demostración y un año de historia con los scripts del equipo, para que las cuentas de prueba del README entren y vean datos.
 4. **Web Application en Firebase Hosting.** Se creó el proyecto `doofplus-webapp-open` y se publicaron las releases `v3.0.0`, `v3.1.0`, `v3.2.0`, `v3.3.0` y el hotfix `v3.3.1`, que hace que el navegador revalide cada archivo en cada visita para que una release nueva no se mezcle con las traducciones de la anterior guardadas en caché, con `npm run build` y `npx firebase-tools deploy --only hosting`; su `environment.ts` apunta al API 3.x.
-5. **Website en GitHub Pages.** El workflow `deploy.yml` publica `main` en cada push; se publicaron `v2.4.0`, `v2.4.1` y `v2.4.2`, que enlazan la Web Application y el Swagger UI nuevos.
+5. **Website en GitHub Pages.** El workflow `deploy.yml` publica `main` en cada push; se publicaron `v2.4.0`, `v2.4.1` y `v2.4.2`, que enlazan la Web Application y el Swagger UI nuevos, y la versión final `v4.0.0`, con el equipo completo.
 
 | Producto | Versión | Fecha | URL |
 |---|---|---|---|
-| Website | `v2.4.2` (antes `v2.4.0` y `v2.4.1`) | 01/12/2026 | https://ingescompany.github.io/doofplus-website/ |
+| Website | `v4.0.0` (antes `v2.4.0`, `v2.4.1` y `v2.4.2`) | 04/12/2026 | https://ingescompany.github.io/doofplus-website/ |
 | Web Application | `v3.3.1` (antes `v1.4.1`, `v1.5.0`, `v3.0.0`, `v3.1.0`, `v3.2.0` y `v3.3.0`) | 03/12/2026 | https://doofplus-webapp-open.web.app |
 | RESTful Web Services | `v3.4.0` (antes `v2.0.0`, `v2.0.1`, `v3.0.0`, `v3.1.0`, `v3.1.1`, `v3.2.0` y `v3.3.0`) | 03/12/2026 | https://doofplus-platform-api.onrender.com |
 
