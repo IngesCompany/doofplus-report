@@ -40,35 +40,33 @@ La versión entregada en la TB2 cubre el ciclo de calidad de un lote, el acceso 
 
 ### Resumen del video
 
-El video About-The-Team presenta una síntesis del proceso de trabajo desarrollado por el equipo a lo largo del proyecto. Combina imágenes y video de sesiones reales de trabajo con una narración en voz en off que guía al espectador por las etapas principales: la organización del equipo, la distribución de roles, el desarrollo de las actividades y los resultados obtenidos. De este modo muestra la dinámica colaborativa y la manera en que se abordaron los desafíos del proyecto.
+El video About-The-Team (upc-pre-202620-1asi0729-7742-IngesCompany-about-the-team-sprint-4) presenta una síntesis del proceso de trabajo del equipo a lo largo de los cuatro Sprints. Combina imágenes y video de sesiones reales de trabajo con una narración en voz en off que recorre la organización del equipo, la retrospectiva de los Sprints 1 a 3, lo construido en el Sprint 4 y lo que el equipo aprendió.
 
-Además, el video incluye el testimonio ante cámara de cada participante, quien describe las actividades que realizó, el logro de los outcomes planteados y las competencias que desarrolló durante la experiencia. Estos testimonios aportan una mirada personal y complementan la visión global del trabajo en equipo, y muestran el aprendizaje alcanzado de forma individual y colectiva.
+Después, cada integrante da su testimonio ante cámara: describe lo que realizó, cómo comunicó su trabajo de forma oral y escrita (Student Outcome) y la competencia que más desarrolló. La retrospectiva de los Sprints 1 a 3 se reutiliza del video del Sprint 3 e incluye a Yhoshua Cobades, que participó hasta ese Sprint; los testimonios son de los cinco integrantes del Sprint 4.
 
-**Duración total:** [00:09:12]
+**Duración total:** [00:10:57]
 
 ### Cuadro de video representativo
 
-[![About-The-Team](https://img.youtube.com/vi/U-Wlk2l3wbA/maxresdefault.jpg)](https://www.youtube.com/watch?v=U-Wlk2l3wbA)
+[![About-The-Team](https://img.youtube.com/vi/nV68QZIrHSg/maxresdefault.jpg)](https://www.youtube.com/watch?v=nV68QZIrHSg)
 
 *Cuadro representativo del video About-The-Team.*
 
 ### Pauta de secuencias de contenido
 
-| N.º | Sección / Secuencia                        | Tiempo de inicio (hh:mm:ss) | Descripción breve                                                                                                                                                                                                      |
-|:---:|--------------------------------------------|:---------------------------:|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|  1  | Introducción / Presentación del equipo     |          00:00:00           | Startup IngesCompany, desarrolladora de Doofplus, empezamos escuchando a los usuarios, haciendo entrevistas, oyendo sus problemas, gracias a esto se pudo hacer el needfinding, para luego pasar a DDD               |
-|  2  | Proceso de trabajo del equipo (voz en off) |          00:00:19           | Una explicación del trabajo realizado a lo largo del curso, se menciona lo desarrollado en el sprint 1, sprint 2 y el sprint 3. Además, de mencionar brevemente de lo que desarrollará en el sprint 4                  |
-|  3  | Testimonio de Marcelo Angulo               |          00:04:15           | Trabajó en las entrevistas con los segmentos objetivos. Además, se encargó de la programación del bounded context Monitoring. <br> Para el outcome: trabajó comunicandose de forma clara tanto en oral como en escrito |
-|  4  | Testimonio de Yhoshua Cobades              |          00:05:13           | Trabajó en los aspectos de Domain Driven Design (Lenguaje Ubicuo), se encargó de los bounded context Quality y Manufacturing. <br> Para el outcome: expuso en el diseño del dominio                                    |
-|  5  | Testimonio de Ricardo Flores               |          00:06:25           | Trabajó en las entrevistas de segmentos por producción. se encargó del bounded context Quality. <br> Para el outcome: presentó el sprint planning por escrito.                                                         |
-|  6  | Testimonio de Daniel Rojas                 |          00:07:18           | Diseñó la arquitectura C4, diagramas c4, se encargó del bounded context Subscriptions. <br> Para el outcome: se encargó de explicar a sus compañeros sobre el código que implementaba.                                 |
-|  7  | Testimonio de Rodolfo Zavaleta             |          00:08:10           | Presentó al equipo, trabajó en la arquitectura del código de la Web Application, se encargó del bounded context Manufacturing y Shared. <br> Para el outcome: expuso el proyecto a un público de negocio.              |
+| N.º | Sección / Secuencia | Tiempo de inicio (hh:mm:ss) | Descripción breve |
+|:---:|---|:---:|---|
+| 1 | Introducción / Presentación del equipo | 00:00:00 | IngesCompany, la startup que desarrolla DoofPlus, empezó escuchando a los usuarios: las entrevistas de needfinding llevaron al diseño guiado por el dominio (DDD). |
+| 2 | Proceso de trabajo del equipo (voz en off) | 00:00:19 | Retrospectiva de los Sprints 1 a 3; en el Sprint 4, el ciclo de calidad de un lote (una incidencia abre una desviación y el lote no se libera con desviaciones sin disponer); y lo que el equipo aprendió. |
+| 3 | Testimonio de Marcelo Angulo | 00:05:43 | Investigó a los usuarios y lideró IoT Monitoring; en el Sprint 4 agregó el historial de calibraciones y mantenimientos de cada equipo e hizo las entrevistas de validación. <br> Para el outcome: expuso ese historial y redactó las Validation Interviews (5.3). |
+| 4 | Testimonio de Ricardo Flores | 00:06:33 | Lideró Quality & Compliance; en el Sprint 4 hizo que una incidencia abra una desviación y agregó las reglas de cierre y la fachada que bloquea la liberación. <br> Para el outcome: expuso esas reglas y actualizó los entrevistados y las User Personas. |
+| 5 | Testimonio de Andre Quispe | 00:07:23 | Se unió en el Sprint 4 y lideró Organizations: la fachada de Organizations, el retiro de la Fake API y la pantalla para aceptar una invitación. <br> Para el outcome: explicó al equipo el retiro de la Fake API y revisó los textos de la Web Application. |
+| 6 | Testimonio de Daniel Rojas | 00:08:13 | Diseñó la arquitectura C4 y lideró Subscriptions; en el Sprint 4 terminó el acceso y la facturación de cada laboratorio. <br> Para el outcome: alineó en el informe las User Stories, los diagramas y los endpoints con el producto. |
+| 7 | Testimonio de Rodolfo Zavaleta | 00:09:11 | Team Leader; lideró Manufacturing; en el Sprint 4 implementó el rechazo de órdenes, la liberación bloqueada, el registro con el plan del Website y los indicadores de calidad. <br> Para el outcome: demostró esas funciones, explicó las releases y el despliegue y redactó el Sprint 4. |
 
 ### Enlaces del video
 
-| Plataforma | URL                                                                                                                                                                                                                                                                                                                     | Uso |
-|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----|
-| Microsoft Stream | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f733_upc_edu_pe/IQDAODnF4cJATq3fvJ5N25dXAbNuKp45yHqBcpQGjiZQMS4?e=MVjjbN&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D | Versión publicada |
-| YouTube | https://youtu.be/U-Wlk2l3wbA                                                                                                                                                                                                                                                                              | Versión incrustada en el Landing Page |
-
-
+| Plataforma | URL | Uso |
+|------------|-----|-----|
+| Microsoft Stream | https://shorturl.at/cTOSg | Versión publicada |
+| YouTube | https://youtu.be/nV68QZIrHSg | Versión incrustada en el Website |
