@@ -53,6 +53,26 @@ Para la entrega AV2 (10/10/2026 al 15/11/2026) se agregó la sección 5.2.3 Spri
 
 ![Contributors del repositorio del informe - AV2](../assets/img/readme/insights/av2-contributors.png)
 
+### TB2
+
+Para la entrega TB2 (16/11/2026 al 04/12/2026) el equipo agregó la sección 5.2.4 Sprint 4, aplicó las mejoras de la retroalimentación del AV2 y alineó el informe con los productos desplegados, desde la versión 3.5.0 del Registro de Versiones. El 25/11/2026 dejaron el equipo Cobades Zamora, Yhoshua Hebert y Torres Juárez, Alisee Muriel, y se incorporó Quispe Almonacid, Andre Sebastian. El aporte de cada integrante fue el siguiente:
+
+- Zavaleta Gutierrez, Rodolfo Martin redactó las Technical Stories desde el rol que las consume, estimó todas las tareas de los Sprint Backlogs entre 4 y 8 horas, citó en APA 7 la Bibliografía, siguió la plantilla del curso en la carátula y el Student Outcome, agregó los videos de exposición y de evidencia a los anexos y registró en la sección 5.2.4 la evidencia de desarrollo, ejecución, servicios, despliegue y colaboración del Sprint 4.
+- Rojas Ambicho, Nestor Daniel alineó con el código del Sprint 4 los diagramas de contexto, C4, de clases y de base de datos, las tablas de endpoints y las User Stories, mostró los mock-ups en los User Flow Diagrams, redactó las conclusiones finales a partir de las Validation Interviews y agregó los videos de navegación del producto de los Sprints 2 a 4.
+- Angulo Ramírez, Marcelo Martín redactó la sección 5.3 Validation Interviews: el diseño de las entrevistas, los resúmenes de las sesiones de validación y la evaluación según heurísticas.
+- Flores Martinez, Ricardo Andres abrió la sección 5.2.4 con el Sprint Planning, los Aspect Leaders y el Sprint Backlog, y actualizó los User Persona y los datos de los entrevistados del Capítulo II.
+- Quispe Almonacid, Andre Sebastian agregó su perfil a la carátula y al Capítulo I, y su participación en el Sprint 4.
+
+El trabajo siguió GitFlow: cada cambio en su rama `feature/`, integrada en `develop` con `--no-ff`, y la versión de la entrega se publica en `main` mediante su rama `release/`. La siguiente tabla resume los commits de cada integrante en `develop` del repositorio del informe en ese periodo (sin contar los commits de merge), según *Insights › Contributors* (https://github.com/IngesCompany/doofplus-report/graphs/contributors):
+
+| Team Member | GitHub Username | Commits |
+|---|---|:---:|
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 41 |
+| Rojas Ambicho, Nestor Daniel | danRO-20 | 26 |
+| Flores Martinez, Ricardo Andres | Nitoryu2801 | 9 |
+| Angulo Ramírez, Marcelo Martín | Zock2005 | 6 |
+| Quispe Almonacid, Andre Sebastian | Seb2920 | 5 |
+
 ### Mejoras aplicadas según la retroalimentación del AV2
 
 A partir de la retroalimentación del docente sobre el AV2, el equipo corrigió el informe y los productos. Cada corrección se hizo en su rama `feature/`, unida a `develop` con `--no-ff`, y quedó en el Registro de Versiones:
