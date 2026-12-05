@@ -169,5 +169,6 @@
 | 4.0.9 | 05/12/2026 | Rojas Ambicho, Nestor Daniel | Sprint 4 (5.2.4): el Sprint 4 va del 16/11/2026 al 05/12/2026, fecha de la entrega de la TB2. |
 | 4.0.10 | 05/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Anexo A: enlace de Microsoft Stream del video de exposición de la TB1 (22:34), junto al de YouTube. |
 | 4.0.11 | 05/12/2026 | Rojas Ambicho, Nestor Daniel | Sprint Backlog 4 (5.2.4.3): al cierre del Sprint, el 05/12/2026, las 45 tareas están en *Done* (T230 se cerró con la entrega), con 261 horas estimadas, igual que el tablero de Jira. |
+| 4.0.12 | 05/12/2026 | Rojas Ambicho, Nestor Daniel | Sprint 4 (5.2.4.6): la versión desplegada de los RESTful Web Services es la `v3.4.3`, como en 5.2.4.7; comas en las listas de versiones de 5.2.4.4 y 5.2.4.7. |
 
 ---
