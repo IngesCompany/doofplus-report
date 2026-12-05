@@ -1852,7 +1852,7 @@ En el Sprint 4 se consideraron el Website, la Web Application y, en los RESTful 
 
 #### 5.2.4.3. Sprint Backlog 4
 
-El objetivo principal del Sprint 4 es cerrar el ciclo de calidad de un lote en los RESTful Web Services y en la Web Application (una incidencia registrada en producción abre una desviación, una desviación se cierra solo con su causa raíz y un lote con desviaciones sin disponer no se libera), y completar el acceso y la facturación de cada laboratorio (invitaciones con su rol y privilegio, límite de usuarios del plan y suscripción activada solo por un pago aprobado). El Sprint Backlog 4 reúne las tareas con las que se completan, en los RESTful Web Services y en la Web Application, los escenarios de las User Stories del Sprint, las tareas pendientes del Sprint 3 con su ID original y las tareas técnicas de versiones, despliegue y documentación. Cada tarea se estima entre 4 y 8 horas y su estado sale de los commits de `develop` de cada repositorio. Al 03/12/2026 hay 43 tareas en *Done* y 1 en *In-Process* (la actualización del informe, que se cierra con la entrega), con 255 horas estimadas en total.
+El objetivo principal del Sprint 4 es cerrar el ciclo de calidad de un lote en los RESTful Web Services y en la Web Application (una incidencia registrada en producción abre una desviación, una desviación se cierra solo con su causa raíz y un lote con desviaciones sin disponer no se libera), y completar el acceso y la facturación de cada laboratorio (invitaciones con su rol y privilegio, límite de usuarios del plan y suscripción activada solo por un pago aprobado). El Sprint Backlog 4 reúne las tareas con las que se completan, en los RESTful Web Services y en la Web Application, los escenarios de las User Stories del Sprint, las tareas pendientes del Sprint 3 con su ID original y las tareas técnicas de versiones, despliegue y documentación. Cada tarea se estima entre 4 y 8 horas y su estado sale de los commits de `develop` de cada repositorio. Al cierre del Sprint, el 05/12/2026 con la entrega de la TB2, las 45 tareas están en *Done*, con 261 horas estimadas en total.
 
 ![Sprint Backlog 4 en Jira](assets/img/chapter5/evidencia/jira-sprint4.png)
 
@@ -1906,7 +1906,7 @@ El objetivo principal del Sprint 4 es cerrar el ciclo de calidad de un lote en l
 | — | Tareas técnicas | T264 | Despliegue del API 3.0.0 | Desplegar la imagen del API en Render con su base de datos MySQL administrada y las variables de producción. | 8 | Zavaleta Gutierrez, Rodolfo Martin | Done |
 | — | Tareas técnicas | T265 | Correo del equipo y variables de SendGrid | Crear el remitente verificado y la API key de SendGrid y configurar sus variables en Render. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
 | — | Tareas técnicas | T266 | Release y despliegue de la Web Application | Publicar la release 3.0.0 de la Web Application apuntando al API 3.x y desplegarla en Firebase Hosting. | 4 | Zavaleta Gutierrez, Rodolfo Martin | Done |
-| — | Tareas técnicas | T230 | Informe: actualización del Sprint 4 | Actualizar 5.2.4, el Registro de Versiones, los insights y el Student Outcome. | 8 | Zavaleta Gutierrez, Rodolfo Martin | In-Process |
+| — | Tareas técnicas | T230 | Informe: actualización del Sprint 4 | Actualizar 5.2.4, el Registro de Versiones, los insights y el Student Outcome. | 8 | Zavaleta Gutierrez, Rodolfo Martin | Done |
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
