@@ -158,5 +158,6 @@
 | 3.6.60 | 05/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | 5.2.4.7: Web Application `v3.4.1` en Firebase Hosting (fechas en el idioma elegido). |
 | 3.6.61 | 05/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Anexo A: video de exposición de la TB2 (28:10). |
 | 4.0.0 | 05/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Release final de la TB2: Sprint 4 completo en el Capítulo V (5.2.4), Validation Interviews (5.3), videos About-the-Product y About-the-Team finales, Student Outcome, conclusiones y video de exposición de la TB2 en el Anexo A. |
+| 4.0.1 | 05/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | PDF: las tablas anchas, como los Sprint Backlogs, se ajustan al ancho de la página y ya no cortan las columnas Assigned To y Status. |
 
 ---
