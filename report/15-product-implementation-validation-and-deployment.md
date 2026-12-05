@@ -1819,7 +1819,7 @@ En este Sprint se incorporó Alisee Torres al equipo, por lo que participaron se
 
 ### 5.2.4. Sprint 4
 
-En esta sección se registra y explica el avance en términos de producto y trabajo colaborativo para el **Sprint 4** (del 16/11/2026 al 13/12/2026), cuyo enfoque es cerrar el ciclo de calidad de un lote en los RESTful Web Services (incidencia, desviación y liberación), completar el acceso y la facturación de cada laboratorio, terminar las tareas del Sprint 3 que quedaron pendientes, publicar las nuevas versiones con GitFlow y registrar las Validation Interviews de la TB2.
+En esta sección se registra y explica el avance en términos de producto y trabajo colaborativo para el **Sprint 4** (del 16/11/2026 al 05/12/2026), cuyo enfoque es cerrar el ciclo de calidad de un lote en los RESTful Web Services (incidencia, desviación y liberación), completar el acceso y la facturación de cada laboratorio, terminar las tareas del Sprint 3 que quedaron pendientes, publicar las nuevas versiones con GitFlow y registrar las Validation Interviews de la TB2.
 
 #### 5.2.4.1. Sprint Planning 4
 

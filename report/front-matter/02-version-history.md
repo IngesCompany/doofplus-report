@@ -166,5 +166,6 @@
 | 4.0.6 | 05/12/2026 | Rojas Ambicho, Nestor Daniel | Carátula: «(ya no participa)» junto al nombre de Marcelo Angulo, como en los de Yhoshua Cobades y Alisee Torres. |
 | 4.0.7 | 05/12/2026 | Rojas Ambicho, Nestor Daniel | Sprint 4 (5.2.4.4, 5.2.4.7 y 5.2.4.8): hotfix `v3.4.3` de la Web Application (usuarios activos, área e idioma del perfil y títulos largos), 118 commits, versión publicada en Firebase Hosting y commits de Daniel Rojas con la captura nueva de Insights › Contributors de la Web Application. |
 | 4.0.8 | 05/12/2026 | Rojas Ambicho, Nestor Daniel | Sprint 4 (5.2.4.4 y 5.2.4.8): commits de los RESTful Web Services (203), con la corrección del badge de versión del README (`3.4.3`), y commits de Daniel Rojas con la captura nueva de Insights › Contributors de los RESTful Web Services. |
+| 4.0.9 | 05/12/2026 | Rojas Ambicho, Nestor Daniel | Sprint 4 (5.2.4): el Sprint 4 va del 16/11/2026 al 05/12/2026, fecha de la entrega de la TB2. |
 
 ---
