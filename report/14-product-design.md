@@ -172,7 +172,7 @@ Las acciones y técnicas que guían a los usuarios son:
 
 2. ***Web Application:***
 - **Ingreso por entorno:** la elección de entorno (QA/QC, Production o Administration) precede al inicio de sesión; cada entorno se reconoce por su color, ícono y módulos.
-- **Navegación global:** barra lateral (sidebar) con los módulos del entorno. QA/QC: Quality overview, Quality indicators, Quality documents, Deviations, CAPA plans, Batch release, Analytical results, Audits, Audit trail, Regulatory reports y Tasks & collaboration. Production: Production overview, Production orders, Products & formulas, Batches, Raw materials, Equipment & sensors, IoT overview, Incidents y Tasks & collaboration. Administration: Administration overview, Users & profiles, Organizations, Subscriptions & payments, Audit trail y Tasks & collaboration.
+- **Navegación global:** barra lateral (sidebar) con los módulos del entorno. QA/QC: Quality overview, Quality indicators, Quality documents, Deviations, CAPA plans, Batch release, Analytical results, Audits, Audit trail, Regulatory reports y Tasks & collaboration. Production: Production overview, Production orders, Products & formulas, Batches, Raw materials, Equipment & sensors, IoT overview, Incidents y Tasks & collaboration. Administration: Administration overview (con el resumen de la organización y sus plantas), Users & profiles, Subscriptions & payments, Audit trail y Tasks & collaboration.
 - **Barra superior:** búsqueda global, selector de idioma y avatar del usuario, que abre "Profile & preferences".
 - **Navegación contextual:** breadcrumbs para ubicar al usuario dentro de un expediente y regresar a vistas generales.
 
@@ -673,7 +673,7 @@ Los mock-ups aplican el Design System de la sección 4.1 sobre los wireframes y 
 
 ![Mock-up · Equipment & IoT devices](assets/img/chapter4/web-application/mockups/desktop-segment-2-production-supervisor/production-equipment-iot-devices.png)
 
-**IoT overview y Equipment & sensor detail:** monitoreo en tiempo real de los sensores de planta y detalle de un equipo con sus lecturas, límites y alertas (US26).
+**IoT overview y Equipment & sensor detail:** monitoreo de los sensores de planta con las lecturas que envía ThingsBoard y detalle de un equipo con sus lecturas, límites y alertas (US26).
 
 | IoT overview | Equipment & sensor detail |
 | :---: | :---: |
@@ -691,13 +691,17 @@ Los mock-ups aplican el Design System de la sección 4.1 sobre los wireframes y 
 
 ![Mock-up · Administration overview](assets/img/chapter4/web-application/mockups/desktop-laboratory-administrator/administration-administration-overview.png)
 
-**Users & profiles e Invite user:** lista de usuarios con su rol y estado (Invited, Active, Locked, Disabled) y el diálogo para invitar a un nuevo integrante con su rol (US07, US55).
+**Users & profiles e Invite user:** lista de usuarios con su rol y estado (Invited o Active) y el diálogo para invitar a un nuevo integrante con su rol (US07, US55).
 
 | Users & profiles | Invite user |
 | :---: | :---: |
 | ![Users & profiles](assets/img/chapter4/web-application/mockups/desktop-laboratory-administrator/administration-users-profiles.png) | ![Invite user](assets/img/chapter4/web-application/mockups/desktop-laboratory-administrator/administration-invite-user.png) |
 
-**Subscriptions & payments:** plan vigente, modalidad mensual o anual, historial de pagos con Niubiz y su estado (Pending, Approved, Rejected), y las opciones de renovación y cancelación (US51, US52, US53).
+**Accept invitation:** el invitado abre el enlace del correo de la invitación y llega a esta pantalla, en el entorno de su rol, con su nombre, su correo y su perfil ya cargados desde la invitación. Define su contraseña (al menos 12 caracteres, con un número y un símbolo) y su código de verificación personal de 6 dígitos, que la plataforma le pide en cada inicio de sesión; al crear la cuenta toma el rol y el laboratorio de la invitación, que queda aceptada (US55, US06). La imagen corresponde a la pantalla implementada en la Web Application, con datos de ejemplo.
+
+![Mock-up · Accept invitation](assets/img/chapter4/web-application/mockups/desktop-laboratory-administrator/administration-accept-invitation.png)
+
+**Subscriptions & payments:** plan vigente, modalidad mensual o anual, historial de pagos con Niubiz y su estado (Pending, Approved, Rejected), la renovación con el pago del siguiente periodo y la cancelación (US51, US52, US53).
 
 ![Mock-up · Subscriptions & payments](assets/img/chapter4/web-application/mockups/desktop-laboratory-administrator/administration-subscriptions-payments.png)
 
@@ -727,7 +731,7 @@ En mobile, la navegación del entorno se agrupa en una barra inferior y las pant
 
 ### 4.4.4. Web Applications User Flow Diagrams
 
-Los User Flow Diagrams representan, para los mismos user goals de la sección 4.4.2, la secuencia de pantallas y acciones del camino principal (happy path) y las decisiones que llevan a caminos alternativos (unhappy paths). Se elaboraron en FigJam, en el mismo tablero: https://www.figma.com/board/6SfHJP9IQFJtTxZKgOYyWp que los Wireflow Diagrams.
+Los User Flow Diagrams representan, para los mismos user goals de la sección 4.4.2, la secuencia de pantallas y acciones del camino principal (happy path) y las decisiones que llevan a caminos alternativos (unhappy paths). Cada paso muestra el mock-up de su pantalla (sección 4.4.3) y cada camino alternativo, con borde rojo, el mock-up del estado que ve el usuario; así cada User Flow es consistente con el Wireflow del que deriva, que usa los wireframes de las mismas pantallas. Se elaboraron en FigJam, en el mismo tablero: https://www.figma.com/board/6SfHJP9IQFJtTxZKgOYyWp que los Wireflow Diagrams.
 
 #### Segmento 1 – Especialista QA/QC
 
@@ -879,7 +883,7 @@ La siguiente tabla resume la trazabilidad entre artefactos:
 | Manufacturing & Batch Management | Core | Producción y almacén | EP04, EP09 (productos y fórmulas) | Product, MasterFormula, RawMaterialLot, ProductionOrder, ProductionBatch | `manufacturing` |
 | Quality & Compliance | Core | Gestión documental, Control de calidad y liberación, Desviaciones y CAPA, Auditoría y cumplimiento | EP03, EP05, EP07, EP08, EP10 | QualityDocument, MaterialApproval, BatchReview, AnalyticalResult, Deviation, Audit, RegulatoryReport | `quality` |
 | IoT Monitoring | Supporting | Monitoreo de equipos (IoT) | EP06, EP09 (equipos, calibraciones y mantenimiento) | Equipment, IoTDevice, TelemetryReading, Alert | `iot-monitoring` / `iotmonitoring` |
-| Identity & Access Management | Generic | Plataforma y administración, Gestión documental | EP02 | User, ElectronicSignature | `iam` |
+| Identity & Access Management | Generic | Plataforma y administración, Gestión documental | EP02 | User, Invitation | `iam` |
 | Organizations & Profiles | Supporting | Plataforma y administración | EP01 (consultas del formulario de contacto), EP02 (registro de la organización) | Organization, Profile, ContactInquiry | `organizations` |
 | Subscriptions & Payments | Generic | Plataforma y administración | EP11 | Plan, Subscription | `subscriptions` |
 
@@ -1075,7 +1079,7 @@ Donde no interviene un sistema externo se escribió la business rule que el comm
 
 | Bounded context | Aggregates | Ejemplo de invariante |
 | --- | --- | --- |
-| IAM | User, ElectronicSignature | Una cuenta se bloquea tras 5 intentos fallidos; firmar exige reingresar la contraseña. |
+| IAM | User, Invitation | Una cuenta se bloquea tras 5 intentos fallidos; firmar exige reingresar la contraseña. |
 | Organizations & Profiles | ContactInquiry, Organization, Profile | El RUC de la organización es válido y único. |
 | Subscriptions & Payments | Plan, Subscription | La suscripción se activa solo si Niubiz autoriza el cobro. |
 | Manufacturing & Batch Management | Product, MasterFormula, RawMaterialLot, ProductionOrder, ProductionBatch | Un lote solo consume materia prima aprobada y solo Calidad puede liberarlo. |
@@ -1121,7 +1125,7 @@ Frames en Miro por bounded context. Debajo de los frames finales, el tablero tie
 
 Los aggregates se agruparon en seis bounded contexts, siguiendo los swimlanes del Big Picture y el lenguaje que comparten sus eventos, con nombres en inglés alineados al Ubiquitous Language y al código. Respecto del Design-Level original del equipo se mantuvieron los seis contextos y se refinaron sus aggregates: "Módulo de Credenciales y Sesión" pasó a User (la sesión se maneja con JWT y no se persiste), la matriz de roles pasó de Organizations a IAM, "Perfil Corporativo y Tenant" se dividió en Organization y Profile, "Inventario y Materia Prima" se separó en Product, MasterFormula y RawMaterialLot, "Lote de Producción" en ProductionOrder y ProductionBatch, "Registro de Maquinaria y Telemetría" en Equipment, IoTDevice, TelemetryReading y Alert, y "Expediente de Trazabilidad y Auditoría" en MaterialApproval, BatchReview, AnalyticalResult y Audit. Así cada aggregate protege un conjunto pequeño de reglas y se corresponde con una clase raíz y sus tablas.
 
-El context map muestra cómo se integran los contextos. Las consultas entre contextos pasan por un Anti-Corruption Layer (fachada `ContextFacade` del contexto proveedor y servicio `External…Service` del consumidor); las decisiones de Quality hacia Manufacturing se comunican con domain events.
+El context map muestra cómo se integran los contextos. Las consultas entre contextos pasan por un Anti-Corruption Layer (fachada `ContextFacade` del contexto proveedor y servicio `External…Service` del consumidor); las incidencias de Manufacturing llegan a Quality como domain events.
 
 Frame en Miro: https://miro.com/app/board/uXjVHkhKOXE=/?moveToWidget=3458764685756367552
 
@@ -1129,13 +1133,11 @@ Frame en Miro: https://miro.com/app/board/uXjVHkhKOXE=/?moveToWidget=34587646857
 
 | Contexto consumidor | Contexto proveedor | Integración | Motivo |
 | --- | --- | --- | --- |
-| Organizations & Profiles | IAM | ACL (`IamContextFacade`) | Crear la cuenta del administrador al registrar la organización. |
-| Quality & Compliance | IAM | ACL (`IamContextFacade`) | Registrar firmas electrónicas en aprobaciones y liberaciones. |
-| Subscriptions & Payments | Organizations & Profiles | ACL (`OrganizationsContextFacade`) | Validar la organización suscriptora. |
-| IoT Monitoring | Subscriptions & Payments | ACL (`SubscriptionsContextFacade`) | Respetar el límite de sensores del plan. |
-| Manufacturing | Quality & Compliance | ACL (`QualityContextFacade`) | Solicitar la aprobación de insumos y la cuarentena del lote. |
-| Manufacturing | Quality & Compliance | Domain events (`MaterialApprovalDecided`, `BatchReleaseDecided`) | Actualizar el estado del insumo y del lote con el dictamen de Calidad. |
-| Manufacturing e IoT Monitoring | Entre sí | ACL (`IotMonitoringContextFacade`, `ManufacturingContextFacade`) | Asignar sensores al lote y verificar que el lote esté en curso. |
+| Subscriptions & Payments | Organizations & Profiles | ACL (`OrganizationsContextFacade`) | Validar que la organización suscriptora existe. |
+| Subscriptions & Payments | IAM | ACL (`IamContextFacade`) | Identificar el laboratorio del administrador que gestiona la suscripción. |
+| IAM | Subscriptions & Payments | ACL (`SubscriptionsContextFacade`) | Respetar el límite de usuarios del plan al invitar a un integrante. |
+| Manufacturing | Quality & Compliance | ACL (`QualityContextFacade`) | Impedir la liberación de un lote con desviaciones sin disponer. |
+| Quality & Compliance | Manufacturing | Domain event (`IncidentRegisteredEvent`) | Abrir una desviación por cada incidencia registrada en un lote. |
 
 ### 4.6.2. Software Architecture Context Diagram
 
@@ -1152,11 +1154,13 @@ Sistemas externos:
 
 - **ThingsBoard:** plataforma IoT que recibe las lecturas de los sensores de planta y las reenvía a DoofPlus.
 - **Niubiz:** pasarela de pagos que autoriza los cobros de las suscripciones.
-- **SendGrid:** servicio de correo para invitaciones, alertas y notificaciones.
+- **SendGrid:** servicio de correo para las invitaciones, los avisos de Contact us al equipo de DoofPlus y, en la evolución del producto, las alertas y notificaciones.
 - **RFID Reader:** lector del almacén con el que el Jefe de Producción escanea la etiqueta RFID de cada lote de insumo recibido; envía ese código a DoofPlus.
-- **Authenticator App (TOTP):** aplicación móvil del usuario que genera los códigos del segundo factor. No se integra por API con DoofPlus, por eso su relación se dibuja con línea punteada.
+- **Authenticator App (TOTP):** aplicación móvil del usuario que genera los códigos del segundo factor. No se integra por API con DoofPlus, por eso su relación se dibuja con línea punteada. En la versión entregada, el segundo factor es un código de verificación personal; la Authenticator App forma parte de la evolución del producto.
 
 En el diagrama se observa que las cuatro personas usan DoofPlus mediante HTTPS, que ThingsBoard envía la telemetría al sistema mediante un webhook y que DoofPlus se integra con Niubiz y SendGrid a través de sus API REST. DIGEMID, identificada en el EventStorming, no forma parte del diagrama porque inspecciona al laboratorio sin intercambiar datos con DoofPlus: el modelo C4 solo incluye a las personas y los sistemas conectados directamente con el sistema.
+
+> **Alcance implementado (TB2).** Los RESTful Web Services se integran con Niubiz, que opera en modo de pruebas porque las credenciales de comercio solo se entregan a comercios afiliados; con SendGrid, que envía las invitaciones a los nuevos integrantes y avisa al equipo de DoofPlus de cada consulta de Contact us; y con ThingsBoard, que envía la telemetría con su API key. Las alertas de IoT Monitoring se registran y se consultan en la Web Application, y el segundo factor de autenticación es un código de verificación personal de seis dígitos que cada usuario elige al crear su cuenta (en el registro del laboratorio o al aceptar su invitación) y que se guarda con la cuenta. El envío de alertas en tiempo real por WebSocket y por correo, y el segundo factor con una Authenticator App (TOTP), están contemplados en esta arquitectura y forman parte de la evolución del producto (ver Conclusiones).
 
 ![Context Level Diagram](assets/img/chapter4/software-architecture/c4/c4-01-context.png)
 
@@ -1169,8 +1173,8 @@ En el nivel de contenedores, la atención pasa de "quién usa el sistema" a "có
 | Website | HTML5, CSS3, JavaScript | GitHub Pages | Presentar la propuesta de valor, los planes y el equipo, y llevar a cada usuario, mediante el call to action, al inicio de sesión de su entorno o al registro de la organización. |
 | Web Application | Archivos estáticos generados por `ng build` | Firebase Hosting | Entregar al navegador del usuario el contenido estático y la Single-Page Application (`index.html` y los archivos JavaScript y CSS). No ejecuta lógica de negocio. |
 | Single-Page Application | Angular, Angular Material, TypeScript, ngx-translate | Navegador del usuario | Toda la interfaz de DoofPlus, con un módulo por bounded context; consume el RESTful API con un token JWT. |
-| RESTful API | Spring Boot, Java, Spring Data JPA, Spring Security, springdoc-openapi | Render | Monolito modular con los seis bounded contexts; expone endpoints REST documentados con OpenAPI (Swagger), recibe la telemetría de ThingsBoard y publica notificaciones por WebSocket (STOMP). |
-| Database | MySQL 8 | Railway | Persistencia relacional; las tablas se agrupan por bounded context. |
+| RESTful API | Spring Boot, Java, Spring Data JPA, Spring Security, springdoc-openapi | Render | Monolito modular con los seis bounded contexts; expone endpoints REST documentados con OpenAPI (Swagger), recibe la telemetría de ThingsBoard, autoriza los cobros con Niubiz y envía correos con SendGrid. |
+| Database | MySQL 8 | Aiven | Persistencia relacional; las tablas se agrupan por bounded context. |
 
 La aplicación web de DoofPlus se representa con dos contenedores, como indica el modelo C4 para una Single-Page Application. Al compilar el proyecto Angular se genera una carpeta con `index.html` y los archivos JavaScript y CSS; Firebase Hosting (Web Application) solo los entrega cuando el usuario ingresa a la URL de DoofPlus, y la aplicación se ejecuta en el navegador del usuario (Single-Page Application), por eso este contenedor se dibuja con la forma de un navegador. El Website es un contenedor aparte.
 
@@ -1180,7 +1184,7 @@ En el diagrama se observa que:
 
 - El visitante ingresa al **Website**, cuyo call to action lo lleva a la URL de la Web Application.
 - Los tres usuarios de la plataforma visitan la URL de DoofPlus; la **Web Application** entrega la **Single-Page Application** a su navegador, y desde ese momento trabajan con la SPA.
-- La **Single-Page Application** se comunica solo con el **RESTful API**: realiza peticiones JSON/HTTPS con un token JWT y recibe las alertas en tiempo real por WebSocket.
+- La **Single-Page Application** se comunica solo con el **RESTful API**: realiza peticiones JSON/HTTPS con un token JWT. La recepción de las alertas en tiempo real por WebSocket forma parte de la evolución del producto.
 - El **RESTful API** lee y escribe en la **Database** mediante Spring Data JPA, recibe la telemetría de **ThingsBoard** sin pasar por la SPA y se integra con **Niubiz** y **SendGrid**.
 - El **RFID Reader** se conecta al equipo del almacén y escribe el código de la etiqueta en la Single-Page Application como entrada de teclado (USB HID), por lo que no requiere integración con el RESTful API.
 
@@ -1213,19 +1217,19 @@ En el diagrama se observa que los usuarios trabajan en el shell de `Shared`, que
 El RESTful API es un monolito modular: cada bounded context es un paquete de Spring Boot independiente, y los paquetes solo se comunican mediante fachadas ACL (`<Context>ContextFacade`) y eventos de dominio.
 
 - **Shared:** clase base de los aggregates auditables, estrategia de nombres en snake_case, el tipo `Result` y la configuración común.
-- **Identity & Access Management:** registro e inicio de sesión con JWT y TOTP, usuarios, roles, bloqueo de cuentas tras cinco intentos fallidos y firmas electrónicas. Envía las invitaciones por SendGrid.
-- **Organizations & Profiles:** organizaciones (con RUC único), plantas, perfiles y consultas de contacto. Al registrar una organización pide a IAM crear su usuario administrador y avisa de cada consulta por SendGrid.
-- **Subscriptions & Payments:** planes, suscripciones, pagos, renovaciones y cancelaciones. Autoriza los cobros con Niubiz.
+- **Identity & Access Management:** registro e inicio de sesión con JWT y un código de verificación personal como segundo factor, usuarios, roles, invitaciones y bloqueo de cuentas tras cinco intentos fallidos. Envía las invitaciones por SendGrid y consulta a Subscriptions & Payments el límite de usuarios del plan.
+- **Organizations & Profiles:** organizaciones (con RUC único), plantas, perfiles y consultas de contacto. Avisa de cada consulta de contacto por SendGrid.
+- **Subscriptions & Payments:** planes, suscripciones, pagos y cancelaciones; cada pago aprobado activa o renueva la suscripción. Autoriza los cobros con Niubiz y consulta a Organizations & Profiles y a IAM la organización suscriptora.
 - **Manufacturing & Batch Management:** productos, fórmulas maestras, lotes de insumos, órdenes de producción, lotes e incidencias.
-- **IoT Monitoring:** equipos, calibraciones, sensores, lecturas de telemetría y alertas. Recibe la telemetría de ThingsBoard y envía las alertas por WebSocket y por SendGrid.
+- **IoT Monitoring:** equipos, calibraciones, sensores, lecturas de telemetría y alertas. Recibe la telemetría de ThingsBoard y registra las alertas, que se consultan en la Web Application; su envío por WebSocket y por SendGrid forma parte de la evolución del producto.
 - **Quality & Compliance:** documentos de calidad, dictamen de insumos, revisión y liberación de lotes, desviaciones, CAPA, auditorías, audit trail y reportes regulatorios.
 
 En el diagrama se observa que:
 
-- La Single-Page Application llama a cada bounded context mediante sus endpoints REST; con IoT Monitoring, además, recibe las alertas en tiempo real por WebSocket.
-- Organizations & Profiles crea el administrador de la organización mediante la fachada de IAM, y Quality & Compliance le pide a IAM la firma electrónica de documentos y liberaciones.
-- Manufacturing & Batch Management solicita a Quality & Compliance la aprobación de insumos y la cuarentena de los lotes; Quality & Compliance le devuelve su veredicto mediante los eventos `MaterialApprovalDecided` y `BatchReleaseDecided`.
-- Manufacturing & Batch Management pide a IoT Monitoring asignar sensores a cada lote, e IoT Monitoring consulta a Manufacturing el lote en curso al registrar cada lectura y a Subscriptions & Payments el límite de sensores del plan.
+- La Single-Page Application llama a cada bounded context mediante sus endpoints REST, también para consultar las alertas de IoT Monitoring.
+- Subscriptions & Payments comprueba con Organizations & Profiles que la organización existe y obtiene de IAM el laboratorio del administrador; IAM consulta a Subscriptions & Payments el límite de usuarios del plan al invitar a un integrante.
+- Manufacturing & Batch Management consulta a Quality & Compliance si un lote tiene desviaciones sin disponer antes de su liberación, y publica `IncidentRegisteredEvent` para que Quality & Compliance abra la desviación de cada incidencia.
+- La firma electrónica de la liberación se registra en Quality & Compliance (`BatchRelease`) y en el audit trail.
 - Cada bounded context persiste sus datos en sus propias tablas de la Database.
 
 ![Component Diagram - RESTful API](assets/img/chapter4/software-architecture/c4/c4-04-api-components.png)
@@ -1244,27 +1248,27 @@ El diseño orientado a objetos traduce los aggregates del Design-Level EventStor
 
 ### 4.7.1. Class Diagrams
 
-**Identity & Access Management.** `User` es el aggregate root de la identidad: controla su estado (`INVITED`, `ACTIVE`, `LOCKED`, `DISABLED`), su planta, sus roles y los intentos fallidos de inicio de sesión. `Invitation` registra la invitación de un nuevo usuario con su rol y su planta hasta que la acepta o vence. `ElectronicSignature` registra quién firmó qué registro y con qué significado. Los servicios de tokens (JWT), hashing (BCrypt) y TOTP se definen como interfaces implementadas en la capa de infraestructura.
+**Identity & Access Management.** `User` es el aggregate root de la identidad: guarda el estado de la cuenta (`invited` o `active`), el entorno, la planta, el privilegio (por ejemplo, `qa-release` para firmar la liberación de un lote), el laboratorio y sus roles (`Role`). `Invitation` registra la invitación de un nuevo integrante con su rol, su planta y su privilegio; al crearla se envía por correo el enlace para aceptarla, y no se crea si el laboratorio ya llegó al límite de usuarios de su plan, que IAM consulta a Subscriptions & Payments mediante `ExternalSubscriptionService`. Al registrarse con ese correo, el usuario toma el rol y el laboratorio de la invitación, que queda aceptada. Cinco contraseñas o códigos incorrectos seguidos bloquean la cuenta durante 15 minutos (`registerFailedSignIn` e `isLocked`). La firma electrónica de una liberación exige reingresar la contraseña y se conserva en `BatchRelease` (Quality) y en el audit trail. Los servicios de tokens (JWT) y hashing (BCrypt) se definen como interfaces implementadas en la capa de infraestructura; el código de verificación personal del segundo factor se guarda con BCrypt, igual que la contraseña. `IamContextFacade` permite a otros bounded contexts leer el usuario y su laboratorio sin usar el modelo de IAM.
 
 ![Class Diagram - IAM](assets/img/chapter4/diagram-class/class-01-iam.png)
 
-**Organizations & Profiles.** `Organization` agrupa sus plantas (`Facility`, de manufactura o de laboratorio de control de calidad) y se identifica por el value object `Ruc`; `UserProfile` guarda los datos, el área, la sede y las preferencias de cada usuario; `AdministrativeActivity` registra la actividad reciente que muestra el resumen de administración; `ContactInquiry` registra las consultas enviadas desde el formulario "Contact us" de la Web Application y, mediante una policy, avisa al equipo de DoofPlus.
+**Organizations & Profiles.** `Organization` agrupa sus plantas (`Facility`, de manufactura o de laboratorio de control de calidad) y se identifica por el value object `Ruc`; `UserProfile` guarda los datos, el área, la sede y las preferencias de cada usuario; `AdministrativeActivity` registra la actividad reciente que muestra el resumen de administración; `ContactInquiry` registra las consultas enviadas desde el formulario "Contact us" de la Web Application y avisa de cada una al correo del equipo de DoofPlus; las consultas solo se leen con la clave interna del equipo en el header `X-Api-Key`. `OrganizationsContextFacade` permite a otros bounded contexts comprobar que una organización existe y leer su nombre.
 
 ![Class Diagram - Organizations & Profiles](assets/img/chapter4/diagram-class/class-02-organizations.png)
 
-**Subscriptions & Payments.** `Plan` se identifica por el value object `PlanKey` (`standard-lab`, `enterprise`) y define sus precios y los límites de usuarios y sensores (0 significa ilimitado). `Subscription` controla el ciclo de vida de la suscripción (pendiente, activa, cancelada o vencida) y su periodo vigente, guarda la tarjeta (`PaymentCard`, solo marca, últimos cuatro dígitos y vencimiento) y el correo de facturación (`BillingEmail`), y registra sus pagos; cada `Payment` lleva el número de comprobante que se muestra en el historial de facturas. `PaymentGateway` abstrae la pasarela y `NiubizPaymentGateway` la implementa.
+**Subscriptions & Payments.** `Plan` se identifica por el value object `PlanKey` (`standard-lab`, `enterprise`) y define sus precios y los límites de usuarios y sensores (0 significa ilimitado). `Subscription` controla el ciclo de vida de la suscripción (pendiente, activa, cancelada o vencida) y su periodo vigente, guarda la tarjeta (`PaymentCard`, solo marca, últimos cuatro dígitos y vencimiento) y el correo de facturación (`BillingEmail`), y registra sus pagos; cada `Payment` lleva el número de comprobante que se muestra en el historial de facturas. `PaymentGateway` abstrae la pasarela y `NiubizPaymentGateway` la implementa; sin credenciales de comercio opera en modo de pruebas. Solo un pago aprobado activa o renueva la suscripción (`applyApprovedPayment`), y cuando termina el periodo pagado sin renovarse, una suscripción activa o cancelada pasa a vencida (`expireIfPeriodEnded`). `PlanCatalogSeeder` carga el catálogo de planes al iniciar la plataforma, y `SubscriptionExpirationScheduler` aplica ese vencimiento al iniciar la plataforma y cada medianoche, y `SubscriptionsContextFacade` expone a IAM el límite de usuarios del plan vigente de cada laboratorio.
 
 ![Class Diagram - Subscriptions & Payments](assets/img/chapter4/diagram-class/class-03-subscriptions.png)
 
-**Manufacturing & Batch Management.** `ProductionBatch` es el aggregate central del dominio: concentra el ciclo de vida del lote con los estados que muestra la Web Application (`PLANNED`, `IN_PROGRESS`, `ON_HOLD`, `RELEASE_REQUESTED` y `RELEASED`), la línea, el responsable y el avance del lote, sus consumos de insumos, sus incidencias y su línea de tiempo (`BatchEvent`, cuyo tono `NORMAL`, `WARNING` o `DANGER` colorea cada entrada). Las lecturas de proceso del lote las aportan los sensores de IoT Monitoring. `ProductionOrder` agrupa sus operaciones (`Operation`) con su avance y guarda los códigos del producto y del lote que produce; `MasterFormula` contiene los componentes y parámetros de la fórmula (`FormulaItem`) y se enlaza al producto por su código; `RawMaterialLot` controla la recepción, el muestreo y el dictamen de cada lote de insumo, y el lote de producción al que se asigna; `Product` completa el contexto.
+**Manufacturing & Batch Management.** `ProductionBatch` es el aggregate central del dominio: concentra el ciclo de vida del lote con los estados que muestra la Web Application (`PLANNED`, `IN_PROGRESS`, `ON_HOLD`, `RELEASE_REQUESTED` y `RELEASED`), la línea, el responsable y el avance del lote, sus consumos de insumos, sus incidencias y su línea de tiempo (`BatchEvent`, cuyo tono `NORMAL`, `WARNING` o `DANGER` colorea cada entrada). Las lecturas de proceso del lote las aportan los sensores de IoT Monitoring. `ProductionOrder` agrupa sus operaciones (`Operation`) con su avance y guarda los códigos del producto y del lote que produce; `MasterFormula` contiene los componentes y parámetros de la fórmula (`FormulaItem`) y se enlaza al producto por su código; `RawMaterialLot` controla la recepción, el muestreo y el dictamen de cada lote de insumo, y el lote de producción al que se asigna; `Product` completa el contexto. Una orden planificada puede rechazarse con su motivo (`REJECTED`, `rejectionReason`). Al registrar una incidencia, `ProductionBatch` publica `IncidentRegisteredEvent` para que Quality abra la desviación; antes de liberar un lote, `ExternalQualityService` consulta a Quality si tiene desviaciones sin disponer, y `ManufacturingContextFacade` permite a otros bounded contexts leer un lote por su número.
 
 ![Class Diagram - Manufacturing & Batch Management](assets/img/chapter4/diagram-class/class-04-manufacturing.png)
 
-**IoT Monitoring.** `Equipment` mantiene su estado de calibración (`FIT`, `DUE`, `NOT_FIT`) y su historial de calibraciones y mantenimientos; `Sensor` representa un dispositivo de ThingsBoard instalado en un equipo, con sus límites y el lote asignado; `Reading` guarda cada lectura y, cuando un valor sale de los límites del sensor, se crea un `Alert` que se reconoce y se vincula a una desviación.
+**IoT Monitoring.** `Equipment` mantiene su estado de calibración (`FIT`, `DUE`, `NOT_FIT`) y la última calibración y el próximo mantenimiento, y su historial se guarda en `EquipmentCalibration` y `EquipmentMaintenance`; `Sensor` representa un dispositivo de ThingsBoard instalado en un equipo, con sus límites y el lote asignado; `Reading` guarda cada lectura y, cuando un valor sale de los límites del sensor, se crea un `Alert` que se reconoce y se vincula a una desviación.
 
 ![Class Diagram - IoT Monitoring](assets/img/chapter4/diagram-class/class-05-iot.png)
 
-**Quality & Compliance.** `QualityDocument` gestiona cada versión de los SOP y protocolos con su revisión y aprobación; `AnalyticalResult` registra los ensayos de cada lote y detecta los OOS; `BatchRelease` controla la liberación del lote con firma electrónica; `Evidence` adjunta los archivos de cada registro. `Deviation` controla la clasificación, el riesgo, la causa raíz y la disposición; `CapaPlan` agrupa sus acciones correctivas y preventivas (`CapaAction`); `Audit` registra sus hallazgos (`AuditFinding`); `AuditEvent`, de solo inserción, persiste el read model "Audit trail" del Design-Level EventStorming; `RegulatoryReport` guarda los reportes generados; `CollaborationTask` y `TaskComment` soportan las tareas entre áreas, y `TraceabilityGap` señala los registros que faltan en un lote.
+**Quality & Compliance.** `QualityDocument` gestiona cada versión de los SOP y protocolos con su revisión y aprobación; `AnalyticalResult` registra los ensayos de cada lote y detecta los OOS; `BatchRelease` controla la liberación del lote con firma electrónica; `Evidence` adjunta los archivos de cada registro. `Deviation` controla la clasificación, el riesgo (severidad, probabilidad y detectabilidad), la causa raíz y la disposición, y no se cierra sin causa raíz, ni sin CAPA si es mayor o crítica; `CapaPlan` agrupa sus acciones correctivas y preventivas (`CapaAction`); `Audit` registra sus hallazgos (`AuditFinding`); `AuditEvent`, de solo inserción, persiste el read model "Audit trail" del Design-Level EventStorming; `RegulatoryReport` guarda los reportes generados; `CollaborationTask` y `TaskComment` soportan las tareas entre áreas, y `TraceabilityGap` señala los registros que faltan en un lote. `BatchRelease` publica los eventos de solicitud, aprobación y rechazo de la liberación; `IncidentRegisteredEventHandler` abre una desviación cuando Manufacturing publica `IncidentRegisteredEvent`, y `QualityContextFacade` le indica a Manufacturing si un lote tiene desviaciones sin disponer, para no liberarlo.
 
 ![Class Diagram - Quality & Compliance](assets/img/chapter4/diagram-class/class-06-quality.png)
 
@@ -1274,7 +1278,7 @@ La base de datos de DoofPlus se implementa en MySQL 8 y se genera a partir de la
 
 - **Organización por bounded context:** cada contexto tiene su propio conjunto de tablas, que corresponde a sus aggregates. Dentro de un contexto se usan llaves foráneas; entre contextos las referencias son lógicas (solo el identificador) y se marcan como "ref <contexto>.<tabla>" en los diagramas.
 - **Convenciones:** nombres en inglés, en snake_case y en plural, aplicados con la estrategia `SnakeCaseWithPluralizedTablePhysicalNamingStrategy`; llaves primarias `bigint AUTO_INCREMENT`; restricciones `NOT NULL`, `UNIQUE` y estados como enumeraciones en texto.
-- **Auditoría e integridad:** todas las tablas incluyen `created_at` y `updated_at` (omitidos en los diagramas); `audit_events` es de solo inserción y `electronic_signatures` conserva las firmas de cada registro, en línea con los principios ALCOA y 21 CFR Part 11.
+- **Auditoría e integridad:** todas las tablas incluyen `created_at` y `updated_at` (omitidos en los diagramas); `audit_events` es de solo inserción, y la firma de cada liberación (quién, cuándo y con qué decisión) se conserva en `batch_releases` y en el audit trail, en línea con los principios ALCOA y 21 CFR Part 11.
 
 ### 4.8.1. Database Diagrams
 
@@ -1282,11 +1286,11 @@ Los diagramas se elaboraron con Mermaid (Diagram-as-Code), uno por bounded conte
 
 | Bounded context | Tablas | Aggregates que persiste |
 | --- | --- | --- |
-| IAM | users, roles, user_roles, invitations, electronic_signatures | User, Invitation, ElectronicSignature |
+| IAM | iam_users, iam_roles, iam_user_roles, iam_invitations | User, Invitation |
 | Organizations & Profiles | organizations, facilities, user_profiles, administrative_activities, contact_inquiries | Organization, UserProfile, AdministrativeActivity, ContactInquiry |
 | Subscriptions & Payments | plans, subscriptions, payments | Plan, Subscription |
 | Manufacturing & Batch Management | products, master_formulas, formula_items, raw_material_lots, production_orders, operations, production_batches, material_consumptions, incidents, batch_events | Product, MasterFormula, RawMaterialLot, ProductionOrder, ProductionBatch |
-| IoT Monitoring | equipment, calibration_records, maintenance_records, sensors, readings, alerts | Equipment, Sensor, Reading, Alert |
+| IoT Monitoring | equipment, equipment_calibrations, equipment_maintenances, sensors, readings, alerts | Equipment, Sensor, Reading, Alert |
 | Quality & Compliance | quality_documents, analytical_results, batch_releases, evidence, deviations, capa_plans, capa_actions, audits, audit_findings, audit_events, regulatory_reports, collaboration_tasks, task_comments, traceability_gaps | QualityDocument, AnalyticalResult, BatchRelease, Evidence, Deviation, CapaPlan, Audit, AuditEvent, RegulatoryReport, CollaborationTask, TaskComment, TraceabilityGap |
 
 **Identity & Access Management**

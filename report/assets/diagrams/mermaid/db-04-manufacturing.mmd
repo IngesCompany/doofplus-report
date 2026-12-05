@@ -53,9 +53,10 @@ erDiagram
     varchar(30) batch_code "B-26041"
     varchar(30) line "Line 02"
     decimal planned_quantity "(12,4)"
-    varchar(20) status "PLANNED, APPROVED, IN_PROGRESS, ON_HOLD, COMPLETED"
+    varchar(20) status "PLANNED, APPROVED, IN_PROGRESS, ON_HOLD, COMPLETED, REJECTED"
     datetime planned_start
     datetime planned_end
+    varchar(500) rejection_reason "nullable"
   }
   operations {
     bigint id PK

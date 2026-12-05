@@ -2,45 +2,41 @@
 title: "Database Diagram – IAM Bounded Context (MySQL 8)"
 ---
 erDiagram
-  users {
+  iam_users {
     bigint id PK
     bigint organization_id "ref organizations.organizations"
-    bigint facility_id "ref organizations.facilities"
-    varchar(150) full_name
-    varchar(255) email UK
-    varchar(255) password_hash
-    varchar(64) mfa_secret "encrypted (TOTP)"
-    varchar(20) status "INVITED, ACTIVE, LOCKED, DISABLED"
-    int failed_sign_in_attempts
-    datetime locked_until "nullable"
+    varchar(150) organization_name
+    varchar(120) full_name
+    varchar(120) email UK
+    varchar(120) password "BCrypt"
+    varchar(120) two_factor_code "BCrypt, nullable"
+    int failed_sign_in_attempts "nullable, failed sign-ins in a row"
+    datetime locked_until "nullable, end of the 15-minute lock"
+    varchar(20) environment "qa, production, administration"
+    varchar(100) facility
+    varchar(100) plant
+    varchar(30) privilege "administrator, none, qa-release, read-only, no-final-release"
+    varchar(20) status "invited, active"
   }
-  roles {
+  iam_roles {
     bigint id PK
-    varchar(40) name UK "ROLE_ADMINISTRATOR, ROLE_QA_SPECIALIST, ..."
+    enum name UK "ROLE_ADMINISTRATOR, ROLE_QA_SPECIALIST, ..."
   }
-  user_roles {
+  iam_user_roles {
     bigint user_id PK, FK
     bigint role_id PK, FK
   }
-  invitations {
+  iam_invitations {
     bigint id PK
     bigint organization_id "ref organizations.organizations"
     varchar(100) facility "facility name"
     varchar(40) role "ROLE_QA_SPECIALIST, ROLE_INTERNAL_AUDITOR, ..."
-    varchar(150) full_name
-    varchar(255) email
+    varchar(30) privilege "none, qa-release, read-only, no-final-release"
+    varchar(120) full_name
+    varchar(120) email
     varchar(500) note
     varchar(20) status "PENDING, ACCEPTED, EXPIRED"
     datetime sent_at
   }
-  electronic_signatures {
-    bigint id PK
-    bigint user_id FK
-    varchar(100) entity_type
-    bigint entity_id
-    varchar(20) meaning "AUTHORED, REVIEWED, APPROVED, RELEASED"
-    datetime signed_at
-  }
-  users ||--o{ user_roles : "has"
-  roles ||--o{ user_roles : "grants"
-  users ||--o{ electronic_signatures : "signs"
+  iam_users ||--o{ iam_user_roles : "has"
+  iam_roles ||--o{ iam_user_roles : "grants"

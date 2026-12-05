@@ -10,28 +10,36 @@ classDiagram
   class User {
     <<Aggregate Root>>
     -Long id
-    -Long organizationId
-    -Long facilityId
+    -String email
+    -String password
     -String fullName
-    -EmailAddress email
-    -String passwordHash
-    -String mfaSecret
-    -UserStatus status
+    -String environment
+    -String facility
+    -String status
+    -String privilege
+    -Long organizationId
+    -String organizationName
+    -String plant
+    -String twoFactorCode
     -int failedSignInAttempts
+    -LocalDateTime lockedUntil
     -Set~Role~ roles
-    +User(SignUpCommand command, String passwordHash, List~Role~ roles)
-    +activate(String passwordHash, String mfaSecret) void
-    +assignRole(Role role) User
-    +registerFailedSignIn() void
-    +resetFailedSignIns() void
-    +lock() void
-    +isLocked() boolean
+    +User(SignUpCommand command, String hashedPassword, String hashedTwoFactorCode, List~Role~ roles)
+    +hasTwoFactor() boolean
+    +isLocked(LocalDateTime now) boolean
+    +registerFailedSignIn(LocalDateTime now) void
+    +registerSuccessfulSignIn() void
+    +hasSignInFailures() boolean
+    +addRole(Role role) User
+    +addRoles(List~Role~ roles) User
   }
   class Role {
     <<Entity>>
     -Long id
     -Roles name
-    +getStringName() String
+    +Role(Roles name)
+    +toRoleFromName(String name) Role$
+    +validateRoleSet(List~Role~ roles) List~Role~$
   }
   class Invitation {
     <<Aggregate Root>>
@@ -40,42 +48,22 @@ classDiagram
     -String facility
     -Roles role
     -String fullName
-    -EmailAddress email
+    -String email
     -String note
+    -String privilege
     -InvitationStatus status
     -LocalDateTime sentAt
-    +Invitation(SendInvitationCommand command)
-    +accept() void
-    +expire() void
-  }
-  class ElectronicSignature {
-    <<Aggregate Root>>
-    -Long id
-    -Long userId
-    -String entityType
-    -Long entityId
-    -SignatureMeaning meaning
-    -LocalDateTime signedAt
-    +ElectronicSignature(SignRecordCommand command)
-  }
-  class EmailAddress {
-    <<Value Object>>
-    +String address
+    +Invitation(SendInvitationCommand command, Roles role)
+    +accept() boolean
+    +expire() boolean
   }
   class Roles {
     <<enumeration>>
     ROLE_ADMINISTRATOR
     ROLE_QA_SPECIALIST
-    ROLE_QUALITY_MANAGER
     ROLE_PRODUCTION_SUPERVISOR
+    ROLE_QUALITY_MANAGER
     ROLE_INTERNAL_AUDITOR
-  }
-  class UserStatus {
-    <<enumeration>>
-    INVITED
-    ACTIVE
-    LOCKED
-    DISABLED
   }
   class InvitationStatus {
     <<enumeration>>
@@ -83,40 +71,37 @@ classDiagram
     ACCEPTED
     EXPIRED
   }
-  class SignatureMeaning {
-    <<enumeration>>
-    AUTHORED
-    REVIEWED
-    APPROVED
-    RELEASED
-  }
   class UserRepository {
     <<interface>>
-    +findByEmail(EmailAddress email) Optional~User~
-    +existsByEmail(EmailAddress email) boolean
+    +findByEmail(String email) Optional~User~
+    +existsByEmail(String email) boolean
+    +existsByOrganizationId(Long organizationId) boolean
+    +countByOrganizationId(Long organizationId) long
+    +saveSignInState(User user) void
+  }
+  class RoleRepository {
+    <<interface>>
+    +findByName(Roles name) Optional~Role~
+    +existsByName(Roles name) boolean
   }
   class InvitationRepository {
     <<interface>>
     +findAllByOrganizationId(Long organizationId) List~Invitation~
-  }
-  class ElectronicSignatureRepository {
-    <<interface>>
-    +findByEntityTypeAndEntityId(String entityType, Long entityId) List~ElectronicSignature~
+    +existsPendingByEmail(String email) boolean
+    +findPendingByEmail(String email) Optional~Invitation~
   }
   class UserCommandService {
     <<interface>>
     +handle(SignUpCommand command) Result~User, ApplicationError~
-    +handle(SignInCommand command) Result~AuthenticatedUser, ApplicationError~
-    +handle(AssignRoleCommand command) Result~User, ApplicationError~
+    +handle(SignInCommand command) Result~ImmutablePair, ApplicationError~
   }
   class InvitationCommandService {
     <<interface>>
     +handle(SendInvitationCommand command) Result~Invitation, ApplicationError~
-    +handle(AcceptInvitationCommand command) Result~User, ApplicationError~
   }
-  class SignatureCommandService {
+  class RoleCommandService {
     <<interface>>
-    +handle(SignRecordCommand command) Result~ElectronicSignature, ApplicationError~
+    +handle(SeedRolesCommand command) void
   }
   class TokenService {
     <<interface>>
@@ -128,32 +113,44 @@ classDiagram
     +encode(CharSequence rawPassword) String
     +matches(CharSequence rawPassword, String encodedPassword) boolean
   }
-  class TotpService {
+  class ApplicationReadyEventHandler {
+    <<Event Handler>>
+    +on(ApplicationReadyEvent event) void
+  }
+  class ExternalSubscriptionService {
+    <<ACL>>
+    +fetchUserLimitByOrganizationId(Long organizationId) int
+  }
+  class ExternalOrganizationService {
+    <<ACL>>
+    +fetchOrganizationNameById(Long organizationId) String
+  }
+  class EmailService {
     <<interface>>
-    +verifyCode(String secret, String code) boolean
+    +send(String to, String subject, String body) void
   }
   class IamContextFacade {
-    +createAdministrator(Long organizationId, String fullName, String email, String password) Long
-    +signRecord(Long userId, String password, String entityType, Long entityId, String meaning) Long
+    <<Facade>>
+    +fetchUserIdByEmail(String email) Long
+    +fetchEmailByUserId(Long userId) String
+    +fetchOrganizationIdByUserId(Long userId) Long
   }
   AbstractDomainAggregateRoot <|-- User
   AbstractDomainAggregateRoot <|-- Invitation
-  AbstractDomainAggregateRoot <|-- ElectronicSignature
   User "0..*" o-- "1..*" Role : has
-  User *-- EmailAddress : email
-  User --> UserStatus : status
   Invitation --> Roles : role
   Invitation --> InvitationStatus : status
   Role --> Roles : name
-  ElectronicSignature "0..*" --> "1" User : signedBy
-  ElectronicSignature --> SignatureMeaning : meaning
   UserRepository ..> User : persists
+  RoleRepository ..> Role : persists
   InvitationRepository ..> Invitation : persists
-  ElectronicSignatureRepository ..> ElectronicSignature : persists
   UserCommandService ..> TokenService : uses
-  UserCommandService ..> HashingService : uses
-  UserCommandService ..> TotpService : uses
-  InvitationCommandService ..> UserCommandService : createsUser
-  SignatureCommandService ..> HashingService : verifiesIdentity
-  IamContextFacade ..> UserCommandService : delegates
-  IamContextFacade ..> SignatureCommandService : delegates
+  UserCommandService ..> HashingService : checks password and 2FA code
+  UserCommandService ..> InvitationRepository : takes role and laboratory of the invitation
+  InvitationCommandService ..> InvitationRepository : uses
+  InvitationCommandService ..> ExternalSubscriptionService : checks the user limit of the plan
+  InvitationCommandService ..> ExternalOrganizationService : reads the laboratory name
+  InvitationCommandService ..> EmailService : emails the invitation link
+  UserCommandService ..> UserRepository : counts failed sign-ins and locks
+  ApplicationReadyEventHandler ..> RoleCommandService : seeds the roles
+  IamContextFacade ..> User : reads
