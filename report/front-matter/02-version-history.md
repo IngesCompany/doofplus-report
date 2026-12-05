@@ -170,5 +170,6 @@
 | 4.0.10 | 05/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Anexo A: enlace de Microsoft Stream del video de exposición de la TB1 (22:34), junto al de YouTube. |
 | 4.0.11 | 05/12/2026 | Rojas Ambicho, Nestor Daniel | Sprint Backlog 4 (5.2.4.3): al cierre del Sprint, el 05/12/2026, las 45 tareas están en *Done* (T230 se cerró con la entrega), con 261 horas estimadas, igual que el tablero de Jira. |
 | 4.0.12 | 05/12/2026 | Rojas Ambicho, Nestor Daniel | Sprint 4 (5.2.4.6): la versión desplegada de los RESTful Web Services es la `v3.4.3`, como en 5.2.4.7; comas en las listas de versiones de 5.2.4.4 y 5.2.4.7. |
+| 4.0.13 | 05/12/2026 | Rojas Ambicho, Nestor Daniel | Sprints 2 y 3 (5.2.2.6 y 5.2.3.7): la Fake API y el servicio del API del Sprint 3 ya no están publicados; se indica la URL del API del Sprint 4. |
 
 ---
