@@ -2390,8 +2390,8 @@ En el Sprint 4 participaron cinco integrantes, con la incorporación de Andre Qu
 
 | Team Member | GitHub Username | Website | Web Application | RESTful Web Services | Total |
 |---|---|:---:|:---:|:---:|:---:|
-| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 16 | 38 | 63 | 117 |
-| Rojas Ambicho, Nestor Daniel | danRO-20 | 0 | 7 | 23 | 30 |
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 16 | 38 | 65 | 119 |
+| Rojas Ambicho, Nestor Daniel | danRO-20 | 0 | 11 | 23 | 34 |
 | Angulo Ramírez, Marcelo Martín | Zock2005 | 0 | 12 | 32 | 44 |
 | Flores Martinez, Ricardo Andres | Nitoryu2801 | 0 | 0 | 6 | 6 |
 | Quispe Almonacid, Andre Sebastian | Seb2920 | 0 | 8 | 9 | 17 |
@@ -2402,7 +2402,7 @@ Flores Martinez, Ricardo Andres lideró Quality & Compliance: la mayor parte de 
 - **Web Application:** https://github.com/IngesCompany/doofplus-web-application/graphs/contributors y https://github.com/IngesCompany/doofplus-web-application/network
 - **RESTful Web Services:** https://github.com/IngesCompany/doofplus-platform/graphs/contributors y https://github.com/IngesCompany/doofplus-platform/network
 
-Las capturas usan el rango del 14/11/2026 al 04/12/2026, porque GitHub agrupa los commits en semanas que empiezan el domingo y con el 16/11 deja fuera la semana del 15 al 21/11. Por eso también aparecen los commits del 15/11/2026, del cierre del Sprint 3 (2 de Daniel Rojas en el Website y 5 y 4 de Yhoshua Cobades en la Web Application y en los RESTful Web Services), que la tabla no cuenta.
+Las capturas usan el rango del 14/11/2026 al 04/12/2026, porque GitHub agrupa los commits en semanas que empiezan el domingo y con el 16/11 deja fuera la semana del 15 al 21/11. Por eso también aparecen los commits del 15/11/2026, del cierre del Sprint 3 (2 de Daniel Rojas en el Website y 5 y 4 de Yhoshua Cobades en la Web Application y en los RESTful Web Services), que la tabla no cuenta. La tabla se recontó el 05/12/2026 e incluye las releases `3.4.0` y `3.4.1` de la Web Application, de Daniel Rojas, y la `3.4.1` de los RESTful Web Services, de Rodolfo Zavaleta, por lo que suma algunos commits que las capturas aún no muestran.
 
 ![Insights › Contributors del Website en el Sprint 4](assets/img/chapter5/sprint4/sprint4-insights-website.png)
 

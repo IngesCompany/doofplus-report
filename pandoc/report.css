@@ -220,7 +220,18 @@ th, td {
   padding: 4px 8px;
   border: 1px solid #d1d9e0;
   vertical-align: top;
-  /* anywhere (not break-word) lets wide tables such as the Sprint Backlogs shrink to the page instead of overflowing it. */
+  overflow-wrap: break-word;
+}
+
+/* Tables of six or more columns (Sprint Backlogs, commits of each Sprint) use a smaller font and may break a long
+   word, so they fit the page instead of cutting their last columns. report.lua marks them as wide. */
+table.wide {
+  font-size: 0.72em;
+}
+
+table.wide th,
+table.wide td {
+  padding: 3px 5px;
   overflow-wrap: anywhere;
 }
 
