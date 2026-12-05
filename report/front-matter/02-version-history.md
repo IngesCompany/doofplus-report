@@ -156,5 +156,6 @@
 | 3.6.58 | 04/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Student Outcome: comunicación oral de Angulo Ramírez, Marcelo Martín (AV1 y AV2), de Flores Martinez, Ricardo Andres (AV1) y de Zavaleta Gutierrez, Rodolfo Martin (AV2), según sus tareas de los Sprints 1 y 3. |
 | 3.6.59 | 05/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | 5.2.4.7: RESTful Web Services `v3.4.1` en Render (mensajes de error de Suscripciones en inglés y español) y Web Application `v3.4.0` en Firebase Hosting (pagar, renovar y cancelar la suscripción). |
 | 3.6.60 | 05/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | 5.2.4.7: Web Application `v3.4.1` en Firebase Hosting (fechas en el idioma elegido). |
+| 3.6.61 | 05/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Anexo A: video de exposición de la TB2 (28:10). |
 
 ---
