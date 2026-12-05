@@ -141,6 +141,14 @@ local function in_contents(block)
     or pandoc.utils.stringify(block.content):match("^%d+%.") ~= nil
 end
 
+--- Marks the tables of six or more columns as wide, so report.css fits them to the page.
+function Table(tbl)
+  if #tbl.colspecs >= 6 then
+    tbl.classes:insert("wide")
+  end
+  return tbl
+end
+
 function Pandoc(doc)
   local blocks = doc.blocks
   local cover_first, cover_last = find_cover(blocks)
