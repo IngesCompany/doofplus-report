@@ -34,7 +34,7 @@ Proyecto
 <div style="display: inline-block; text-align: left;">
 
 **Código** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **Apellidos y Nombres**<br>
-u202321425 &nbsp; &nbsp; Angulo Ramírez, Marcelo Martín<br>
+u202321425 &nbsp; &nbsp; Angulo Ramírez, Marcelo Martín (ya no participa)<br>
 u20231h117 &nbsp; &nbsp; Cobades Zamora, Yhoshua Hebert (ya no participa)<br>
 u202423162 &nbsp; &nbsp; Flores Martinez, Ricardo Andres<br>
 u20241f397 &nbsp; &nbsp; Rojas Ambicho, Nestor Daniel<br>
