@@ -160,5 +160,6 @@
 | 4.0.0 | 05/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Release final de la TB2: Sprint 4 completo en el Capítulo V (5.2.4), Validation Interviews (5.3), videos About-the-Product y About-the-Team finales, Student Outcome, conclusiones y video de exposición de la TB2 en el Anexo A. |
 | 4.0.1 | 05/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | PDF: las tablas anchas, como los Sprint Backlogs, se ajustan al ancho de la página y ya no cortan las columnas Assigned To y Status. |
 | 4.0.2 | 05/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | PDF: solo las tablas de seis o más columnas (Sprint Backlogs y commits) usan una letra más pequeña y pueden partir palabras largas; las demás tablas vuelven a mostrarse como antes. 5.2.4.8: commits recontados con las releases `3.4.0` y `3.4.1` de la Web Application y `3.4.1` de los RESTful Web Services. |
+| 4.0.3 | 05/12/2026 | Rojas Ambicho, Nestor Daniel | Team Collaboration Insights del Sprint 4 (5.2.4.8): capturas de Insights › Contributors de los 3 repositorios con el rango del 14/11/2026 al 05/12/2026, que ya muestran las releases finales de la Web Application y de los RESTful Web Services. |
 
 ---
