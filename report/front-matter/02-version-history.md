@@ -163,5 +163,6 @@
 | 4.0.3 | 05/12/2026 | Rojas Ambicho, Nestor Daniel | Team Collaboration Insights del Sprint 4 (5.2.4.8): capturas de Insights › Contributors de los 3 repositorios con el rango del 14/11/2026 al 05/12/2026, que ya muestran las releases finales de la Web Application y de los RESTful Web Services. |
 | 4.0.4 | 05/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Project Report Collaboration Insights: captura de Insights › Contributors del repositorio del informe en el periodo de la TB2. |
 | 4.0.5 | 05/12/2026 | Rojas Ambicho, Nestor Daniel | Sprint 4 (5.2.4.4 y 5.2.4.7): commits y despliegues de las releases y hotfixes del 04/12 y del 05/12 de la Web Application (`v3.4.0`, `v3.4.1` y `v3.4.2`, 112 commits) y de los RESTful Web Services (`v3.4.1`, `v3.4.2` y `v3.4.3`, 200 commits), versiones publicadas en Firebase Hosting y Render, y commits por integrante de 5.2.4.8 con sus capturas de Insights › Contributors. |
+| 4.0.6 | 05/12/2026 | Rojas Ambicho, Nestor Daniel | Carátula: «(ya no participa)» junto al nombre de Marcelo Angulo, como en los de Yhoshua Cobades y Alisee Torres. |
 
 ---
