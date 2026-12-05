@@ -220,7 +220,8 @@ th, td {
   padding: 4px 8px;
   border: 1px solid #d1d9e0;
   vertical-align: top;
-  overflow-wrap: break-word;
+  /* anywhere (not break-word) lets wide tables such as the Sprint Backlogs shrink to the page instead of overflowing it. */
+  overflow-wrap: anywhere;
 }
 
 th {
