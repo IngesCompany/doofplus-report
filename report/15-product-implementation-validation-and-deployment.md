@@ -2077,7 +2077,7 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-web-application | hotfix/3.4.3 | `a7caaf2` | chore(release): bump version to 3.4.3 | — | 05/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `8fa3343` | Merge branch 'hotfix/3.4.3' into develop | — | 05/12/2026 |
 
-**RESTful Web Services** (200 commits)
+**RESTful Web Services** (203 commits)
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |------------|--------|-----------|----------------|---------------------|---------------------|
@@ -2281,6 +2281,9 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-platform | hotfix/3.4.3 | `0616d21` | fix(subscriptions): apply the plan in force to the user limit of the invitations | — | 05/12/2026 |
 | IngesCompany/doofplus-platform | hotfix/3.4.3 | `dabe094` | chore(release): bump version to 3.4.3 | — | 05/12/2026 |
 | IngesCompany/doofplus-platform | develop | `93b552c` | Merge branch 'hotfix/3.4.3' into develop | — | 05/12/2026 |
+| IngesCompany/doofplus-platform | main | `f72862a` | Merge branch 'hotfix/3.4.3' into main | — | 05/12/2026 |
+| IngesCompany/doofplus-platform | hotfix/readme-version-badge | `c64b2c4` | docs: show version 3.4.3 in the readme badge | — | 05/12/2026 |
+| IngesCompany/doofplus-platform | develop | `7f1ba4f` | Merge branch 'hotfix/readme-version-badge' into develop | — | 05/12/2026 |
 
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
@@ -2427,7 +2430,7 @@ En el Sprint 4 participaron cinco integrantes, con la incorporación de Andre Qu
 | Team Member | GitHub Username | Website | Web Application | RESTful Web Services | Total |
 |---|---|:---:|:---:|:---:|:---:|
 | Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 16 | 38 | 67 | 121 |
-| Rojas Ambicho, Nestor Daniel | danRO-20 | 0 | 17 | 25 | 42 |
+| Rojas Ambicho, Nestor Daniel | danRO-20 | 0 | 17 | 26 | 43 |
 | Angulo Ramírez, Marcelo Martín | Zock2005 | 0 | 12 | 32 | 44 |
 | Flores Martinez, Ricardo Andres | Nitoryu2801 | 0 | 0 | 6 | 6 |
 | Quispe Almonacid, Andre Sebastian | Seb2920 | 0 | 8 | 9 | 17 |
@@ -2438,7 +2441,7 @@ Flores Martinez, Ricardo Andres lideró Quality & Compliance: la mayor parte de 
 - **Web Application:** https://github.com/IngesCompany/doofplus-web-application/graphs/contributors y https://github.com/IngesCompany/doofplus-web-application/network
 - **RESTful Web Services:** https://github.com/IngesCompany/doofplus-platform/graphs/contributors y https://github.com/IngesCompany/doofplus-platform/network
 
-Las capturas usan el rango del 14/11/2026 al 05/12/2026, porque GitHub agrupa los commits en semanas que empiezan el domingo y con el 16/11 deja fuera la semana del 15 al 21/11. Por eso también aparecen los commits del 15/11/2026, del cierre del Sprint 3 (2 de Daniel Rojas en el Website y 5 y 4 de Yhoshua Cobades en la Web Application y en los RESTful Web Services), que la tabla no cuenta. La tabla y las capturas incluyen las releases `3.4.0` y `3.4.1` y los hotfixes `3.4.2` y `3.4.3` de la Web Application, de Daniel Rojas, y en los RESTful Web Services la release `3.4.1` y el hotfix `3.4.2`, de Rodolfo Zavaleta, y el hotfix `3.4.3`, de Daniel Rojas, del 04/12 y el 05/12/2026.
+Las capturas usan el rango del 14/11/2026 al 05/12/2026, porque GitHub agrupa los commits en semanas que empiezan el domingo y con el 16/11 deja fuera la semana del 15 al 21/11. Por eso también aparecen los commits del 15/11/2026, del cierre del Sprint 3 (2 de Daniel Rojas en el Website y 5 y 4 de Yhoshua Cobades en la Web Application y en los RESTful Web Services), que la tabla no cuenta. La tabla y las capturas incluyen las releases `3.4.0` y `3.4.1` y los hotfixes `3.4.2` y `3.4.3` de la Web Application, de Daniel Rojas, y en los RESTful Web Services la release `3.4.1` y el hotfix `3.4.2`, de Rodolfo Zavaleta, y el hotfix `3.4.3` y la versión del badge del README, de Daniel Rojas, del 04/12 y el 05/12/2026.
 
 ![Insights › Contributors del Website en el Sprint 4](assets/img/chapter5/sprint4/sprint4-insights-website.png)
 
