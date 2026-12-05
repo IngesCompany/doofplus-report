@@ -2514,7 +2514,7 @@ Cada sesión dura entre 20 y 30 minutos, se graba y sigue este orden:
 | W2. Encontrar la sección de su segmento y entrar a la Web Application desde su botón | Si el llamado a la acción por segmento es claro |
 | W3. Revisar los planes y las preguntas frecuentes | Si la información de planes responde sus dudas |
 
-**Web Application:** https://doofplus-webapp.web.app. Los user flows son los de la sección 4.4.4.
+**Web Application:** https://doofplus-webapp-open.web.app. Los user flows son los de la sección 4.4.4.
 
 | Segmento | User flow (4.4.4) | Tarea que se le da al usuario |
 |---|---|---|
@@ -2632,7 +2632,7 @@ Para el AV2 el equipo hizo una primera evaluación heurística interna sobre los
 | **AUDITOR** | IngesCompany |
 | **CLIENTE(S)** | Evaluación interna del equipo, sin usuarios externos (15/11/2026) |
 
-**SITE o APP A EVALUAR:** DoofPlus: Website (https://ingescompany.github.io/doofplus-website/) y Web Application (https://doofplus-webapp.web.app).
+**SITE o APP A EVALUAR:** DoofPlus: Website (https://ingescompany.github.io/doofplus-website/) y Web Application (https://doofplus-webapp-open.web.app).
 
 **TAREAS A EVALUAR:**
 
