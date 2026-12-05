@@ -152,5 +152,6 @@
 | 3.6.54 | 04/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Conclusiones y Anexo B: video About-the-Team final del Sprint 4 (10:57) con los tiempos de cada testimonio. Sprint 4: hotfix del Website `v4.0.2` con ese video, y en 5.2.4.8 los 14 commits del Website y su captura de Insights. |
 | 3.6.55 | 04/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | 5.4 y Anexo B: video About-the-Product final del Sprint 4 (1:56) con sus partes. Sprint 4: hotfix del Website `v4.0.3` con ese video y el despliegue en dos jobs, y en 5.2.4.8 los 16 commits del Website y su captura de Insights. |
 | 3.6.56 | 04/12/2026 | Rojas Ambicho, Nestor Daniel | 5.2.4.3: captura del board del Sprint 4 en Jira con las 26 tareas en Listo. |
+| 3.6.57 | 04/12/2026 | Rojas Ambicho, Nestor Daniel | Contenido: Sprint 3, Sprint 4 y Evolución del producto en la tabla de contenido. 5.3.1 y 5.3.3: URL de la Web Application desplegada. Anexo B: video de las entrevistas de validación. |
 
 ---
