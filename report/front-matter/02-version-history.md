@@ -154,5 +154,6 @@
 | 3.6.56 | 04/12/2026 | Rojas Ambicho, Nestor Daniel | 5.2.4.3: captura del board del Sprint 4 en Jira con las 26 tareas en Listo. |
 | 3.6.57 | 04/12/2026 | Rojas Ambicho, Nestor Daniel | Contenido: Sprint 3, Sprint 4 y Evolución del producto en la tabla de contenido. 5.3.1 y 5.3.3: URL de la Web Application desplegada. Anexo B: video de las entrevistas de validación. |
 | 3.6.58 | 04/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | Student Outcome: comunicación oral de Angulo Ramírez, Marcelo Martín (AV1 y AV2), de Flores Martinez, Ricardo Andres (AV1) y de Zavaleta Gutierrez, Rodolfo Martin (AV2), según sus tareas de los Sprints 1 y 3. |
+| 3.6.59 | 05/12/2026 | Zavaleta Gutierrez, Rodolfo Martin | 5.2.4.7: RESTful Web Services `v3.4.1` en Render (mensajes de error de Suscripciones en inglés y español) y Web Application `v3.4.0` en Firebase Hosting (pagar, renovar y cancelar la suscripción). |
 
 ---
