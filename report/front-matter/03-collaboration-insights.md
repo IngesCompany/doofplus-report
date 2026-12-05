@@ -73,6 +73,10 @@ El trabajo siguió GitFlow: cada cambio en su rama `feature/`, integrada en `dev
 | Angulo Ramírez, Marcelo Martín | Zock2005 | Sección 5.3 Validation Interviews: diseño, resúmenes de las sesiones y evaluación según heurísticas |
 | Quispe Almonacid, Andre Sebastian | Seb2920 | Carátula, Capítulo I y su participación en el Sprint 4 |
 
+![Contributors del repositorio del informe - TB2](../assets/img/readme/insights/tb2-contributors.png)
+
+*Figura: Insights › Contributors de `doofplus-report` del 14/11/2026 al 05/12/2026. Los 7 commits de YhoshuaCZ son del 15/11/2026, del cierre del AV2, que entran en la captura porque GitHub agrupa los commits en semanas que empiezan el domingo.*
+
 ### Mejoras aplicadas según la retroalimentación del AV2
 
 A partir de la retroalimentación del docente sobre el AV2, el equipo corrigió el informe y los productos. Cada corrección se hizo en su rama `feature/`, unida a `develop` con `--no-ff`, y quedó en el Registro de Versiones:
