@@ -2402,19 +2402,19 @@ Flores Martinez, Ricardo Andres lideró Quality & Compliance: la mayor parte de 
 - **Web Application:** https://github.com/IngesCompany/doofplus-web-application/graphs/contributors y https://github.com/IngesCompany/doofplus-web-application/network
 - **RESTful Web Services:** https://github.com/IngesCompany/doofplus-platform/graphs/contributors y https://github.com/IngesCompany/doofplus-platform/network
 
-Las capturas usan el rango del 14/11/2026 al 04/12/2026, porque GitHub agrupa los commits en semanas que empiezan el domingo y con el 16/11 deja fuera la semana del 15 al 21/11. Por eso también aparecen los commits del 15/11/2026, del cierre del Sprint 3 (2 de Daniel Rojas en el Website y 5 y 4 de Yhoshua Cobades en la Web Application y en los RESTful Web Services), que la tabla no cuenta. La tabla se recontó el 05/12/2026 e incluye las releases `3.4.0` y `3.4.1` de la Web Application, de Daniel Rojas, y la `3.4.1` de los RESTful Web Services, de Rodolfo Zavaleta, por lo que suma algunos commits que las capturas aún no muestran.
+Las capturas usan el rango del 14/11/2026 al 05/12/2026, porque GitHub agrupa los commits en semanas que empiezan el domingo y con el 16/11 deja fuera la semana del 15 al 21/11. Por eso también aparecen los commits del 15/11/2026, del cierre del Sprint 3 (2 de Daniel Rojas en el Website y 5 y 4 de Yhoshua Cobades en la Web Application y en los RESTful Web Services), que la tabla no cuenta. La tabla y las capturas incluyen las releases `3.4.0` y `3.4.1` de la Web Application, de Daniel Rojas, y la `3.4.1` de los RESTful Web Services, de Rodolfo Zavaleta, del 04/12 y el 05/12/2026.
 
 ![Insights › Contributors del Website en el Sprint 4](assets/img/chapter5/sprint4/sprint4-insights-website.png)
 
-*Figura: Insights › Contributors de `doofplus-website` del 14/11/2026 al 04/12/2026: 16 commits de Rodolfo Zavaleta, incluidas las releases 4.0.0, 4.0.1, 4.0.2 y 4.0.3.*
+*Figura: Insights › Contributors de `doofplus-website` del 14/11/2026 al 05/12/2026: 16 commits de Rodolfo Zavaleta, incluidas las releases 4.0.0, 4.0.1, 4.0.2 y 4.0.3.*
 
 ![Insights › Contributors de la Web Application en el Sprint 4](assets/img/chapter5/sprint4/sprint4-insights-web-application.png)
 
-*Figura: Insights › Contributors de `doofplus-web-application` del 14/11/2026 al 04/12/2026.*
+*Figura: Insights › Contributors de `doofplus-web-application` del 14/11/2026 al 05/12/2026.*
 
 ![Insights › Contributors de los RESTful Web Services en el Sprint 4](assets/img/chapter5/sprint4/sprint4-insights-platform.png)
 
-*Figura: Insights › Contributors de `doofplus-platform` del 14/11/2026 al 04/12/2026.*
+*Figura: Insights › Contributors de `doofplus-platform` del 14/11/2026 al 05/12/2026.*
 
 
 ## 5.3. Validation Interviews
