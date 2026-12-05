@@ -1912,8 +1912,8 @@ El objetivo principal del Sprint 4 es cerrar el ciclo de calidad de un lote en l
 
 En el Sprint 4 se trabajó en los tres productos siguiendo GitFlow: una rama `feature/` por cambio, unida a `develop` con `--no-ff`, y ramas `release/` y `hotfix/` unidas a `main` y a `develop` con su tag. Los principales avances fueron:
 
-- **RESTful Web Services:** rutas con sustantivos en plural (`v2.0.0`), seguridad del sign-up y del JWT (`v2.0.1`), el rechazo de una orden de producción, el evento de incidencia y la desviación que abre en Quality, las reglas de cierre de una desviación, las fachadas ACL de Manufacturing, Organizations, Subscriptions y Quality, el historial de calibraciones y mantenimientos, las reglas de Subscriptions con el modo de pruebas de Niubiz, el servicio de correo con SendGrid, los ejemplos de request en OpenAPI (`v3.0.0` y `v3.1.0`), el privilegio de la invitación (`v3.2.0`), la liberación bloqueada con desviaciones sin disponer y las pruebas de integración de Manufacturing (`v3.3.0`), y en `v3.4.0` el correo de invitación con SendGrid, el límite de usuarios del plan, el correo al equipo por cada consulta de Contact us, la clave interna para leer esas consultas y el bloqueo de la cuenta tras 5 intentos fallidos.
-- **Web Application:** el retiro de la Fake API, el rechazo de órdenes, el historial de equipos, los indicadores de calidad de los últimos 12 meses, el registro con el plan elegido en el Website y el footer con la columna para desarrolladores (`v1.5.0` y `v3.0.0`), y en `v3.1.0` el reintento de los planes mientras el API inicia, la liberación registrada en la auditoría solo cuando el API la acepta y los textos sin correos que el producto no envía, y en `v3.2.0` la pantalla para aceptar una invitación, el límite de usuarios del plan en el formulario de invitación y el aviso de cuenta bloqueada al iniciar sesión, y en `v3.3.0` el código de verificación personal de 6 dígitos que define cada cuenta nueva en el registro y al aceptar una invitación, y que se pide en cada inicio de sesión (US06).
+- **RESTful Web Services:** rutas con sustantivos en plural (`v2.0.0`), seguridad del sign-up y del JWT (`v2.0.1`), el rechazo de una orden de producción, el evento de incidencia y la desviación que abre en Quality, las reglas de cierre de una desviación, las fachadas ACL de Manufacturing, Organizations, Subscriptions y Quality, el historial de calibraciones y mantenimientos, las reglas de Subscriptions con el modo de pruebas de Niubiz, el servicio de correo con SendGrid, los ejemplos de request en OpenAPI (`v3.0.0` y `v3.1.0`), el privilegio de la invitación (`v3.2.0`), la liberación bloqueada con desviaciones sin disponer y las pruebas de integración de Manufacturing (`v3.3.0`), y en `v3.4.0` el correo de invitación con SendGrid, el límite de usuarios del plan, el correo al equipo por cada consulta de Contact us, la clave interna para leer esas consultas y el bloqueo de la cuenta tras 5 intentos fallidos, en `v3.4.1` los mensajes de error de Subscriptions en inglés o español según `Accept-Language`, en el hotfix `v3.4.2` el JWT de cada petición, que ya no se escribe en los logs, y en el hotfix `v3.4.3` el límite de usuarios del plan vigente: una suscripción cancelada mantiene el límite de su plan hasta el fin del periodo pagado, y un laboratorio sin una suscripción vigente ya no puede invitar usuarios.
+- **Web Application:** el retiro de la Fake API, el rechazo de órdenes, el historial de equipos, los indicadores de calidad de los últimos 12 meses, el registro con el plan elegido en el Website y el footer con la columna para desarrolladores (`v1.5.0` y `v3.0.0`), y en `v3.1.0` el reintento de los planes mientras el API inicia, la liberación registrada en la auditoría solo cuando el API la acepta y los textos sin correos que el producto no envía, y en `v3.2.0` la pantalla para aceptar una invitación, el límite de usuarios del plan en el formulario de invitación y el aviso de cuenta bloqueada al iniciar sesión, y en `v3.3.0` el código de verificación personal de 6 dígitos que define cada cuenta nueva en el registro y al aceptar una invitación, y que se pide en cada inicio de sesión (US06), en `v3.4.0` el pago, la renovación y la cancelación de la suscripción desde Suscripción y pagos (US52 y US53), en `v3.4.1` las fechas en el idioma elegido y en el hotfix `v3.4.2` el aviso de pago rechazado del resumen de administración, que solo aparece para una suscripción pendiente o activa.
 - **Website:** los botones de cada plan, que abren el registro con el plan y el ciclo elegidos, y la columna para desarrolladores con el Swagger UI del API (`v2.4.0`, `v2.4.1` y `v2.4.2`), y en `v4.0.0`, la versión final del Website, a Andre Quispe en la sección del equipo, en el hotfix `v4.0.1` el plan Enterprise sin las funciones que el producto no ofrece (gestión multisede y analítica avanzada de KPI) en el hotfix `v4.0.2` el video About-the-Team final en la sección del equipo y en el hotfix `v4.0.3` el video About-the-Product final, con el despliegue a GitHub Pages separado en un job de build y otro de deploy.
 
 Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/2026, en orden cronológico; la columna Branch indica la rama `feature/`, `release/` o `hotfix/` que llevó cada commit a `develop`.
@@ -1954,7 +1954,7 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-website | main | `24b9b07` | Merge branch 'hotfix/4.0.3' | — | 04/12/2026 |
 | IngesCompany/doofplus-website | develop | `a17d791` | Merge branch 'hotfix/4.0.3' into develop | — | 04/12/2026 |
 
-**Web Application** (98 commits)
+**Web Application** (112 commits)
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |------------|--------|-----------|----------------|---------------------|---------------------|
@@ -2055,9 +2055,23 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-web-application | main | `c7cc524` | Merge branch 'release/3.3.0' into main | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `e5b72a3` | Merge branch 'release/3.3.0' into develop | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | hotfix/3.3.1 | `3260123` | fix(hosting): revalidate the files on each visit so a release never mixes old translations | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | main | `200a40a` | Merge branch 'hotfix/3.3.1' into main | — | 03/12/2026 |
 | IngesCompany/doofplus-web-application | develop | `6746bf6` | Merge branch 'hotfix/3.3.1' into develop | — | 03/12/2026 |
+| IngesCompany/doofplus-web-application | feature/subscription-payment-actions | `8c0a3c6` | feat(subscriptions): pay, renew and cancel the subscription from its page | — | 04/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `61867a0` | Merge branch 'feature/subscription-payment-actions' into develop | — | 04/12/2026 |
+| IngesCompany/doofplus-web-application | release/3.4.0 | `55bd1e6` | chore(release): bump version to 3.4.0 | — | 04/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `6cf9ee8` | Merge branch 'release/3.4.0' into develop | — | 04/12/2026 |
+| IngesCompany/doofplus-web-application | main | `26f2633` | Merge branch 'release/3.4.0' into main | — | 04/12/2026 |
+| IngesCompany/doofplus-web-application | feature/localized-dates | `803e5eb` | fix(shared): show the dates in the language chosen by the user | — | 05/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `dc868a0` | Merge branch 'feature/localized-dates' into develop | — | 05/12/2026 |
+| IngesCompany/doofplus-web-application | release/3.4.1 | `b42d577` | chore(release): bump version to 3.4.1 | — | 05/12/2026 |
+| IngesCompany/doofplus-web-application | main | `1a54c55` | Merge branch 'release/3.4.1' into main | — | 05/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `a8240b5` | Merge branch 'release/3.4.1' into develop | — | 05/12/2026 |
+| IngesCompany/doofplus-web-application | hotfix/3.4.2 | `0bf6c69` | fix(organizations): show the declined payment alert of the overview only for a current subscription | — | 05/12/2026 |
+| IngesCompany/doofplus-web-application | hotfix/3.4.2 | `207b14e` | chore(release): bump version to 3.4.2 | — | 05/12/2026 |
+| IngesCompany/doofplus-web-application | develop | `7d9831d` | Merge branch 'hotfix/3.4.2' into develop | — | 05/12/2026 |
 
-**RESTful Web Services** (184 commits)
+**RESTful Web Services** (200 commits)
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |------------|--------|-----------|----------------|---------------------|---------------------|
@@ -2211,6 +2225,7 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-platform | hotfix/3.1.1 | `9407b4a` | fix(iam): allow the web application deployed on the doofplus-webapp-open firebase project | (cherry picked from commit 029ec3c3ea7326f121cd81ded92ba2ca936b5eda) | 01/12/2026 |
 | IngesCompany/doofplus-platform | hotfix/3.1.1 | `3983efd` | chore(release): prepare version 3.1.1 | — | 01/12/2026 |
 | IngesCompany/doofplus-platform | develop | `9923dd5` | Merge branch 'hotfix/3.1.1' into develop | — | 01/12/2026 |
+| IngesCompany/doofplus-platform | main | `4611e97` | Merge branch 'hotfix/3.1.1' | — | 01/12/2026 |
 | IngesCompany/doofplus-platform | develop | `70edec2` | docs(changelog): keep the new url of the web application only in version 3.1.1 | — | 01/12/2026 |
 | IngesCompany/doofplus-platform | feature/invitation-privilege | `733ff43` | feat(iam): grant the privilege chosen by the administrator in the invitation of a member | — | 02/12/2026 |
 | IngesCompany/doofplus-platform | feature/invitation-privilege | `484cbc8` | test(iam): cover the privilege of an invitation and of the invited member | — | 02/12/2026 |
@@ -2218,6 +2233,7 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-platform | develop | `4f957eb` | Merge branch 'feature/invitation-privilege' into develop | — | 02/12/2026 |
 | IngesCompany/doofplus-platform | release/3.2.0 | `9c55349` | chore(release): prepare version 3.2.0 | — | 02/12/2026 |
 | IngesCompany/doofplus-platform | develop | `0dedcac` | Merge branch 'release/3.2.0' into develop | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | main | `5ebb04c` | Merge branch 'release/3.2.0' | — | 02/12/2026 |
 | IngesCompany/doofplus-platform | feature/batch-release-deviation-check | `8dd153c` | feat(manufacturing): block the release of a batch with deviations that quality has not dispositioned | — | 02/12/2026 |
 | IngesCompany/doofplus-platform | feature/batch-release-deviation-check | `7ae9b50` | test(manufacturing): cover the release of a batch with and without unresolved deviations | — | 02/12/2026 |
 | IngesCompany/doofplus-platform | feature/batch-release-deviation-check | `222aa0a` | docs(changelog): add the release rule of a batch with unresolved deviations | — | 02/12/2026 |
@@ -2227,6 +2243,7 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-platform | develop | `c083aee` | Merge branch 'feature/manufacturing-integration-tests' into develop | — | 02/12/2026 |
 | IngesCompany/doofplus-platform | release/3.3.0 | `2ad0d14` | chore(release): bump version to 3.3.0 | — | 02/12/2026 |
 | IngesCompany/doofplus-platform | develop | `95eb213` | Merge branch 'release/3.3.0' into develop | — | 02/12/2026 |
+| IngesCompany/doofplus-platform | main | `1bfdeff` | Merge branch 'release/3.3.0' into main | — | 02/12/2026 |
 | IngesCompany/doofplus-platform | feature/subscription-expiration | `9a0b4b1` | feat(subscriptions): expire subscriptions when the paid period ends | — | 02/12/2026 |
 | IngesCompany/doofplus-platform | develop | `4d8e615` | Merge branch 'feature/subscription-expiration' into develop | — | 02/12/2026 |
 | IngesCompany/doofplus-platform | feature/remove-empty-facade-test | `0919a35` | chore(organizations): remove the empty facade test file from the main sources | — | 02/12/2026 |
@@ -2245,6 +2262,19 @@ Las tablas listan los commits de `develop` de cada repositorio desde el 16/11/20
 | IngesCompany/doofplus-platform | develop | `c87f65d` | Merge branch 'feature/sign-in-lockout' into develop | — | 03/12/2026 |
 | IngesCompany/doofplus-platform | release/3.4.0 | `16641a6` | chore(release): bump version to 3.4.0 | — | 03/12/2026 |
 | IngesCompany/doofplus-platform | develop | `fee40f4` | Merge branch 'release/3.4.0' into develop | — | 03/12/2026 |
+| IngesCompany/doofplus-platform | main | `a222af5` | Merge branch 'release/3.4.0' into main | — | 03/12/2026 |
+| IngesCompany/doofplus-platform | feature/subscription-messages-i18n | `d5b3714` | fix(subscriptions): return the subscription and payment errors in the requested language | — | 05/12/2026 |
+| IngesCompany/doofplus-platform | release/3.4.1 | `7fe30f0` | chore(release): bump version to 3.4.1 | — | 05/12/2026 |
+| IngesCompany/doofplus-platform | develop | `5fe53f3` | Merge branch 'feature/subscription-messages-i18n' into develop | — | 05/12/2026 |
+| IngesCompany/doofplus-platform | main | `9245bde` | Merge branch 'release/3.4.1' into main | — | 05/12/2026 |
+| IngesCompany/doofplus-platform | develop | `3dca597` | Merge branch 'release/3.4.1' into develop | — | 05/12/2026 |
+| IngesCompany/doofplus-platform | hotfix/3.4.2 | `95524ad` | fix(iam): stop logging the bearer token of each request | — | 05/12/2026 |
+| IngesCompany/doofplus-platform | hotfix/3.4.2 | `8781326` | chore(release): bump version to 3.4.2 | — | 05/12/2026 |
+| IngesCompany/doofplus-platform | main | `2ebcfd5` | Merge branch 'hotfix/3.4.2' into main | — | 05/12/2026 |
+| IngesCompany/doofplus-platform | develop | `d71e3c1` | Merge branch 'hotfix/3.4.2' into develop | — | 05/12/2026 |
+| IngesCompany/doofplus-platform | hotfix/3.4.3 | `0616d21` | fix(subscriptions): apply the plan in force to the user limit of the invitations | — | 05/12/2026 |
+| IngesCompany/doofplus-platform | hotfix/3.4.3 | `dabe094` | chore(release): bump version to 3.4.3 | — | 05/12/2026 |
+| IngesCompany/doofplus-platform | develop | `93b552c` | Merge branch 'hotfix/3.4.3' into develop | — | 05/12/2026 |
 
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
@@ -2349,15 +2379,15 @@ En este Sprint se cambió la forma de desplegar los RESTful Web Services y la We
 
 1. **Imagen Docker del API en GitHub Container Registry.** Se agregó el workflow `docker-image.yml`, que en cada push a `develop` y en cada tag `v*` construye la imagen con el `Dockerfile` del proyecto y la publica como `ghcr.io/ingescompany/doofplus-platform:<versión>`. El paquete es público, así que Render la descarga sin credenciales.
 2. **Base de datos MySQL 8 en Aiven.** Se creó un servicio MySQL administrado con SSL obligatorio. Render se conecta con las variables `DATABASE_URL`, `DATABASE_PORT`, `DATABASE_NAME`, `DATABASE_USER` y `DATABASE_PASSWORD` del perfil `prod`, que no están en el repositorio.
-3. **Web Service en Render desde la imagen.** Se creó el servicio `doofplus-platform-api` (plan gratuito, región Oregón) a partir de la imagen de cada release, con las variables `JWT_SECRET`, la base de datos, `JAVA_TOOL_OPTIONS` y las del correo (`SENDGRID_API_KEY`, `SENDGRID_FROM_EMAIL` con un Single Sender verificado en SendGrid, `DOOFPLUS_TEAM_EMAIL` y `WEB_APPLICATION_URL`) y de la clave interna de Contact us (`DOOFPLUS_BACKOFFICE_KEY`). Se publicaron `v3.0.0`, `v3.1.0` (la raíz redirige a Swagger UI), `v3.1.1` (orígenes de CORS de la Web Application) `v3.2.0` (privilegio de la invitación), `v3.3.0` (liberación bloqueada con desviaciones sin disponer y pruebas de integración de Manufacturing) `v3.4.0` (correos de invitación y de Contact us, límite de usuarios y bloqueo tras 5 intentos fallidos) y `v3.4.1` (los mensajes de error de Suscripciones siguen `Accept-Language`, en inglés o español). Después se cargaron los datos de demostración y un año de historia con los scripts del equipo, para que las cuentas de prueba del README entren y vean datos.
-4. **Web Application en Firebase Hosting.** Se creó el proyecto `doofplus-webapp-open` y se publicaron las releases `v3.0.0`, `v3.1.0`, `v3.2.0`, `v3.3.0` y el hotfix `v3.3.1`, que hace que el navegador revalide cada archivo en cada visita para que una release nueva no se mezcle con las traducciones de la anterior guardadas en caché, `v3.4.0`, que permite pagar, renovar y cancelar la suscripción desde Suscripción y pagos, y `v3.4.1`, que muestra todas las fechas en el idioma elegido (por ejemplo, «02 ene 2027» en español), con `npm run build` y `npx firebase-tools deploy --only hosting`; su `environment.ts` apunta al API 3.x.
+3. **Web Service en Render desde la imagen.** Se creó el servicio `doofplus-platform-api` (plan gratuito, región Oregón) a partir de la imagen de cada release, con las variables `JWT_SECRET`, la base de datos, `JAVA_TOOL_OPTIONS` y las del correo (`SENDGRID_API_KEY`, `SENDGRID_FROM_EMAIL` con un Single Sender verificado en SendGrid, `DOOFPLUS_TEAM_EMAIL` y `WEB_APPLICATION_URL`) y de la clave interna de Contact us (`DOOFPLUS_BACKOFFICE_KEY`). Se publicaron `v3.0.0`, `v3.1.0` (la raíz redirige a Swagger UI), `v3.1.1` (orígenes de CORS de la Web Application) `v3.2.0` (privilegio de la invitación), `v3.3.0` (liberación bloqueada con desviaciones sin disponer y pruebas de integración de Manufacturing) `v3.4.0` (correos de invitación y de Contact us, límite de usuarios y bloqueo tras 5 intentos fallidos) `v3.4.1` (los mensajes de error de Suscripciones siguen `Accept-Language`, en inglés o español), `v3.4.2` (el JWT de cada petición ya no se escribe en los logs) y `v3.4.3` (el límite de usuarios del plan vigente al invitar). Después se cargaron los datos de demostración y un año de historia con los scripts del equipo, para que las cuentas de prueba del README entren y vean datos.
+4. **Web Application en Firebase Hosting.** Se creó el proyecto `doofplus-webapp-open` y se publicaron las releases `v3.0.0`, `v3.1.0`, `v3.2.0`, `v3.3.0` y el hotfix `v3.3.1`, que hace que el navegador revalide cada archivo en cada visita para que una release nueva no se mezcle con las traducciones de la anterior guardadas en caché, `v3.4.0`, que permite pagar, renovar y cancelar la suscripción desde Suscripción y pagos, `v3.4.1`, que muestra todas las fechas en el idioma elegido (por ejemplo, «02 ene 2027» en español), y el hotfix `v3.4.2`, que muestra el aviso de pago rechazado del resumen de administración solo para una suscripción pendiente o activa, con `npm run build` y `npx firebase-tools deploy --only hosting`; su `environment.ts` apunta al API 3.x.
 5. **Website en GitHub Pages.** El workflow `deploy.yml` publica `main` en cada push; se publicaron `v2.4.0`, `v2.4.1` y `v2.4.2`, que enlazan la Web Application y el Swagger UI nuevos, la versión final `v4.0.0`, con el equipo completo, el hotfix `v4.0.1`, que deja en el plan Enterprise solo lo que el producto ofrece, el hotfix `v4.0.2`, con el video About-the-Team final, y el hotfix `v4.0.3`, con el video About-the-Product final. Desde `v4.0.3` el workflow construye el sitio en un job y lo despliega en otro, porque con un solo job el paso de despliegue a veces no encontraba el artefacto recién subido.
 
 | Producto | Versión | Fecha | URL |
 |---|---|---|---|
 | Website | `v4.0.3` (antes `v2.4.0`, `v2.4.1`, `v2.4.2`, `v4.0.0`, `v4.0.1` y `v4.0.2`) | 04/12/2026 | https://ingescompany.github.io/doofplus-website/ |
-| Web Application | `v3.4.1` (antes `v1.4.1`, `v1.5.0`, `v3.0.0`, `v3.1.0`, `v3.2.0`, `v3.3.0`, `v3.3.1` y `v3.4.0`) | 05/12/2026 | https://doofplus-webapp-open.web.app |
-| RESTful Web Services | `v3.4.1` (antes `v2.0.0`, `v2.0.1`, `v3.0.0`, `v3.1.0`, `v3.1.1`, `v3.2.0`, `v3.3.0` y `v3.4.0`) | 05/12/2026 | https://doofplus-platform-api.onrender.com |
+| Web Application | `v3.4.2` (antes `v1.4.1`, `v1.5.0`, `v3.0.0`, `v3.1.0`, `v3.2.0`, `v3.3.0`, `v3.3.1`, `v3.4.0` y `v3.4.1`) | 05/12/2026 | https://doofplus-webapp-open.web.app |
+| RESTful Web Services | `v3.4.3` (antes `v2.0.0`, `v2.0.1`, `v3.0.0`, `v3.1.0`, `v3.1.1`, `v3.2.0`, `v3.3.0`, `v3.4.0`, `v3.4.1` y `v3.4.2`) | 05/12/2026 | https://doofplus-platform-api.onrender.com |
 
 ![GitHub Container Registry: imagen del API por versión](assets/img/chapter5/sprint4/sprint4-ghcr-image.jpg)
 
@@ -2390,8 +2420,8 @@ En el Sprint 4 participaron cinco integrantes, con la incorporación de Andre Qu
 
 | Team Member | GitHub Username | Website | Web Application | RESTful Web Services | Total |
 |---|---|:---:|:---:|:---:|:---:|
-| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 16 | 38 | 65 | 119 |
-| Rojas Ambicho, Nestor Daniel | danRO-20 | 0 | 11 | 23 | 34 |
+| Zavaleta Gutierrez, Rodolfo Martin | gutierrezrodolfo360-bit | 16 | 38 | 67 | 121 |
+| Rojas Ambicho, Nestor Daniel | danRO-20 | 0 | 13 | 25 | 38 |
 | Angulo Ramírez, Marcelo Martín | Zock2005 | 0 | 12 | 32 | 44 |
 | Flores Martinez, Ricardo Andres | Nitoryu2801 | 0 | 0 | 6 | 6 |
 | Quispe Almonacid, Andre Sebastian | Seb2920 | 0 | 8 | 9 | 17 |
@@ -2402,7 +2432,7 @@ Flores Martinez, Ricardo Andres lideró Quality & Compliance: la mayor parte de 
 - **Web Application:** https://github.com/IngesCompany/doofplus-web-application/graphs/contributors y https://github.com/IngesCompany/doofplus-web-application/network
 - **RESTful Web Services:** https://github.com/IngesCompany/doofplus-platform/graphs/contributors y https://github.com/IngesCompany/doofplus-platform/network
 
-Las capturas usan el rango del 14/11/2026 al 05/12/2026, porque GitHub agrupa los commits en semanas que empiezan el domingo y con el 16/11 deja fuera la semana del 15 al 21/11. Por eso también aparecen los commits del 15/11/2026, del cierre del Sprint 3 (2 de Daniel Rojas en el Website y 5 y 4 de Yhoshua Cobades en la Web Application y en los RESTful Web Services), que la tabla no cuenta. La tabla y las capturas incluyen las releases `3.4.0` y `3.4.1` de la Web Application, de Daniel Rojas, y la `3.4.1` de los RESTful Web Services, de Rodolfo Zavaleta, del 04/12 y el 05/12/2026.
+Las capturas usan el rango del 14/11/2026 al 05/12/2026, porque GitHub agrupa los commits en semanas que empiezan el domingo y con el 16/11 deja fuera la semana del 15 al 21/11. Por eso también aparecen los commits del 15/11/2026, del cierre del Sprint 3 (2 de Daniel Rojas en el Website y 5 y 4 de Yhoshua Cobades en la Web Application y en los RESTful Web Services), que la tabla no cuenta. La tabla y las capturas incluyen las releases `3.4.0` y `3.4.1` y el hotfix `3.4.2` de la Web Application, de Daniel Rojas, y en los RESTful Web Services la release `3.4.1` y el hotfix `3.4.2`, de Rodolfo Zavaleta, y el hotfix `3.4.3`, de Daniel Rojas, del 04/12 y el 05/12/2026.
 
 ![Insights › Contributors del Website en el Sprint 4](assets/img/chapter5/sprint4/sprint4-insights-website.png)
 
